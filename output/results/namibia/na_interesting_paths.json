@@ -1,0 +1,3628 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (36,014 km, AS36996 \u2192 jnb01)",
+      "id": "ndt-4wwgr_1770332085_000000000008E4D2",
+      "date": "2026-02-19",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1236.695,
+      "ndt_throughput_mbps": 0.028875310554125608,
+      "ndt_loss_rate": 0.28380798853662903,
+      "distance_km": 21272.422689837942,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.917,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.1.160",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mtunzini",
+          "rtt": 173.438,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.208",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 179.647,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.1.81",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 180.289,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.146.193",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 180.161,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.61.70",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 180.237,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.61.45",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 187.278,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.72.194",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 197.969,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "154.54.72.226",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 228.911,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "154.54.72.77",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "ES",
+          "city": "Valencia",
+          "rtt": 228.804,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "154.54.59.14",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "ES",
+          "city": "Sevilla",
+          "rtt": 280.18,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "154.54.63.185",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Lisbon",
+          "rtt": 228.943,
+          "change": "country"
+        },
+        {
+          "ttl": 14,
+          "ip": "154.54.62.113",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Lisbon",
+          "rtt": 187.716,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "149.14.104.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 199.586,
+          "change": "country"
+        },
+        {
+          "ttl": 16,
+          "ip": "41.205.155.213",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 198.762,
+          "change": "as"
+        },
+        {
+          "ttl": 17,
+          "ip": "197.188.20.189",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 197.81,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "197.188.20.190",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 1241.081,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "197.188.99.5",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Rundu",
+          "rtt": 1241.081,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        174,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NL",
+        "GB",
+        "FR",
+        "ES",
+        "PT",
+        "NA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (58.8%, AS36996 \u2192 jnb01)",
+      "id": "ndt-4wwgr_1770332085_000000000006A17D",
+      "date": "2026-02-11",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 165.022,
+      "ndt_throughput_mbps": 0.045802383136697496,
+      "ndt_loss_rate": 0.5883097071845816,
+      "distance_km": 1766.0707924845208,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.807,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.683,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 2.651,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.64",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 18.053,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.205.154.157",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 50.253,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "197.188.20.85",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 48.171,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.188.20.86",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Ongwediva",
+          "rtt": 162.972,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "41.182.183.241",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Oshakati",
+          "rtt": 162.972,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,236 ms, AS36996 \u2192 jnb01)",
+      "id": "ndt-4wwgr_1770332085_00000000000FD17E",
+      "date": "2026-02-17",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4235.614,
+      "ndt_throughput_mbps": 0.15097869233928002,
+      "ndt_loss_rate": 0.21152593878879966,
+      "distance_km": 2572.9458580072023,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.941,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 16.464,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.364,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.49",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.934,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 18.311,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.154.129",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Rondebosch",
+          "rtt": 51.164,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.188.132.217",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 50.284,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "197.188.132.218",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 50.284,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest throughput (270 Mbps, AS37009 \u2192 jnb01)",
+      "id": "ndt-krr75_1770523863_000000000011A062",
+      "date": "2026-02-24",
+      "src_asn": 37009,
+      "src_asn_name": "MTC - Mobile Telecommunications, Ltd.",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 37.551,
+      "ndt_throughput_mbps": 270.3584799538466,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1203.309198634844,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.829,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.87,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.568,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.197",
+          "asn": 37009,
+          "org": "Mobile Telecommunications Ltd",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 27.874,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        37009
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (23.9 ms, AS36996 \u2192 cpt01)",
+      "id": "ndt-r8rmf_1770449657_00000000000B5E25",
+      "date": "2026-02-23",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 23.918,
+      "ndt_throughput_mbps": 42.73765291092179,
+      "ndt_loss_rate": 0.1410716404043907,
+      "distance_km": 1596.2757630456367,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.88",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.658,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 10.304,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.91",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.239,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.177,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.205.154.129",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 19.924,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "197.188.20.93",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 19.125,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.188.20.94",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 40.485,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "197.188.166.230",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Swakopmund",
+          "rtt": 40.485,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (31,140 km, AS36996 \u2192 jnb01)",
+      "id": "ndt-7sk94_1772349563_0000000000258637",
+      "date": "2026-03-30",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 330.879,
+      "ndt_throughput_mbps": 0.284554734295548,
+      "ndt_loss_rate": 0.23781449654526238,
+      "distance_km": 31140.180851967212,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 9.535,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.1.160",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Ulundi",
+          "rtt": 173.31,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.208",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "NL",
+          "city": "Haarlem",
+          "rtt": 178.027,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.1.81",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 178.73,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.146.193",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 178.626,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.61.70",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 180.143,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.60.241",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 185.493,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.77.142",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 197.765,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "154.54.61.113",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "ES",
+          "city": "Bilbao",
+          "rtt": 210.98,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "154.54.61.102",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Porto",
+          "rtt": 215.078,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "154.54.61.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Lisbon",
+          "rtt": 181.517,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "149.14.104.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Washington DC",
+          "rtt": 182.808,
+          "change": "country"
+        },
+        {
+          "ttl": 14,
+          "ip": "41.205.155.213",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 192.972,
+          "change": "as"
+        },
+        {
+          "ttl": 15,
+          "ip": "197.188.20.189",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 193.233,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "197.188.20.190",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 374.738,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "197.188.171.162",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Rundu",
+          "rtt": 374.738,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        174,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NL",
+        "GB",
+        "FR",
+        "ES",
+        "PT",
+        "US",
+        "NA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (53.5%, AS36996 \u2192 jnb01)",
+      "id": "ndt-7sk94_1770360208_00000000001AFB06",
+      "date": "2026-03-05",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1084.654,
+      "ndt_throughput_mbps": 0.04227641756594101,
+      "ndt_loss_rate": 0.5354449472096531,
+      "distance_km": 3747.0045632351244,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.812,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 16.517,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.58,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.49",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 18.118,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 18.417,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.154.129",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 50.327,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.188.20.185",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 49.104,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "197.188.20.186",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 832.748,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.182.194.46",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Rundu",
+          "rtt": 832.748,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,762 ms, AS36996 \u2192 jnb01)",
+      "id": "ndt-7sk94_1772349563_0000000000258FCE",
+      "date": "2026-03-31",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4762.101,
+      "ndt_throughput_mbps": 0.02369071731792661,
+      "ndt_loss_rate": 0.07963128400877122,
+      "distance_km": 2592.968338293751,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.841,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 18.151,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 43.556,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.49",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.909,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.923,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.154.129",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 50.742,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.188.132.221",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 51.251,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "197.188.132.222",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 51.251,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest throughput (312 Mbps, AS37009 \u2192 jnb01)",
+      "id": "ndt-7f9vl_1772271970_00000000001BB959",
+      "date": "2026-03-19",
+      "src_asn": 37009,
+      "src_asn_name": "MTC - Mobile Telecommunications, Ltd.",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 53.456,
+      "ndt_throughput_mbps": 312.49134800640843,
+      "ndt_loss_rate": 0.0015898578607028647,
+      "distance_km": 1203.309198634844,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.968,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.851,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 3.002,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.197",
+          "asn": 37009,
+          "org": "Mobile Telecommunications Ltd",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 43.569,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        37009
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (27.1 ms, AS33763 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_0000000000346ECC",
+      "date": "2026-03-28",
+      "src_asn": 33763,
+      "src_asn_name": "Internet Technologies Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 27.063,
+      "ndt_throughput_mbps": 26.385595557932422,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1203.310426342413,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 3.719,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.069,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.654,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.141",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.939,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.218.89.155",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.814,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "41.218.88.0",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.846,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.242.3.146",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 17.71,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "160.242.3.167",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 26.966,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "197.234.80.222",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 26.966,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        33763
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (31,216 km, AS36996 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1772349563_00000000004963DE",
+      "date": "2026-04-30",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1015.3,
+      "ndt_throughput_mbps": 0.042249624448598075,
+      "ndt_loss_rate": 0.2264132825866825,
+      "distance_km": 31216.4680707231,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 9.434,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.1.160",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Ulundi",
+          "rtt": 173.49,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.208",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "NL",
+          "city": "Haarlem",
+          "rtt": 178.133,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.1.81",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 179.082,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "149.14.146.193",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 185.457,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.77.142",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 196.391,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "154.54.72.110",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 208.0,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "154.54.39.225",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "ES",
+          "city": "Bilbao",
+          "rtt": 220.976,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "154.54.61.102",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Porto",
+          "rtt": 225.137,
+          "change": "country"
+        },
+        {
+          "ttl": 13,
+          "ip": "154.54.61.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Lisbon",
+          "rtt": 186.04,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "149.14.104.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Washington DC",
+          "rtt": 187.219,
+          "change": "country"
+        },
+        {
+          "ttl": 15,
+          "ip": "41.205.155.213",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 197.157,
+          "change": "as"
+        },
+        {
+          "ttl": 16,
+          "ip": "197.188.20.189",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 197.56,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "197.188.20.190",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 1301.563,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "197.188.171.165",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Tsumeb",
+          "rtt": 1301.563,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        174,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NL",
+        "GB",
+        "FR",
+        "ES",
+        "PT",
+        "US",
+        "NA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (51.0%, AS36996 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_000000000039A9CB",
+      "date": "2026-04-02",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 730.099,
+      "ndt_throughput_mbps": 0.19291175637702312,
+      "ndt_loss_rate": 0.51010101010101,
+      "distance_km": 3339.7952219939198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.959,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.335,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 29.069,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.85",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.592,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.882,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.154.129",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 46.356,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.188.20.185",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 47.386,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "197.188.20.186",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 1114.074,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.182.199.141",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Tsumeb",
+          "rtt": 1114.074,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,815 ms, AS36996 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_00000000004F65BD",
+      "date": "2026-04-18",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4815.231,
+      "ndt_throughput_mbps": 0.022027153225303044,
+      "ndt_loss_rate": 0.07767820495279792,
+      "distance_km": 2592.968338293751,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 1.02,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.306,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.253,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.49",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.854,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 18.145,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.154.129",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 48.085,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.188.132.217",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 47.871,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "197.188.132.218",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 47.871,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest throughput (283 Mbps, AS37009 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_0000000000494B0D",
+      "date": "2026-04-10",
+      "src_asn": 37009,
+      "src_asn_name": "MTC - Mobile Telecommunications, Ltd.",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 64.629,
+      "ndt_throughput_mbps": 283.1425650205109,
+      "ndt_loss_rate": 0.0018434754330674075,
+      "distance_km": 1203.309198634844,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.851,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.678,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 29.928,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.197",
+          "asn": 37009,
+          "org": "Mobile Telecommunications Ltd",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 42.668,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        37009
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (27.0 ms, AS33763 \u2192 jnb01)",
+      "id": "ndt-7sk94_1772349563_00000000003E2FE5",
+      "date": "2026-04-17",
+      "src_asn": 33763,
+      "src_asn_name": "Internet Technologies Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 26.961,
+      "ndt_throughput_mbps": 28.50577911669743,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1203.310426342413,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.891,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.726,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.634,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.141",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.871,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.218.89.155",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.822,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "41.218.88.0",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.813,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.242.3.146",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 17.746,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "160.242.3.167",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 27.258,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "197.234.80.222",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 27.258,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        33763
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (31,723 km, AS36996 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1777747939_0000000000208BCF",
+      "date": "2026-05-29",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 237.164,
+      "ndt_throughput_mbps": 0.10077952091285645,
+      "ndt_loss_rate": 0.007238567374357869,
+      "distance_km": 31723.206482949616,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.736,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.1.160",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Ladysmith",
+          "rtt": 173.618,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.208",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 178.693,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.1.81",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 179.086,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.146.193",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 180.702,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.76.130",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 180.444,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.76.130",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 185.862,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.77.142",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 196.73,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "154.54.72.110",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 208.186,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "154.54.39.225",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "ES",
+          "city": "Bilbao",
+          "rtt": 221.204,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "154.54.61.102",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Braga",
+          "rtt": 225.527,
+          "change": "country"
+        },
+        {
+          "ttl": 13,
+          "ip": "154.54.61.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Lisbon",
+          "rtt": 186.87,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "149.14.104.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Washington DC",
+          "rtt": 187.265,
+          "change": "country"
+        },
+        {
+          "ttl": 15,
+          "ip": "41.205.155.213",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 201.558,
+          "change": "as"
+        },
+        {
+          "ttl": 16,
+          "ip": "197.188.20.189",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 202.043,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "197.188.20.190",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 549.815,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "197.188.168.243",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Rundu",
+          "rtt": 549.815,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        174,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NL",
+        "GB",
+        "FR",
+        "ES",
+        "PT",
+        "US",
+        "NA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (44.5%, AS36996 \u2192 jnb01)",
+      "id": "ndt-zg6np_1772271970_0000000000524878",
+      "date": "2026-05-07",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 195.541,
+      "ndt_throughput_mbps": 0.1925460773228,
+      "ndt_loss_rate": 0.44476844304640323,
+      "distance_km": 3339.7952219939198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.845,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 16.703,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.538,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.85",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.994,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 18.282,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.154.129",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 47.812,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.188.20.185",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 47.139,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "197.188.20.186",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 204.984,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.182.195.143",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Tsumeb",
+          "rtt": 204.984,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,689 ms, AS36996 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1772349563_00000000004C08DC",
+      "date": "2026-05-04",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4689.195,
+      "ndt_throughput_mbps": 0.024048453339704918,
+      "ndt_loss_rate": 0.08432181536874678,
+      "distance_km": 2592.968338293751,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.951,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.939,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 51.438,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.85",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.893,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.974,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.154.129",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 48.626,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.188.132.217",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 49.713,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "197.188.132.218",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 49.713,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest throughput (149 Mbps, AS37009 \u2192 jnb01)",
+      "id": "ndt-zg6np_1777647476_00000000001D0B78",
+      "date": "2026-05-25",
+      "src_asn": 37009,
+      "src_asn_name": "MTC - Mobile Telecommunications, Ltd.",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 59.0,
+      "ndt_throughput_mbps": 148.80227712898855,
+      "ndt_loss_rate": 0.0173062350637108,
+      "distance_km": 1203.309198634844,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.25,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.717,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 6.432,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.197",
+          "asn": 37009,
+          "org": "Mobile Telecommunications Ltd",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 47.886,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        37009
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (25.4 ms, AS36996 \u2192 cpt01)",
+      "id": "ndt-cq5ww_1777626386_0000000000095DD9",
+      "date": "2026-05-14",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 25.415,
+      "ndt_throughput_mbps": 6.120214255672635,
+      "ndt_loss_rate": 0.0982483247401038,
+      "distance_km": 1353.6998286170126,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.88",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.577,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.447,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.85",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.249,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.743,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.205.154.129",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 26.372,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.134.245",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 24.481,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.205.134.246",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 40.274,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "41.182.29.131",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 40.274,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (31,723 km, AS36996 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1777747939_0000000000208BCF",
+      "date": "2026-06-01",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 237.164,
+      "ndt_throughput_mbps": 0.10077952091285645,
+      "ndt_loss_rate": 0.007238567374357869,
+      "distance_km": 31723.206482949616,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.736,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.1.160",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Ladysmith",
+          "rtt": 173.618,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.208",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 178.693,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.1.81",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 179.086,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.146.193",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 180.702,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.76.130",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 180.444,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.76.130",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 185.862,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.77.142",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 196.73,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "154.54.72.110",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 208.186,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "154.54.39.225",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "ES",
+          "city": "Bilbao",
+          "rtt": 221.204,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "154.54.61.102",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Braga",
+          "rtt": 225.527,
+          "change": "country"
+        },
+        {
+          "ttl": 13,
+          "ip": "154.54.61.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Lisbon",
+          "rtt": 186.87,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "149.14.104.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Washington DC",
+          "rtt": 187.265,
+          "change": "country"
+        },
+        {
+          "ttl": 15,
+          "ip": "41.205.155.213",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 201.558,
+          "change": "as"
+        },
+        {
+          "ttl": 16,
+          "ip": "197.188.20.189",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 202.043,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "197.188.20.190",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 549.815,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "197.188.168.243",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Rundu",
+          "rtt": 549.815,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        174,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NL",
+        "GB",
+        "FR",
+        "ES",
+        "PT",
+        "US",
+        "NA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (58.7%, AS36996 \u2192 jnb01)",
+      "id": "ndt-zg6np_1777647476_000000000032568B",
+      "date": "2026-06-08",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 759.557,
+      "ndt_throughput_mbps": 0.05806943597744172,
+      "ndt_loss_rate": 0.5866422993852799,
+      "distance_km": 3308.648643047156,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.844,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 16.542,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.314,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.83",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.768,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 18.219,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.154.129",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 50.947,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.188.20.185",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 52.069,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "197.188.20.186",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 905.629,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.182.202.111",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Tsumeb",
+          "rtt": 905.629,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,474 ms, AS36996 \u2192 jnb01)",
+      "id": "ndt-rzbbn_1777647476_00000000004708D5",
+      "date": "2026-06-29",
+      "src_asn": 36996,
+      "src_asn_name": "Telecom Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4474.148,
+      "ndt_throughput_mbps": 0.6947296552086343,
+      "ndt_loss_rate": 0.15771773164791836,
+      "distance_km": 2828.633486307761,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.946,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 16.529,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.361,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.91",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.117,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.31,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.154.129",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 46.96,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.188.132.217",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 49.505,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "197.188.132.218",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 49.505,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest throughput (149 Mbps, AS37009 \u2192 jnb01)",
+      "id": "ndt-zg6np_1777647476_0000000000323983",
+      "date": "2026-06-12",
+      "src_asn": 37009,
+      "src_asn_name": "MTC - Mobile Telecommunications, Ltd.",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 67.434,
+      "ndt_throughput_mbps": 149.48282611639092,
+      "ndt_loss_rate": 0.0006972712845476682,
+      "distance_km": 1203.309198634844,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.973,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.662,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.962,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.197",
+          "asn": 37009,
+          "org": "Mobile Telecommunications Ltd",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 45.578,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        37009
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (27.1 ms, AS33763 \u2192 jnb01)",
+      "id": "ndt-g6zth_1777747939_0000000000390F28",
+      "date": "2026-06-17",
+      "src_asn": 33763,
+      "src_asn_name": "Internet Technologies Namibia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 27.11,
+      "ndt_throughput_mbps": 28.55706225604282,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 2301.5468358935013,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.812,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.745,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.62,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.141",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.89,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.218.89.155",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.821,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "41.218.88.0",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.902,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.242.3.146",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 17.915,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "160.242.3.167",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 26.934,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "197.234.80.222",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "NA",
+          "city": "Ongwediva",
+          "rtt": 26.934,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        33763
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ]
+}

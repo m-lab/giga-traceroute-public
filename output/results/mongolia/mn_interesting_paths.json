@@ -1,0 +1,2716 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (8,826 km, AS14593 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_000000000005EDC8",
+      "date": "2026-02-17",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": true,
+      "ndt_rtt_ms": 128.354,
+      "ndt_throughput_mbps": 83.56789219894524,
+      "ndt_loss_rate": 0.019492436456137716,
+      "distance_km": 8825.530258831057,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.431,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "202.5.197.8",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.924,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.128.14.17",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 5.96,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.128.14.26",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 2.003,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "180.149.97.29",
+          "asn": 45204,
+          "org": "Gemnet",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.825,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "180.149.92.53",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.752,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "180.149.97.158",
+          "asn": 45204,
+          "org": "Gemnet",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 52.978,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "203.131.243.41",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "HK",
+          "city": "Hong Kong",
+          "rtt": 71.369,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "129.250.2.148",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "HK",
+          "city": "Hong Kong",
+          "rtt": 53.536,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "129.250.8.45",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 98.684,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "27.86.45.229",
+          "asn": 2516,
+          "org": "KDDI",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 100.684,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "106.139.193.25",
+          "asn": 2516,
+          "org": "KDDI",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 131.87,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "106.139.193.25",
+          "asn": 2516,
+          "org": "KDDI",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 131.576,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "27.86.32.2",
+          "asn": 2516,
+          "org": "KDDI",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 131.352,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "111.237.71.110",
+          "asn": 2516,
+          "org": "KDDI",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 83.771,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "206.224.70.187",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 83.902,
+          "change": "as"
+        },
+        {
+          "ttl": 18,
+          "ip": "206.224.70.195",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 83.667,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        45204,
+        2914,
+        2516,
+        14593
+      ],
+      "country_path": [
+        "MN",
+        "HK",
+        "JP"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (63.2%, AS17882 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_000000000006779D",
+      "date": "2026-02-15",
+      "src_asn": 17882,
+      "src_asn_name": "The first E-commerce and TriplePlay Service ISP in Mongolia.",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 23.0,
+      "ndt_throughput_mbps": 0.02969376050105051,
+      "ndt_loss_rate": 0.6317025062710374,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.201,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "202.5.197.8",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 2.023,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.128.14.17",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 2.125,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.128.14.41",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 2.02,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (4,128 ms, AS9934 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_0000000000057E7D",
+      "date": "2026-02-10",
+      "src_asn": 9934,
+      "src_asn_name": "Mongolia Telecom",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4127.993,
+      "ndt_throughput_mbps": 0.025716689478508734,
+      "ndt_loss_rate": 0.0560099573257468,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.433,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.17.109.226",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 0.969,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "103.17.109.147",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 0.94,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "202.179.0.17",
+          "asn": 9934,
+          "org": "Mongolia Telecom",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.806,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "103.242.47.6",
+          "asn": 9934,
+          "org": "Mongolia Telecom",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 12.511,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "103.242.47.6",
+          "asn": 9934,
+          "org": "Mongolia Telecom",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 15.156,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        56301,
+        9934
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (859 Mbps, AS17882 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_0000000000051B9E",
+      "date": "2026-02-02",
+      "src_asn": 17882,
+      "src_asn_name": "The first E-commerce and TriplePlay Service ISP in Mongolia.",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": true,
+      "ndt_rtt_ms": 7.029,
+      "ndt_throughput_mbps": 858.677211267262,
+      "ndt_loss_rate": 0.0023759393925289352,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.099,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "202.5.197.8",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 8.097,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.128.14.1",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 10.435,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "43.242.241.111",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 7.315,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "43.242.241.111",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 7.315,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        17882
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.6 ms, AS141681 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_000000000008B621",
+      "date": "2026-02-28",
+      "src_asn": 141681,
+      "src_asn_name": "",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 0.557,
+      "ndt_throughput_mbps": 28.75825396477034,
+      "ndt_loss_rate": 0.002755638678844896,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.589,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.17.109.226",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.014,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "103.17.109.139",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.098,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        56301
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (8,773 km, AS9934 \u2192 icn02)",
+      "id": "ndt-virtual-9lx2q_1773226663_000000000008C160",
+      "date": "2026-03-22",
+      "src_asn": 9934,
+      "src_asn_name": "Mongolia Telecom",
+      "dst_site": "icn02",
+      "dst_city": "Seoul",
+      "dst_country": "KR",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 127.787,
+      "ndt_throughput_mbps": 136.81452395956936,
+      "ndt_loss_rate": 0.01853825427826669,
+      "distance_km": 8773.410479050814,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.29.0.2",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "142.250.208.159",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 31.813,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "61.120.146.93",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 32.629,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "61.120.146.93",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 32.658,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "129.250.5.201",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 33.448,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "168.143.105.245",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 97.622,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "103.239.176.58",
+          "asn": 10099,
+          "org": "China Unicom Global",
+          "ixp": "",
+          "country": "HK",
+          "city": "Hong Kong",
+          "rtt": 99.162,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "103.77.20.90",
+          "asn": 10099,
+          "org": "China Unicom Global",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 99.659,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "103.194.176.66",
+          "asn": 58439,
+          "org": "ICNC",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 94.509,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "183.177.97.22",
+          "asn": 58439,
+          "org": "ICNC",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 94.749,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "202.179.0.17",
+          "asn": 9934,
+          "org": "Mongolia Telecom",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 125.322,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "103.242.47.70",
+          "asn": 9934,
+          "org": "Mongolia Telecom",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 127.847,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        15169,
+        2914,
+        10099,
+        58439,
+        9934
+      ],
+      "country_path": [
+        "JP",
+        "HK",
+        "JP",
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (60.9%, AS55805 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_00000000000C812F",
+      "date": "2026-03-24",
+      "src_asn": 55805,
+      "src_asn_name": "MobiCom Corporation, Mongolia",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": true,
+      "ndt_rtt_ms": 36.744,
+      "ndt_throughput_mbps": 0.029386077474391602,
+      "ndt_loss_rate": 0.6088637508905455,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.526,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.17.109.226",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.083,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "103.17.109.254",
+          "asn": 55805,
+          "org": "MobiCom Corporation",
+          "ixp": "MIX_MNDC",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 5.067,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        10076,
+        56301,
+        55805
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": [
+        "MIX_MNDC"
+      ]
+    },
+    {
+      "reason": "Highest RTT (2,521 ms, AS24559 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_000000000009D2D6",
+      "date": "2026-03-05",
+      "src_asn": 24559,
+      "src_asn_name": "G-Mobile Corporation",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 2521.338,
+      "ndt_throughput_mbps": 0.038361514237942665,
+      "ndt_loss_rate": 0.0353122730573711,
+      "distance_km": 216.3963528553536,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.458,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.17.109.226",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.315,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "103.17.109.247",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.863,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        56301
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (871 Mbps, AS17882 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_00000000000DD503",
+      "date": "2026-03-26",
+      "src_asn": 17882,
+      "src_asn_name": "The first E-commerce and TriplePlay Service ISP in Mongolia.",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": true,
+      "ndt_rtt_ms": 5.506,
+      "ndt_throughput_mbps": 870.9920577342968,
+      "ndt_loss_rate": 0.027186596785646153,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.899,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "202.5.197.8",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 2.069,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.128.14.1",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 2.152,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "43.242.241.74",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 7.947,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "43.242.241.74",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 7.947,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        17882
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.6 ms, AS141681 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_000000000008B621",
+      "date": "2026-03-01",
+      "src_asn": 141681,
+      "src_asn_name": "",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 0.557,
+      "ndt_throughput_mbps": 28.75825396477034,
+      "ndt_loss_rate": 0.002755638678844896,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.589,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.17.109.226",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.014,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "103.17.109.139",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.098,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        56301
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (14,316 km, AS17882 \u2192 lhe152605)",
+      "id": "m-lab_1768830652_0000000000602CCA",
+      "date": "2026-04-30",
+      "src_asn": 17882,
+      "src_asn_name": "The first E-commerce and TriplePlay Service ISP in Mongolia.",
+      "dst_site": "lhe152605",
+      "dst_city": "Lahore",
+      "dst_country": "PK",
+      "dst_asn": 152605,
+      "reached_dst": true,
+      "ndt_rtt_ms": 312.573,
+      "ndt_throughput_mbps": 22.46188992029112,
+      "ndt_loss_rate": 0.1932383490033663,
+      "distance_km": 14316.155950086191,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "157.10.7.248",
+          "asn": 152605,
+          "org": "Z COM NETWORKS",
+          "ixp": "",
+          "country": "PK",
+          "city": "Lahore",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "110.93.205.184",
+          "asn": 38193,
+          "org": "Trans World Associates",
+          "ixp": "",
+          "country": "PK",
+          "city": "Lahore",
+          "rtt": 0.83,
+          "change": "as"
+        },
+        {
+          "ttl": 3,
+          "ip": "110.93.252.54",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 16.794,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "110.93.252.224",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 29.574,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "195.22.198.88",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "IT",
+          "city": "Palermo",
+          "rtt": 117.214,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "195.22.196.7",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 126.759,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "195.22.196.7",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 126.755,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "62.115.149.0",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 135.381,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "62.115.141.148",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 137.06,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "62.115.124.117",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 129.1,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "62.115.181.127",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Wiesbaden",
+          "rtt": 139.668,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "180.149.95.217",
+          "asn": 45204,
+          "org": "Gemnet",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 288.737,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "180.149.97.30",
+          "asn": 45204,
+          "org": "Gemnet",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 289.765,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "43.242.241.19",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 327.566,
+          "change": "as"
+        },
+        {
+          "ttl": 19,
+          "ip": "43.242.241.19",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 327.566,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        152605,
+        38193,
+        6762,
+        1299,
+        45204,
+        17882
+      ],
+      "country_path": [
+        "PK",
+        "IT",
+        "DE",
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (59.9%, AS24559 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_000000000012400D",
+      "date": "2026-04-24",
+      "src_asn": 24559,
+      "src_asn_name": "G-Mobile Corporation",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 37.163,
+      "ndt_throughput_mbps": 0.014401900235831563,
+      "ndt_loss_rate": 0.599460843779485,
+      "distance_km": 216.3963528553536,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.3,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.17.109.226",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.968,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "103.17.109.247",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.77,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        56301
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (2,296 ms, AS9934 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_000000000013B105",
+      "date": "2026-04-29",
+      "src_asn": 9934,
+      "src_asn_name": "Mongolia Telecom",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 2296.076,
+      "ndt_throughput_mbps": 0.013544320426988695,
+      "ndt_loss_rate": 0.01308149235800574,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.306,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.17.109.226",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.228,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "103.17.109.147",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.179,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        56301
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (871 Mbps, AS17882 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_00000000000DD503",
+      "date": "2026-04-02",
+      "src_asn": 17882,
+      "src_asn_name": "The first E-commerce and TriplePlay Service ISP in Mongolia.",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": true,
+      "ndt_rtt_ms": 5.506,
+      "ndt_throughput_mbps": 870.9920577342968,
+      "ndt_loss_rate": 0.027186596785646153,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.899,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "202.5.197.8",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 2.069,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.128.14.1",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 2.152,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "43.242.241.74",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 7.947,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "43.242.241.74",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 7.947,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        17882
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.6 ms, AS141681 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_000000000012D919",
+      "date": "2026-04-29",
+      "src_asn": 141681,
+      "src_asn_name": "",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 0.555,
+      "ndt_throughput_mbps": 88.03685894247025,
+      "ndt_loss_rate": 0.00012130753385926582,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 2.046,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.17.109.226",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.022,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "103.17.109.139",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.151,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        56301
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (18,286 km, AS10076 \u2192 tpe01)",
+      "id": "ndt-6dj6m_1777612080_0000000000128561",
+      "date": "2026-05-21",
+      "src_asn": 10076,
+      "src_asn_name": "ERDEMNET Mongolian National Research and Education Network",
+      "dst_site": "tpe01",
+      "dst_city": "Taipei",
+      "dst_country": "TW",
+      "dst_asn": 1659,
+      "reached_dst": true,
+      "ndt_rtt_ms": 235.863,
+      "ndt_throughput_mbps": 28.153125321542596,
+      "ndt_loss_rate": 0.10748615307104248,
+      "distance_km": 18285.77419744156,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.22.28.37",
+          "asn": 1659,
+          "org": "Taiwan Academic Network(TANet)",
+          "ixp": "",
+          "country": "TW",
+          "city": "Taipei",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.22.28.252",
+          "asn": 1659,
+          "org": "Taiwan Academic Network(TANet)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.459,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "192.168.162.17",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.991,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "203.64.255.97",
+          "asn": 1659,
+          "org": "Taiwan Academic Network(TANet)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 2.343,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "192.192.61.130",
+          "asn": 1659,
+          "org": "Taiwan Academic Network(TANet)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 3.174,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "192.192.61.30",
+          "asn": 1659,
+          "org": "Taiwan Academic Network(TANet)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 4.449,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "192.192.61.54",
+          "asn": 1659,
+          "org": "Taiwan Academic Network(TANet)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 5.847,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "192.192.68.62",
+          "asn": 1659,
+          "org": "Taiwan Academic Network(TANet)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 34.808,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "184.104.199.10",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo / Narita",
+          "rtt": 126.693,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "184.105.213.117",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "US",
+          "city": "Seattle",
+          "rtt": 141.049,
+          "change": "country"
+        },
+        {
+          "ttl": 13,
+          "ip": "62.115.181.197",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 172.293,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "62.115.132.154",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 196.556,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "62.115.132.134",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 253.84,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "62.115.132.134",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 266.427,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "62.115.133.239",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 410.232,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "62.115.122.139",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 406.093,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "62.115.124.119",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 426.172,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "62.115.124.119",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 231.916,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "180.149.95.217",
+          "asn": 45204,
+          "org": "Gemnet",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 232.224,
+          "change": "as"
+        },
+        {
+          "ttl": 22,
+          "ip": "180.149.92.74",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 234.125,
+          "change": ""
+        },
+        {
+          "ttl": 23,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 24,
+          "ip": "180.149.95.138",
+          "asn": 45204,
+          "org": "Gemnet",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 416.151,
+          "change": ""
+        },
+        {
+          "ttl": 25,
+          "ip": "202.5.197.193",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 466.146,
+          "change": "as"
+        },
+        {
+          "ttl": 26,
+          "ip": "202.5.197.193",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 416.189,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        1659,
+        6939,
+        1299,
+        45204,
+        10076
+      ],
+      "country_path": [
+        "TW",
+        "JP",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (65.5%, AS17882 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_0000000000166117",
+      "date": "2026-05-13",
+      "src_asn": 17882,
+      "src_asn_name": "The first E-commerce and TriplePlay Service ISP in Mongolia.",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3.0,
+      "ndt_throughput_mbps": 0.06883707594191878,
+      "ndt_loss_rate": 0.6554125342899346,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 4.099,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "202.5.197.8",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 2.158,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.128.14.17",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 1.899,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.128.14.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 1.095,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "10.128.14.102",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 1.426,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (2,296 ms, AS9934 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_000000000013B105",
+      "date": "2026-05-03",
+      "src_asn": 9934,
+      "src_asn_name": "Mongolia Telecom",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 2296.076,
+      "ndt_throughput_mbps": 0.013544320426988695,
+      "ndt_loss_rate": 0.01308149235800574,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.306,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.17.109.226",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.228,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "103.17.109.147",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.179,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        56301
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (846 Mbps, AS17882 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_000000000013DD49",
+      "date": "2026-05-03",
+      "src_asn": 17882,
+      "src_asn_name": "The first E-commerce and TriplePlay Service ISP in Mongolia.",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1.672,
+      "ndt_throughput_mbps": 846.2253240957131,
+      "ndt_loss_rate": 0.0012578423747058576,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 2.294,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "202.5.197.8",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 27.49,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.128.14.1",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 18.629,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "202.70.41.57",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 19.966,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "202.70.41.57",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 19.966,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        17882
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.5 ms, AS141681 \u2192 uln10076)",
+      "id": "ubuntu_1759196860_000000000017766E",
+      "date": "2026-05-29",
+      "src_asn": 141681,
+      "src_asn_name": "",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 0.501,
+      "ndt_throughput_mbps": 35.961743675184216,
+      "ndt_loss_rate": 0.003886512902482683,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 1.063,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.17.109.226",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulan Bator",
+          "rtt": 0.895,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "103.17.109.139",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 1.171,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        56301
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (14,519 km, AS9934 \u2192 icn02)",
+      "id": "ndt-virtual-8qd66_1777532835_0000000000399D30",
+      "date": "2026-06-02",
+      "src_asn": 9934,
+      "src_asn_name": "Mongolia Telecom",
+      "dst_site": "icn02",
+      "dst_city": "Seoul",
+      "dst_country": "KR",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 110.222,
+      "ndt_throughput_mbps": 32.27550911124864,
+      "ndt_loss_rate": 0.012202022080485243,
+      "distance_km": 8773.410479050814,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.29.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "72.14.239.222",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 34.598,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "117.103.177.17",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 32.699,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "117.103.177.17",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 33.054,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "129.250.5.165",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 32.992,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "153.254.88.165",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 109.121,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "103.239.176.58",
+          "asn": 10099,
+          "org": "China Unicom Global",
+          "ixp": "",
+          "country": "HK",
+          "city": "Hong Kong",
+          "rtt": 100.657,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "103.77.20.90",
+          "asn": 10099,
+          "org": "China Unicom Global",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 101.997,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "103.194.176.66",
+          "asn": 58439,
+          "org": "ICNC",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 108.673,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "183.177.97.22",
+          "asn": 58439,
+          "org": "ICNC",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 109.197,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        15169,
+        2914,
+        10099,
+        58439
+      ],
+      "country_path": [
+        "JP",
+        "HK",
+        "JP",
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (61.3%, AS17882 \u2192 uln10076)",
+      "id": "ubuntu_1759196860_00000000001CE4DA",
+      "date": "2026-06-30",
+      "src_asn": 17882,
+      "src_asn_name": "The first E-commerce and TriplePlay Service ISP in Mongolia.",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 48.808,
+      "ndt_throughput_mbps": 0.025726890077409813,
+      "ndt_loss_rate": 0.613207146797946,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.347,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "202.5.197.8",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 2.215,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.128.14.17",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 6.324,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.128.14.41",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 1.768,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,362 ms, AS55805 \u2192 icn02)",
+      "id": "ndt-virtual-v84bg_1782293688_000000000001B6A7",
+      "date": "2026-06-26",
+      "src_asn": 55805,
+      "src_asn_name": "MobiCom Corporation, Mongolia",
+      "dst_site": "icn02",
+      "dst_city": "Seoul",
+      "dst_country": "KR",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 3361.984,
+      "ndt_throughput_mbps": 0.025888034776139695,
+      "ndt_loss_rate": 0.016990560799555802,
+      "distance_km": 2923.0862607767885,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.29.0.103",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "64.233.174.23",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "HK",
+          "city": "Hong Kong",
+          "rtt": 99.672,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "27.123.212.37",
+          "asn": 55805,
+          "org": "MobiCom Corporation",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 103.397,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        15169,
+        55805
+      ],
+      "country_path": [
+        "HK",
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (654 Mbps, AS17882 \u2192 uln10076)",
+      "id": "ubuntu_1759196860_00000000001CA89F",
+      "date": "2026-06-28",
+      "src_asn": 17882,
+      "src_asn_name": "The first E-commerce and TriplePlay Service ISP in Mongolia.",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1.733,
+      "ndt_throughput_mbps": 653.9629277549429,
+      "ndt_loss_rate": 0.0001568639575730736,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.983,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "202.5.197.8",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.906,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.128.14.1",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 1.872,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "202.70.40.227",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 3.23,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "202.70.40.227",
+          "asn": 17882,
+          "org": "Univision Mongolia",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 3.23,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        17882
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.5 ms, AS141681 \u2192 uln10076)",
+      "id": "ubuntu_1759196860_00000000001A1A08",
+      "date": "2026-06-09",
+      "src_asn": 141681,
+      "src_asn_name": "",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 0.497,
+      "ndt_throughput_mbps": 86.6144280398307,
+      "ndt_loss_rate": 0.00036313602644341285,
+      "distance_km": 11.472306508562472,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.124,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.17.109.226",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.835,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "103.17.109.139",
+          "asn": 56301,
+          "org": "National Data Center",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 0.885,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        10076,
+        56301
+      ],
+      "country_path": [
+        "MN"
+      ],
+      "ixps": []
+    }
+  ]
+}

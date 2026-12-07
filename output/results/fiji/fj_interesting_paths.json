@@ -1,0 +1,3237 @@
+{
+  "november_2025": [
+    {
+      "reason": "Longest geographic path (5,677 km, AS4638 \u2192 wlg02)",
+      "id": "ndt-jk25z_1761663345_0000000000012FFF",
+      "date": "2025-11-01",
+      "src_asn": 4638,
+      "src_asn_name": "Telecom Fiji Limited",
+      "dst_site": "wlg02",
+      "dst_city": "Wellington",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": false,
+      "ndt_rtt_ms": 87.424,
+      "ndt_throughput_mbps": 14.32344928496849,
+      "ndt_loss_rate": 0.05164201998012479,
+      "distance_km": 5676.726888286952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.75",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Wellington",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.65",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Christchurch",
+          "rtt": 35.129,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "113.29.115.254",
+          "asn": 3549,
+          "org": "Lumen AS 3549",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 52.358,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "113.29.115.253",
+          "asn": 3549,
+          "org": "Lumen AS 3549",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 35.918,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "66.28.4.41",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 36.145,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.47.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 40.346,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "154.18.97.2",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 40.306,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "202.137.178.157",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 77.562,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "202.137.178.158",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 76.891,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        38022,
+        3549,
+        174
+      ],
+      "country_path": [
+        "NZ",
+        "AU",
+        "FJ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (55.5%, AS14593 \u2192 akl01)",
+      "id": "ndt-bvhwm_1761080218_0000000000097DAB",
+      "date": "2025-11-01",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 87.046,
+      "ndt_throughput_mbps": 0.09006008976187754,
+      "ndt_loss_rate": 0.5550685010777888,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 4.336,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 4.239,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 11.185,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 28.485,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.786,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.771,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 61.043,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.41",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.849,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,026 ms, AS45355 \u2192 akl01)",
+      "id": "ndt-bvhwm_1761080218_000000000009A990",
+      "date": "2025-11-01",
+      "src_asn": 45355,
+      "src_asn_name": "Digicel Pacific Ltd",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4025.888,
+      "ndt_throughput_mbps": 0.28701767312839294,
+      "ndt_loss_rate": 0.162341374185435,
+      "distance_km": 5520.78606657313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 36.06,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 37.468,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        38022
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Highest throughput (308 Mbps, AS4638 \u2192 akl01)",
+      "id": "ndt-ksn6d_1761336843_000000000006E18A",
+      "date": "2025-11-01",
+      "src_asn": 4638,
+      "src_asn_name": "Telecom Fiji Limited",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 75.85,
+      "ndt_throughput_mbps": 307.5281736463056,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 5522.247870575051,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.37",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 36.043,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 37.15,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "45.127.172.239",
+          "asn": 45349,
+          "org": "Telecom Fiji AS45349",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 74.497,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "202.137.178.160",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 73.173,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "202.137.178.63",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 76.191,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "119.235.65.170",
+          "asn": 4638,
+          "org": "Telecom Fiji AS4638",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 76.191,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        45349,
+        4638
+      ],
+      "country_path": [
+        "NZ",
+        "AU",
+        "FJ"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (61.3 ms, AS14593 \u2192 akl01)",
+      "id": "ndt-ksn6d_1761336843_00000000000205BB",
+      "date": "2025-11-01",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 61.315,
+      "ndt_throughput_mbps": 74.96028460157146,
+      "ndt_loss_rate": 0.07097090145519158,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.37",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 4.485,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 4.299,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 11.381,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 28.657,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.834,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.907,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 29.066,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.37",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.869,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    }
+  ],
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (5,658 km, AS45355 \u2192 wlg02)",
+      "id": "ndt-9jjhk_1768297219_00000000001228FC",
+      "date": "2026-02-02",
+      "src_asn": 45355,
+      "src_asn_name": "Digicel Pacific Ltd",
+      "dst_site": "wlg02",
+      "dst_city": "Wellington",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3635.578,
+      "ndt_throughput_mbps": 0.01268782490801627,
+      "ndt_loss_rate": 0.07946278679350867,
+      "distance_km": 5658.401280620923,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.75",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Wellington",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.65",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Christchurch",
+          "rtt": 43.12,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 44.397,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        38022
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (59.2%, AS14593 \u2192 akl01)",
+      "id": "ndt-frhw9_1768249710_00000000001C1876",
+      "date": "2026-02-05",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 69.156,
+      "ndt_throughput_mbps": 0.05072158718834389,
+      "ndt_loss_rate": 0.5915930082431224,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 4.412,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 4.299,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 11.178,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 28.618,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.761,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.799,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 91.669,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.41",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.841,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,840 ms, AS45355 \u2192 akl01)",
+      "id": "ndt-q5cqf_1770416170_000000000004D03E",
+      "date": "2026-02-11",
+      "src_asn": 45355,
+      "src_asn_name": "Digicel Pacific Ltd",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4840.474,
+      "ndt_throughput_mbps": 0.16792543383263028,
+      "ndt_loss_rate": 0.16210045662100456,
+      "distance_km": 5520.78606657313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.37",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 36.264,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 37.318,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        38022
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Highest throughput (216 Mbps, AS14593 \u2192 akl01)",
+      "id": "ndt-k7vlj_1768318653_00000000001DD298",
+      "date": "2026-02-10",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 64.013,
+      "ndt_throughput_mbps": 216.12958345045837,
+      "ndt_loss_rate": 0.011553342516042772,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.11",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 4.368,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 4.292,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 11.581,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 28.577,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.777,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.843,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 29.128,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.41",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.816,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (59.8 ms, AS14593 \u2192 akl01)",
+      "id": "ndt-q5cqf_1768270983_0000000000128A9F",
+      "date": "2026-02-02",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 59.751,
+      "ndt_throughput_mbps": 80.15247589341406,
+      "ndt_loss_rate": 0.12807551114557297,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.37",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 4.443,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 4.311,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 11.404,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 28.572,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.808,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.763,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 29.041,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.41",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.907,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (5,748 km, AS38442 \u2192 akl01)",
+      "id": "ndt-jl68q_1772148811_00000000001B96C2",
+      "date": "2026-03-23",
+      "src_asn": 38442,
+      "src_asn_name": "Vodafone Fiji Limited",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 99.967,
+      "ndt_throughput_mbps": 0.67951581365753,
+      "ndt_loss_rate": 0.0007246918552352656,
+      "distance_km": 5748.25680588863,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.11",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 51.534,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 36.534,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "45.127.172.180",
+          "asn": 38442,
+          "org": "Vodafone Fiji",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 75.43,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "183.81.136.249",
+          "asn": 38442,
+          "org": "Vodafone Fiji",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 75.84,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "183.81.136.184",
+          "asn": 38442,
+          "org": "Vodafone Fiji",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nandi",
+          "rtt": 75.736,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "183.81.140.42",
+          "asn": 38442,
+          "org": "Vodafone Fiji",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 75.077,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        38022,
+        38442
+      ],
+      "country_path": [
+        "NZ",
+        "AU",
+        "FJ"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (61.8%, AS14593 \u2192 akl01)",
+      "id": "ndt-jl68q_1772148811_000000000015BD23",
+      "date": "2026-03-17",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 71.031,
+      "ndt_throughput_mbps": 0.029987019734876764,
+      "ndt_loss_rate": 0.6176142433234422,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.11",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 4.622,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 4.248,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 11.564,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 28.621,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.796,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.811,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 21913.958,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.37",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 32.127,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,430 ms, AS45355 \u2192 akl01)",
+      "id": "ndt-4p5ml_1772168734_00000000002491BE",
+      "date": "2026-03-30",
+      "src_asn": 45355,
+      "src_asn_name": "Digicel Pacific Ltd",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4430.242,
+      "ndt_throughput_mbps": 0.16204644013833233,
+      "ndt_loss_rate": 0.162155989494119,
+      "distance_km": 5520.78606657313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 36.073,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 37.197,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        38022
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Highest throughput (236 Mbps, AS14593 \u2192 akl01)",
+      "id": "ndt-jl68q_1772148811_0000000000171434",
+      "date": "2026-03-19",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 70.02,
+      "ndt_throughput_mbps": 235.57524517835648,
+      "ndt_loss_rate": 0.0005787491890985811,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.11",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 4.205,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 4.277,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 10.478,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 28.606,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.864,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.862,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 80.8,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.39",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.933,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (59.9 ms, AS14593 \u2192 akl01)",
+      "id": "ndt-4p5ml_1772168734_000000000004CA24",
+      "date": "2026-03-09",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 59.888,
+      "ndt_throughput_mbps": 54.13277129526137,
+      "ndt_loss_rate": 0.023548816302446606,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 4.352,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 4.364,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 10.625,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 28.494,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.794,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.807,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 32.114,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.41",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.867,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (5,748 km, AS38442 \u2192 akl01)",
+      "id": "ndt-4p5ml_1772168734_00000000003AE01D",
+      "date": "2026-04-19",
+      "src_asn": 38442,
+      "src_asn_name": "Vodafone Fiji Limited",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 89.956,
+      "ndt_throughput_mbps": 3.566092259642697,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 5748.25680588863,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 36.003,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 36.404,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "45.127.172.180",
+          "asn": 38442,
+          "org": "Vodafone Fiji",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 75.438,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "183.81.136.249",
+          "asn": 38442,
+          "org": "Vodafone Fiji",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 75.795,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "183.81.136.184",
+          "asn": 38442,
+          "org": "Vodafone Fiji",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nandi",
+          "rtt": 78.834,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "183.81.140.42",
+          "asn": 38442,
+          "org": "Vodafone Fiji",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 75.218,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        38022,
+        38442
+      ],
+      "country_path": [
+        "NZ",
+        "AU",
+        "FJ"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (52.3%, AS14593 \u2192 akl01)",
+      "id": "ndt-xgq52_1772256686_00000000001E77B2",
+      "date": "2026-04-01",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 68.014,
+      "ndt_throughput_mbps": 0.0729521977419244,
+      "ndt_loss_rate": 0.5228994315943497,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.37",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 4.254,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 4.249,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 10.467,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 28.506,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.876,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.718,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 53.688,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.41",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.933,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,430 ms, AS45355 \u2192 akl01)",
+      "id": "ndt-4p5ml_1772168734_00000000002491BE",
+      "date": "2026-04-02",
+      "src_asn": 45355,
+      "src_asn_name": "Digicel Pacific Ltd",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4430.242,
+      "ndt_throughput_mbps": 0.16204644013833233,
+      "ndt_loss_rate": 0.162155989494119,
+      "distance_km": 5520.78606657313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 36.073,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 37.197,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        38022
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Highest throughput (315 Mbps, AS4638 \u2192 akl01)",
+      "id": "ndt-jl68q_1772148811_0000000000340EFC",
+      "date": "2026-04-16",
+      "src_asn": 4638,
+      "src_asn_name": "Telecom Fiji Limited",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 74.876,
+      "ndt_throughput_mbps": 315.40342535527634,
+      "ndt_loss_rate": 0.00011023557873551657,
+      "distance_km": 5639.512727785627,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.11",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 36.15,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 37.264,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "45.127.172.239",
+          "asn": 45349,
+          "org": "Telecom Fiji AS45349",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 74.111,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "202.137.178.158",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 73.369,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "202.137.178.63",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 76.247,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "119.235.65.170",
+          "asn": 4638,
+          "org": "Telecom Fiji AS4638",
+          "ixp": "",
+          "country": "FJ",
+          "city": "Nukualofa",
+          "rtt": 76.247,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        45349,
+        4638
+      ],
+      "country_path": [
+        "NZ",
+        "AU",
+        "FJ"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (59.5 ms, AS14593 \u2192 akl01)",
+      "id": "ndt-sb8fc_1772256686_0000000000425892",
+      "date": "2026-04-29",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 59.538,
+      "ndt_throughput_mbps": 215.76139356945478,
+      "ndt_loss_rate": 0.012102883272293821,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.37",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 4.351,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 4.365,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Manukau",
+          "rtt": 10.57,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 28.579,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.808,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.907,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.938,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.37",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.876,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (26,532 km, AS14593 \u2192 oma396982)",
+      "id": "mlab1-oma03_1762199122_0000000000A1EB45",
+      "date": "2026-05-24",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "oma396982",
+      "dst_city": "Council Bluffs",
+      "dst_country": "US",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 216.68,
+      "ndt_throughput_mbps": 79.45863994854682,
+      "ndt_loss_rate": 4.23950044672492e-05,
+      "distance_km": 26532.056673066967,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.128.0.2",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "192.178.97.144",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 184.025,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "206.224.66.41",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 183.192,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.224.69.73",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "US",
+          "city": "Chicago",
+          "rtt": 182.529,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        15169,
+        14593
+      ],
+      "country_path": [
+        "AU",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (47.8%, AS45355 \u2192 akl01)",
+      "id": "ndt-5s7rp_1777533716_00000000000AC3D6",
+      "date": "2026-05-11",
+      "src_asn": 45355,
+      "src_asn_name": "Digicel Pacific Ltd",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": false,
+      "ndt_rtt_ms": 100.0,
+      "ndt_throughput_mbps": 0.22851180120889206,
+      "ndt_loss_rate": 0.4780100642310682,
+      "distance_km": 5520.78606657313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 36.082,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 37.388,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        38022
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Highest RTT (3,735 ms, AS45355 \u2192 akl01)",
+      "id": "ndt-5s7rp_1772168734_00000000004400FA",
+      "date": "2026-05-01",
+      "src_asn": 45355,
+      "src_asn_name": "Digicel Pacific Ltd",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3735.378,
+      "ndt_throughput_mbps": 0.029238102885164003,
+      "ndt_loss_rate": 0.018666560076744745,
+      "distance_km": 5520.78606657313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 35.858,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 37.162,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        38022
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Highest throughput (216 Mbps, AS14593 \u2192 akl01)",
+      "id": "ndt-sb8fc_1772256686_0000000000425892",
+      "date": "2026-05-04",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 59.538,
+      "ndt_throughput_mbps": 215.76139356945478,
+      "ndt_loss_rate": 0.012102883272293821,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.37",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 4.351,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 4.365,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 10.57,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 28.579,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.808,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.907,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.938,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.37",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 28.876,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (56.9 ms, AS14593 \u2192 akl01)",
+      "id": "ndt-5s7rp_1777533716_0000000000171EE5",
+      "date": "2026-05-24",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 56.937,
+      "ndt_throughput_mbps": 60.004028239273254,
+      "ndt_loss_rate": 0.09899849248114725,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 3.042,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 2.847,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 9.816,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 24.987,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 25.179,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 25.149,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 31.677,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.39",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 31.126,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (6,487 km, AS14593 \u2192 wlg02)",
+      "id": "ndt-4xw7d_1777619254_0000000000211492",
+      "date": "2026-06-08",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "wlg02",
+      "dst_city": "Wellington",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 89.055,
+      "ndt_throughput_mbps": 54.04612793253652,
+      "ndt_loss_rate": 0.008149164455109834,
+      "distance_km": 5890.833006968856,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.101",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Wellington",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.65",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Wellington",
+          "rtt": 0.351,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "103.94.95.25",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "WLG-IX_(Wellington_NZ)",
+          "country": "NZ",
+          "city": "Wellington",
+          "rtt": 9.627,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "206.148.24.248",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 31.7,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 31.898,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 31.932,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 12207.564,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "206.224.66.39",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 37.91,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "WLG-IX_(Wellington_NZ)"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (55.1%, AS14593 \u2192 akl01)",
+      "id": "ndt-8hjdp_1777533716_00000000003B58FA",
+      "date": "2026-06-22",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 81.072,
+      "ndt_throughput_mbps": 0.049606953790822174,
+      "ndt_loss_rate": 0.5514722284184698,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 3.069,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 2.98,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 9.903,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 24.87,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 25.174,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 25.231,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 25.534,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.41",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 25.253,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,210 ms, AS45355 \u2192 akl01)",
+      "id": "ndt-5s7rp_1777533716_00000000002C6381",
+      "date": "2026-06-08",
+      "src_asn": 45355,
+      "src_asn_name": "Digicel Pacific Ltd",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4209.823,
+      "ndt_throughput_mbps": 0.021684368548059853,
+      "ndt_loss_rate": 0.021703890489913544,
+      "distance_km": 5520.78606657313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 36.01,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "45.127.173.18",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "Equinix_Sydney",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 37.118,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        38022
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "Equinix_Sydney"
+      ]
+    },
+    {
+      "reason": "Highest throughput (208 Mbps, AS14593 \u2192 akl01)",
+      "id": "ndt-cqrnf_1777642171_00000000004590A8",
+      "date": "2026-06-30",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": true,
+      "ndt_rtt_ms": 67.974,
+      "ndt_throughput_mbps": 207.74715712856687,
+      "ndt_loss_rate": 0.0012312227441758114,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.37",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 3.037,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 2.876,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 9.74,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 24.918,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 25.172,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 25.243,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 25.534,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.66.41",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 31.467,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409,
+        14593
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (56.6 ms, AS14593 \u2192 akl01)",
+      "id": "ndt-8hjdp_1777533716_00000000003BFFFA",
+      "date": "2026-06-26",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "akl01",
+      "dst_city": "Auckland",
+      "dst_country": "NZ",
+      "dst_asn": 38022,
+      "reached_dst": false,
+      "ndt_rtt_ms": 56.577,
+      "ndt_throughput_mbps": 57.329065226916356,
+      "ndt_loss_rate": 0.052370029484817865,
+      "distance_km": 5593.488255016149,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "163.7.129.24",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "163.7.129.1",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Hamilton",
+          "rtt": 3.064,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "43.243.21.50",
+          "asn": 38022,
+          "org": "REANNZ",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 2.87,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "43.243.21.82",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "AKL-IX_(Auckland_NZ)",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 9.96,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.148.24.245",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 24.944,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.148.24.235",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "NZ",
+          "city": "Auckland",
+          "rtt": 25.239,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "206.148.24.200",
+          "asn": 7578,
+          "org": "Global Secure Layer Access",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 25.231,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 33099.779,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "160.202.164.227",
+          "asn": 137409,
+          "org": "Global Secure Layer",
+          "ixp": "",
+          "country": "AU",
+          "city": "Sydney",
+          "rtt": 25.203,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        38022,
+        137409,
+        7578,
+        137409
+      ],
+      "country_path": [
+        "NZ",
+        "AU"
+      ],
+      "ixps": [
+        "AKL-IX_(Auckland_NZ)"
+      ]
+    }
+  ]
+}

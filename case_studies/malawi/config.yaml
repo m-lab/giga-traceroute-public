@@ -1,0 +1,203 @@
+# Malawi GIGA School Traceroute Analysis
+# ======================================
+
+country_code: "MW"
+country_name: "Malawi"
+
+school_ip_lists:
+  - label: "all"
+    source: "bigquery"
+    iso3_code: "MWI"
+
+data_periods:
+  - label: "January 2025"
+    parquet: "output/cache/giga_MW_january2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-01-01"
+    date_end: "2025-01-31"
+
+  - label: "February 2025"
+    parquet: "output/cache/giga_MW_february2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-02-01"
+    date_end: "2025-02-28"
+
+  - label: "March 2025"
+    parquet: "output/cache/giga_MW_march2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-03-01"
+    date_end: "2025-03-31"
+
+  - label: "April 2025"
+    parquet: "output/cache/giga_MW_april2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-04-01"
+    date_end: "2025-04-30"
+
+  - label: "May 2025"
+    parquet: "output/cache/giga_MW_may2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-05-01"
+    date_end: "2025-05-31"
+
+  - label: "June 2025"
+    parquet: "output/cache/giga_MW_june2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-06-01"
+    date_end: "2025-06-30"
+
+  - label: "July 2025"
+    parquet: "output/cache/giga_MW_july2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-07-01"
+    date_end: "2025-07-31"
+
+  - label: "August 2025"
+    parquet: "output/cache/giga_MW_august2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-08-01"
+    date_end: "2025-08-31"
+
+  - label: "September 2025"
+    parquet: "output/cache/giga_MW_september2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-09-01"
+    date_end: "2025-09-30"
+
+  - label: "October 2025"
+    parquet: "output/cache/giga_MW_october2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-10-01"
+    date_end: "2025-10-31"
+
+  - label: "November 2025"
+    parquet: "output/cache/giga_MW_2025-11.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-11-01"
+    date_end: "2025-11-30"
+
+  - label: "December 2025"
+    parquet: "output/cache/giga_MW_december2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-12-01"
+    date_end: "2025-12-31"
+
+  - label: "January 2026"
+    parquet: "output/cache/giga_MW_january2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-01-01"
+    date_end: "2026-01-31"
+
+  - label: "February 2026"
+    parquet: "output/cache/giga_MW_february2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-02-01"
+    date_end: "2026-02-28"
+  - label: "March 2026"
+    parquet: "output/cache/giga_MW_march2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-03-01"
+    date_end: "2026-03-31"
+  - label: "April 2026"
+    parquet: "output/cache/giga_MW_april2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-04-01"
+    date_end: "2026-04-30"
+  - label: "May 2026"
+    parquet: "output/cache/giga_MW_may2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-05-01"
+    date_end: "2026-05-31"
+  - label: "June 2026"
+    parquet: "output/cache/giga_MW_june2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-06-01"
+    date_end: "2026-06-30"
+
+  - label: "July 2026"
+    parquet: "output/cache/giga_MW_july2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-07-01"
+    date_end: "2026-07-31"
+
+  - label: "August 2026"
+    parquet: "output/cache/giga_MW_august2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-08-01"
+    date_end: "2026-08-31"
+
+  - label: "September 2026"
+    parquet: "output/cache/giga_MW_september2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-09-01"
+    date_end: "2026-09-30"
+
+  - label: "October 2026"
+    parquet: "output/cache/giga_MW_october2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-10-01"
+    date_end: "2026-10-31"
+
+  - label: "November 2026"
+    parquet: "output/cache/giga_MW_november2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-11-01"
+    date_end: "2026-11-30"
+servers:
+  local: []
+  international:
+    - site: "mpm02"
+      city: "Maputo"
+
+server_hosting_asns: [396982, 15169, 37223]
+
+map_viewport:
+  center_lat: -15
+  center_lon: 35
+  lat_range: [-30, 0]
+  lon_range: [20, 50]
+
+representative_paths:
+  - label: "Airtel Malawi -> Maputo"
+    dst_site: "mpm02"
+    src_asn: 37440
+  - label: "Telekom Networks Malawi -> Maputo"
+    dst_site: "mpm02"
+    src_asn: 37294
+  - label: "Starlink -> Maputo"
+    dst_site: "mpm02"
+    src_asn: 14593
+
+asn_colors:
+  37440: "#4285F4"   # Airtel Malawi
+  37294: "#0F9D58"   # Telekom Networks Malawi
+  14593: "#212121"   # Starlink
+  37223: "#009688"   # Maputo server ASN
+  15169: "#9E9E9E"   # Google
+  396982: "#9E9E9E"  # Google/M-Lab
+
+output_dir: "output/plots"
+results_dir: "output/results/malawi"

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How often a school's own IP answers a probe, against how often the path merely reaches the school's network — 25 GIGA countries, August 2026.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%A1%3C/text%3E%3C/svg%3E">
+
+<title>School IP Responsiveness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root {
+  --ground: #f6f8f9;
+  --surface: #ffffff;
+  --ink: #17222b;
+  --ink-soft: #4a5a66;
+  --ink-faint: #75858f;
+  --rule: #dfe5e8;
+  --rule-strong: #c3ced4;
+  --accent: #0f6b7a;
+  --accent-soft: #e2eef0;
+  --low: #a23b32;
+  --mid: #c08a2e;
+  --high: #2e7d52;
+  --bar-ip: rgba(15, 107, 122, .20);
+  --bar-asn: rgba(46, 125, 82, .20);
+  --bar-meas: rgba(117, 133, 143, .20);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #11181d;
+    --surface: #18222a;
+    --ink: #e6edf1;
+    --ink-soft: #a8b8c2;
+    --ink-faint: #8093a0;
+    --rule: #2a3740;
+    --rule-strong: #3b4b56;
+    --accent: #5fc3d4;
+    --accent-soft: #1b2f36;
+    --low: #e08a80;
+    --mid: #e0b467;
+    --high: #78c79b;
+    --bar-ip: rgba(95, 195, 212, .22);
+    --bar-asn: rgba(120, 199, 155, .22);
+    --bar-meas: rgba(128, 147, 160, .20);
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #11181d;
+  --surface: #18222a;
+  --ink: #e6edf1;
+  --ink-soft: #a8b8c2;
+  --ink-faint: #8093a0;
+  --rule: #2a3740;
+  --rule-strong: #3b4b56;
+  --accent: #5fc3d4;
+  --accent-soft: #1b2f36;
+  --low: #e08a80;
+  --mid: #e0b467;
+  --high: #78c79b;
+  --bar-ip: rgba(95, 195, 212, .22);
+  --bar-asn: rgba(120, 199, 155, .22);
+  --bar-meas: rgba(128, 147, 160, .20);
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--ground);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 40px 24px 72px;
+}
+.wrap { max-width: 1080px; margin: 0 auto; display: flex;
+        flex-direction: column; gap: 26px; }
+
+header { display: flex; flex-direction: column; align-items: stretch;
+         gap: 6px; max-width: none; text-align: center; }
+.eyebrow {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600;
+}
+h1 {
+  font-family: Newsreader, Georgia, serif;
+  font-size: clamp(30px, 4.4vw, 42px); font-weight: 600;
+  line-height: 1.14; margin: 0; text-wrap: balance;
+  letter-spacing: -.012em;
+}
+.standfirst {
+  font-family: Newsreader, Georgia, serif;
+  font-size: 18px; color: var(--ink-soft);
+  margin: 2px auto 0; max-width: none; font-style: italic;
+  text-wrap: pretty;
+}
+
+.stats { display: flex; flex-wrap: wrap; gap: 0;
+         border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); }
+.stat { flex: 1 1 140px; padding: 13px 18px 12px;
+        border-right: 1px solid var(--rule); }
+.stat:last-child { border-right: none; }
+.stat dt { font-family: "IBM Plex Mono", monospace; font-size: 10.5px;
+           letter-spacing: .1em; text-transform: uppercase;
+           color: var(--ink-faint); margin: 0 0 3px; }
+.stat dd { font-family: "IBM Plex Mono", monospace; font-size: 21px;
+           font-weight: 500; margin: 0; font-variant-numeric: tabular-nums; }
+
+.caveat {
+  background: var(--surface); border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  padding: 16px 20px; display: flex; flex-direction: column; gap: 9px;
+}
+.caveat p { margin: 0; font-size: 13.5px; color: var(--ink-soft);
+            max-width: none; }
+.caveat strong { color: var(--ink); font-weight: 600; }
+.caveat code { font-family: "IBM Plex Mono", monospace; font-size: 12.5px;
+               background: var(--accent-soft); padding: 1px 5px;
+               border-radius: 2px; color: var(--ink); }
+
+.tablewrap { overflow-x: auto; background: var(--surface);
+             border: 1px solid var(--rule); }
+table { border-collapse: collapse; width: 100%; min-width: 760px; }
+caption { text-align: left; padding: 15px 18px 12px;
+          border-bottom: 1px solid var(--rule); }
+caption .ct { font-family: Newsreader, Georgia, serif; font-size: 19px;
+              font-weight: 600; color: var(--ink); display: block; }
+caption .cs { font-size: 12.5px; color: var(--ink-faint); }
+th, td { padding: 8px 14px; text-align: left; font-size: 13.5px;
+         border-bottom: 1px solid var(--rule); }
+thead th {
+  font-family: "IBM Plex Mono", monospace; font-size: 10.5px;
+  letter-spacing: .07em; text-transform: uppercase; font-weight: 600;
+  color: var(--ink-faint); vertical-align: bottom;
+  border-bottom: 1px solid var(--rule-strong); white-space: nowrap;
+}
+thead th.num, td.num { text-align: right; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover td { background: var(--accent-soft); }
+td.cc { font-family: "IBM Plex Mono", monospace; font-size: 12.5px;
+        color: var(--ink-faint); font-weight: 500; }
+td.country { font-weight: 500; }
+td.num { font-family: "IBM Plex Mono", monospace;
+         font-variant-numeric: tabular-nums; position: relative;
+         white-space: nowrap; }
+td.num .val { position: relative; }
+td.num .na { color: var(--ink-faint); }
+.bar { position: absolute; right: 0; top: 4px; bottom: 4px;
+       border-radius: 1px; }
+.bar.ip { background: var(--bar-ip); }
+.bar.asn { background: var(--bar-asn); }
+.bar.meas { background: var(--bar-meas); }
+
+/* Atlas validation: a different instrument, a different month, a
+   different population. Set apart so it cannot be read as another
+   variant of the proxy columns beside it. */
+th.atlas, td.atlas { border-left: 1px solid var(--rule-strong); }
+th.atlas { color: var(--accent); }
+td.atlas .sub { display: block; font-size: 10px; color: var(--ink-faint);
+                font-variant-numeric: tabular-nums; }
+td.atlas.na { color: var(--ink-faint); }
+
+footer { font-size: 12.5px; color: var(--ink-faint);
+         border-top: 1px solid var(--rule); padding-top: 14px;
+         display: flex; flex-direction: column; gap: 5px; }
+footer code { font-family: "IBM Plex Mono", monospace; font-size: 12px; }
+@media (max-width: 640px) { body { padding: 26px 14px 48px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="eyebrow">GIGA · M-Lab · August 2026</span>
+  <h1>School IP responsiveness across 25 GIGA countries</h1>
+  <p class="standfirst">How often a school's own address answers a probe, against
+  how often the path merely reaches the school's network. RIPE Atlas now probes
+  nine of these countries directly: the gap is real, it sits at the last hop, and
+  it is not caused by measuring from abroad.</p>
+</header>
+
+<dl class="stats">
+  <div class="stat"><dt>Countries</dt><dd>25</dd></div>
+  <div class="stat"><dt>Client IPs</dt><dd>137,734</dd></div>
+  <div class="stat"><dt>Measurements</dt><dd>606,129</dd></div>
+  <div class="stat"><dt>Month</dt><dd>2026-08</dd></div>
+</dl>
+
+<div class="caveat">
+  <p><strong>This is a pingable-proxy, not ping.</strong> The signal is
+  traceroute destination reachability from M-Lab scamper traces, not ICMP echo —
+  no ICMP data exists for these IPs. An IP counts as responsive in a month when
+  at least half of its measurements answered.</p>
+  <p><strong>The ASN column is about the client's network.</strong>
+  <code>is_reaching_dst_asn</code> means the forward path reached the
+  <em>school's</em> ASN, not the server's, despite how the column is named.</p>
+  <p><strong>These are Giga Meter client IPs, not schools.</strong> The
+  population is every Giga Meter client IP measured in the country, which is
+  broader than the school registry — month-matched, 59.6% of IP-months are
+  registry-listed. Counts are also IP-keyed, and the IP-to-school ratio across
+  this corpus runs 0.92× to 11.6× with no consistent direction. Registry-filtered
+  figures are unavailable for this month: the registry snapshots stop at
+  2026-05.</p>
+</div>
+
+<div class="caveat">
+  <p><strong>The two right-hand columns are a different instrument.</strong>
+  RIPE Atlas sent real ICMP echo to a stratified sample of these IPs &mdash;
+  1,002 targets, 3,489 probe results, from probes inside the country and
+  from probes beside the M-Lab server that originally measured them.
+  <em>Atlas confirms</em> is the share of proxy-responsive IPs that answered;
+  <em>Atlas false neg.</em> is the share of proxy-<em>unresponsive</em> IPs
+  that answered anyway, with a 95% Wilson interval.</p>
+  <p><strong>Only nine countries can be validated at all.</strong> Rwanda,
+  Belize, Dominica, Grenada and St Vincent have no RIPE Atlas probes; Malawi,
+  Botswana, Fiji, Lesotho, Trinidad and St Lucia have one or two, so
+  &ldquo;nearby&rdquo; is not nearby. Rwanda (3.0%) and Malawi (2.0%) are among
+  the most striking figures in this table and are exactly the ones this method
+  cannot check. A dash means not measured, never &ldquo;zero&rdquo;.</p>
+  <p><strong>Different month, different sample.</strong> The proxy columns are
+  August 2026 over every IP. The Atlas columns sample September 2026, because
+  only 3.5&ndash;24% of a month's client IPs survive into the next one &mdash;
+  probing August's list in September measures whoever holds the address now.
+  <strong>IPv6 targets are excluded entirely:</strong> every one is an RFC 4941
+  privacy address that has rotated away by probe time (0 of 247 answered), so
+  scoring them would score a dead address.</p>
+  <p><strong>Measuring from inside the country changed nothing.</strong> Near
+  and far probes differed by <code>+0.009</code> across 3,489 results. Traces
+  cross the international path and stop at the customer gateway one hop from
+  the target, so the unreachability is at the edge &mdash; not in transit, and
+  not an artifact of M-Lab's vantage point.</p>
+</div>
+
+<div class="tablewrap">
+<table>
+  <caption>
+    <span class="ct">Responsiveness by country — August 2026</span>
+    <span class="cs">Sorted by IP-level responsiveness. The two Atlas columns
+    are an independent ICMP check on a September sample; a dash means the
+    country has too few RIPE Atlas probes to measure. Per-measurement column
+    pools every probe rather than giving each IP one vote; where it diverges
+    from the IP column, a few high-volume IPs dominate.</span>
+  </caption>
+  <thead>
+    <tr>
+      <th>Code</th>
+      <th>Country</th>
+      <th class="num">IPs measured</th>
+      <th class="num">Responsive (IP)</th>
+      <th class="num">Responsive (ASN)</th>
+      <th class="num">Responsive (IP, per-meas.)</th>
+      <th class="num">Measurements</th>
+      <th class="num atlas">Atlas confirms</th>
+      <th class="num atlas">Atlas false neg.</th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr><td class="cc">NA</td><td class="country">Namibia</td><td class="num plain">445</td><td class="num"><span class="bar ip" style="width:54.4%"></span><span class="val">54.4%</span></td><td class="num"><span class="bar asn" style="width:98.4%"></span><span class="val">98.4%</span></td><td class="num"><span class="bar meas" style="width:85.5%"></span><span class="val">85.5%</span></td><td class="num plain">3,227</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">MD</td><td class="country">Moldova</td><td class="num plain">572</td><td class="num"><span class="bar ip" style="width:52.6%"></span><span class="val">52.6%</span></td><td class="num"><span class="bar asn" style="width:63.6%"></span><span class="val">63.6%</span></td><td class="num"><span class="bar meas" style="width:80.9%"></span><span class="val">80.9%</span></td><td class="num plain">4,234</td><td class="num atlas"><span class="val">96%</span><span class="sub">n=198</span></td><td class="num atlas"><span class="val">4.8%</span><span class="sub">2.4–9.1</span></td></tr>
+    <tr><td class="cc">KE</td><td class="country">Kenya</td><td class="num plain">18,328</td><td class="num"><span class="bar ip" style="width:27.4%"></span><span class="val">27.4%</span></td><td class="num"><span class="bar asn" style="width:77.4%"></span><span class="val">77.4%</span></td><td class="num"><span class="bar meas" style="width:37.2%"></span><span class="val">37.2%</span></td><td class="num plain">98,857</td><td class="num atlas"><span class="val">85%</span><span class="sub">n=73</span></td><td class="num atlas"><span class="val">0.0%</span><span class="sub">0.0–8.6</span></td></tr>
+    <tr><td class="cc">BA</td><td class="country">Bosnia and Herzegovina</td><td class="num plain">6,493</td><td class="num"><span class="bar ip" style="width:27.3%"></span><span class="val">27.3%</span></td><td class="num"><span class="bar asn" style="width:64.2%"></span><span class="val">64.2%</span></td><td class="num"><span class="bar meas" style="width:28.3%"></span><span class="val">28.3%</span></td><td class="num plain">15,417</td><td class="num atlas"><span class="val">45%</span><span class="sub">n=190</span></td><td class="num atlas"><span class="val">8.2%</span><span class="sub">4.9–13.3</span></td></tr>
+    <tr><td class="cc">AL</td><td class="country">Albania</td><td class="num plain">7,014</td><td class="num"><span class="bar ip" style="width:20.9%"></span><span class="val">20.9%</span></td><td class="num"><span class="bar asn" style="width:34.8%"></span><span class="val">34.8%</span></td><td class="num"><span class="bar meas" style="width:22.1%"></span><span class="val">22.1%</span></td><td class="num plain">24,158</td><td class="num atlas"><span class="val">91%</span><span class="sub">n=160</span></td><td class="num atlas"><span class="val">0.0%</span><span class="sub">0.0–2.2</span></td></tr>
+    <tr><td class="cc">DM</td><td class="country">Dominica</td><td class="num plain">56</td><td class="num"><span class="bar ip" style="width:19.6%"></span><span class="val">19.6%</span></td><td class="num"><span class="bar asn" style="width:25.0%"></span><span class="val">25.0%</span></td><td class="num"><span class="bar meas" style="width:34.6%"></span><span class="val">34.6%</span></td><td class="num plain">179</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">TT</td><td class="country">Trinidad and Tobago</td><td class="num plain">372</td><td class="num"><span class="bar ip" style="width:19.4%"></span><span class="val">19.4%</span></td><td class="num"><span class="bar asn" style="width:71.5%"></span><span class="val">71.5%</span></td><td class="num"><span class="bar meas" style="width:24.8%"></span><span class="val">24.8%</span></td><td class="num plain">1,354</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">LS</td><td class="country">Lesotho</td><td class="num plain">167</td><td class="num"><span class="bar ip" style="width:18.0%"></span><span class="val">18.0%</span></td><td class="num"><span class="bar asn" style="width:59.3%"></span><span class="val">59.3%</span></td><td class="num"><span class="bar meas" style="width:18.3%"></span><span class="val">18.3%</span></td><td class="num plain">503</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">LK</td><td class="country">Sri Lanka</td><td class="num plain">46,674</td><td class="num"><span class="bar ip" style="width:14.5%"></span><span class="val">14.5%</span></td><td class="num"><span class="bar asn" style="width:84.4%"></span><span class="val">84.4%</span></td><td class="num"><span class="bar meas" style="width:10.5%"></span><span class="val">10.5%</span></td><td class="num plain">104,552</td><td class="num atlas"><span class="val">1%</span><span class="sub">n=76</span></td><td class="num atlas"><span class="val">2.9%</span><span class="sub">1.1–7.3</span></td></tr>
+    <tr><td class="cc">BZ</td><td class="country">Belize</td><td class="num plain">342</td><td class="num"><span class="bar ip" style="width:8.5%"></span><span class="val">8.5%</span></td><td class="num"><span class="bar asn" style="width:64.0%"></span><span class="val">64.0%</span></td><td class="num"><span class="bar meas" style="width:23.5%"></span><span class="val">23.5%</span></td><td class="num plain">1,891</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">GD</td><td class="country">Grenada</td><td class="num plain">25</td><td class="num"><span class="bar ip" style="width:8.0%"></span><span class="val">8.0%</span></td><td class="num"><span class="bar asn" style="width:36.0%"></span><span class="val">36.0%</span></td><td class="num"><span class="bar meas" style="width:4.6%"></span><span class="val">4.6%</span></td><td class="num plain">152</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">KZ</td><td class="country">Kazakhstan</td><td class="num plain">3,241</td><td class="num"><span class="bar ip" style="width:7.2%"></span><span class="val">7.2%</span></td><td class="num"><span class="bar asn" style="width:63.3%"></span><span class="val">63.3%</span></td><td class="num"><span class="bar meas" style="width:13.8%"></span><span class="val">13.8%</span></td><td class="num plain">10,461</td><td class="num atlas"><span class="val">65%</span><span class="sub">n=269</span></td><td class="num atlas"><span class="val">27.3%</span><span class="sub">21.4–34.1</span></td></tr>
+    <tr><td class="cc">FJ</td><td class="country">Fiji</td><td class="num plain">2,400</td><td class="num"><span class="bar ip" style="width:6.5%"></span><span class="val">6.5%</span></td><td class="num"><span class="bar asn" style="width:72.1%"></span><span class="val">72.1%</span></td><td class="num"><span class="bar meas" style="width:4.9%"></span><span class="val">4.9%</span></td><td class="num plain">9,780</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">MN</td><td class="country">Mongolia</td><td class="num plain">3,639</td><td class="num"><span class="bar ip" style="width:6.3%"></span><span class="val">6.3%</span></td><td class="num"><span class="bar asn" style="width:56.0%"></span><span class="val">56.0%</span></td><td class="num"><span class="bar meas" style="width:17.8%"></span><span class="val">17.8%</span></td><td class="num plain">17,647</td><td class="num atlas"><span class="val">26%</span><span class="sub">n=188</span></td><td class="num atlas"><span class="val">7.1%</span><span class="sub">4.1–12.1</span></td></tr>
+    <tr><td class="cc">BW</td><td class="country">Botswana</td><td class="num plain">724</td><td class="num"><span class="bar ip" style="width:5.4%"></span><span class="val">5.4%</span></td><td class="num"><span class="bar asn" style="width:62.4%"></span><span class="val">62.4%</span></td><td class="num"><span class="bar meas" style="width:9.3%"></span><span class="val">9.3%</span></td><td class="num plain">3,342</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">HN</td><td class="country">Honduras</td><td class="num plain">792</td><td class="num"><span class="bar ip" style="width:5.3%"></span><span class="val">5.3%</span></td><td class="num"><span class="bar asn" style="width:12.4%"></span><span class="val">12.4%</span></td><td class="num"><span class="bar meas" style="width:7.9%"></span><span class="val">7.9%</span></td><td class="num plain">2,140</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">ZA</td><td class="country">South Africa</td><td class="num plain">28,645</td><td class="num"><span class="bar ip" style="width:5.1%"></span><span class="val">5.1%</span></td><td class="num"><span class="bar asn" style="width:22.4%"></span><span class="val">22.4%</span></td><td class="num"><span class="bar meas" style="width:5.5%"></span><span class="val">5.5%</span></td><td class="num plain">71,190</td><td class="num atlas"><span class="val">55%</span><span class="sub">n=91</span></td><td class="num atlas"><span class="val">2.2%</span><span class="sub">0.6–7.5</span></td></tr>
+    <tr><td class="cc">ME</td><td class="country">Montenegro</td><td class="num plain">1,440</td><td class="num"><span class="bar ip" style="width:5.1%"></span><span class="val">5.1%</span></td><td class="num"><span class="bar asn" style="width:51.2%"></span><span class="val">51.2%</span></td><td class="num"><span class="bar meas" style="width:6.2%"></span><span class="val">6.2%</span></td><td class="num plain">6,588</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">UZ</td><td class="country">Uzbekistan</td><td class="num plain">13,920</td><td class="num"><span class="bar ip" style="width:4.5%"></span><span class="val">4.5%</span></td><td class="num"><span class="bar asn" style="width:39.5%"></span><span class="val">39.5%</span></td><td class="num"><span class="bar meas" style="width:3.8%"></span><span class="val">3.8%</span></td><td class="num plain">221,761</td><td class="num atlas"><span class="val">2%</span><span class="sub">n=163</span></td><td class="num atlas"><span class="val">1.6%</span><span class="sub">0.5–4.6</span></td></tr>
+    <tr><td class="cc">RW</td><td class="country">Rwanda</td><td class="num plain">699</td><td class="num"><span class="bar ip" style="width:3.0%"></span><span class="val">3.0%</span></td><td class="num"><span class="bar asn" style="width:40.2%"></span><span class="val">40.2%</span></td><td class="num"><span class="bar meas" style="width:6.2%"></span><span class="val">6.2%</span></td><td class="num plain">1,410</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">MW</td><td class="country">Malawi</td><td class="num plain">862</td><td class="num"><span class="bar ip" style="width:2.0%"></span><span class="val">2.0%</span></td><td class="num"><span class="bar asn" style="width:34.7%"></span><span class="val">34.7%</span></td><td class="num"><span class="bar meas" style="width:3.6%"></span><span class="val">3.6%</span></td><td class="num plain">4,784</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">ZM</td><td class="country">Zambia</td><td class="num plain">805</td><td class="num"><span class="bar ip" style="width:0.8%"></span><span class="val">0.5%</span></td><td class="num"><span class="bar asn" style="width:0.8%"></span><span class="val">0.6%</span></td><td class="num"><span class="bar meas" style="width:0.8%"></span><span class="val">0.4%</span></td><td class="num plain">2,274</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">KG</td><td class="country">Kyrgyzstan</td><td class="num plain">49</td><td class="num"><span class="bar ip" style="width:0.8%"></span><span class="val">0.0%</span></td><td class="num"><span class="bar asn" style="width:100.0%"></span><span class="val">100.0%</span></td><td class="num"><span class="bar meas" style="width:0.8%"></span><span class="val">0.0%</span></td><td class="num plain">80</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">LC</td><td class="country">Saint Lucia</td><td class="num plain">18</td><td class="num"><span class="bar ip" style="width:0.8%"></span><span class="val">0.0%</span></td><td class="num"><span class="bar asn" style="width:0.8%"></span><span class="val">0.0%</span></td><td class="num"><span class="bar meas" style="width:0.8%"></span><span class="val">0.0%</span></td><td class="num plain">40</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+    <tr><td class="cc">VC</td><td class="country">Saint Vincent and the Grenadines</td><td class="num plain">12</td><td class="num"><span class="bar ip" style="width:0.8%"></span><span class="val">0.0%</span></td><td class="num"><span class="bar asn" style="width:33.3%"></span><span class="val">33.3%</span></td><td class="num"><span class="bar meas" style="width:0.8%"></span><span class="val">0.0%</span></td><td class="num plain">108</td><td class="num atlas na">&mdash;</td><td class="num atlas na">&mdash;</td></tr>
+  </tbody>
+</table>
+</div>
+
+<footer>
+  <span>Generated by <code>pingability</code> from
+  <code>mlab-collaboration.hermes_union.giga_meter_measurements</code>,
+  deduplicated on (id, src, month).</span>
+  <span>August 2026 is the latest complete month; September is still
+  accumulating and is excluded from the proxy columns.</span>
+  <span>Atlas columns: <code>pingability/atlas</code>, September 2026
+  sample, 1,002 targets / 3,489 probe results, stratified 50 responsive +
+  50 unresponsive + 25 persistent per country and interleaved so a partial
+  run stays balanced. Pooled false-negative rate 7.1% (95% CI 5.8&ndash;8.6%),
+  or 3.8% excluding Kazakhstan, whose 27.3% is a genuine and unexplained
+  country-level anomaly.</span>
+</footer>
+</div>
+</body>
+</html>

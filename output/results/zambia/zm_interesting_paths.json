@@ -1,0 +1,2792 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (22,211 km, AS36962 \u2192 jnb01)",
+      "id": "ndt-krr75_1769738261_000000000004E70D",
+      "date": "2026-02-05",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 312.855,
+      "ndt_throughput_mbps": 1.8359267728568924,
+      "ndt_loss_rate": 0.002972247698631068,
+      "distance_km": 22211.33659970053,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.88,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 19.633,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mtunzini",
+          "rtt": 171.446,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.1.208",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 181.577,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "155.232.1.81",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 176.297,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "155.232.208.13",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 177.661,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.66.224.18",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "LINX_LON1",
+          "country": "GB",
+          "city": "London",
+          "rtt": 215.408,
+          "change": "ixp"
+        },
+        {
+          "ttl": 9,
+          "ip": "41.181.244.178",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 212.993,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.181.105.162",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 270.979,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA",
+        "NL",
+        "GB",
+        "ZA"
+      ],
+      "ixps": [
+        "LINX_LON1"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (60.2%, AS37287 \u2192 jnb01)",
+      "id": "ndt-jjdg8_1770360208_0000000000068FF0",
+      "date": "2026-02-16",
+      "src_asn": 37287,
+      "src_asn_name": "Zain Zambia PLC",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 190.681,
+      "ndt_throughput_mbps": 0.17206972861746322,
+      "ndt_loss_rate": 0.6024410089503661,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 2.548,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.667,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.807,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (2,768 ms, AS36962 \u2192 jnb01)",
+      "id": "ndt-jjdg8_1770360208_00000000000C63B0",
+      "date": "2026-02-22",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 2768.0,
+      "ndt_throughput_mbps": 0.3818769297048898,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.977,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.202,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.033,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 26.72,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest throughput (153 Mbps, AS36962 \u2192 jnb01)",
+      "id": "ndt-krr75_1769738261_000000000004ACC3",
+      "date": "2026-02-06",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 45.529,
+      "ndt_throughput_mbps": 152.51100878955214,
+      "ndt_loss_rate": 0.004140950818045852,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.786,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.867,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.937,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 28.872,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (22.0 ms, AS36962 \u2192 jnb01)",
+      "id": "ndt-7sk94_1770360208_00000000001E1225",
+      "date": "2026-02-28",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 21.958,
+      "ndt_throughput_mbps": 6.4092875219223835,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1223.3510234669811,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.824,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.609,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.384,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.215",
+          "asn": 327996,
+          "org": "Accelerit",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.763,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.175.222.138",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 23.249,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.175.223.169",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 20.936,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "41.60.128.86",
+          "asn": 37146,
+          "org": "Hai Telecommunications Limited",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 21.21,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "41.77.147.115",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 20.921,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "41.216.83.132",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 22.077,
+          "change": "as"
+        },
+        {
+          "ttl": 11,
+          "ip": "41.216.83.138",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 24.696,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "41.216.77.101",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 21.013,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "41.216.77.102",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 21.013,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        327996,
+        30844,
+        37146,
+        30844,
+        36962
+      ],
+      "country_path": [
+        "ZA",
+        "ZM"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (36,090 km, AS36962 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_00000000002A13D4",
+      "date": "2026-03-18",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 273.853,
+      "ndt_throughput_mbps": 6.821185799965075,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 36089.707856285844,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.943,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 22.743,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 174.896,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "190.103.185.186",
+          "asn": 20080,
+          "org": "AMPATH",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 174.919,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "170.39.8.31",
+          "asn": 20080,
+          "org": "AMPATH",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 177.109,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "129.250.200.113",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 284.923,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "129.250.3.78",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 306.307,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.250.2.55",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 202.634,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "129.250.3.21",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 222.947,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "129.250.4.151",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Chicago",
+          "rtt": 222.704,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "129.250.4.9",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Chicago",
+          "rtt": 223.098,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "129.250.9.122",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Chicago",
+          "rtt": 223.198,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "154.54.45.17",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Chicago",
+          "rtt": 229.604,
+          "change": "as"
+        },
+        {
+          "ttl": 15,
+          "ip": "154.54.6.222",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Cleveland",
+          "rtt": 222.908,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "154.54.173.94",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Washington DC",
+          "rtt": 255.897,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "154.54.47.138",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "ES",
+          "city": "Bilbao",
+          "rtt": 268.779,
+          "change": "country"
+        },
+        {
+          "ttl": 18,
+          "ip": "154.54.61.102",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Porto",
+          "rtt": 273.105,
+          "change": "country"
+        },
+        {
+          "ttl": 19,
+          "ip": "154.54.61.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Lisbon",
+          "rtt": 268.916,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "149.6.145.73",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Lisbon",
+          "rtt": 231.116,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "41.175.222.155",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 256.137,
+          "change": "as"
+        },
+        {
+          "ttl": 22,
+          "ip": "41.175.222.152",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Durban",
+          "rtt": 238.666,
+          "change": ""
+        },
+        {
+          "ttl": 23,
+          "ip": "41.175.222.142",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 259.546,
+          "change": ""
+        },
+        {
+          "ttl": 24,
+          "ip": "41.175.223.169",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 258.824,
+          "change": ""
+        },
+        {
+          "ttl": 25,
+          "ip": "41.175.159.39",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 258.682,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        2018,
+        20080,
+        2914,
+        174,
+        30844
+      ],
+      "country_path": [
+        "ZA",
+        "US",
+        "ES",
+        "PT",
+        "ZA",
+        "ZM"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (52.4%, AS37287 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_0000000000037960",
+      "date": "2026-03-09",
+      "src_asn": 37287,
+      "src_asn_name": "Zain Zambia PLC",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 703.198,
+      "ndt_throughput_mbps": 0.5589262422686919,
+      "ndt_loss_rate": 0.5241730279898219,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 20.52,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.767,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.79,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (4,835 ms, AS37154 \u2192 jnb01)",
+      "id": "ndt-7f9vl_1772271970_0000000000082AFD",
+      "date": "2026-03-08",
+      "src_asn": 37154,
+      "src_asn_name": "Zambia Telecommunications Company Ltd aka ZAMTEL",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4835.394,
+      "ndt_throughput_mbps": 0.416282786499953,
+      "ndt_loss_rate": 0.16060571297464724,
+      "distance_km": 2235.3050951245286,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.913,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.919,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.152.145",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Durban",
+          "rtt": 7.983,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.152.136",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Durban",
+          "rtt": 7.942,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.10.141.232",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "NAPAfrica_IX_Durban",
+          "country": "ZA",
+          "city": "Durban",
+          "rtt": 7.966,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.66.247.236",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 32.104,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37662
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Durban"
+      ]
+    },
+    {
+      "reason": "Highest throughput (168 Mbps, AS36962 \u2192 jnb01)",
+      "id": "ndt-7f9vl_1772271970_000000000011A6AA",
+      "date": "2026-03-18",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 34.963,
+      "ndt_throughput_mbps": 168.10554425305182,
+      "ndt_loss_rate": 3.378848917272133e-05,
+      "distance_km": 1223.3510234669811,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 1.722,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.724,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.975,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 24.516,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.10.4",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 25.984,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA",
+        "ZM"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (21.6 ms, AS36962 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_000000000018047E",
+      "date": "2026-03-12",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 21.592,
+      "ndt_throughput_mbps": 5.011098893733572,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1223.3510234669811,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.863,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.659,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.258,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.215",
+          "asn": 327996,
+          "org": "Accelerit",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.502,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.175.222.138",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 21.157,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.175.159.34",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 20.525,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "41.175.159.39",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 20.769,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "41.77.147.115",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 20.529,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.216.83.132",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 21.767,
+          "change": "as"
+        },
+        {
+          "ttl": 11,
+          "ip": "41.216.83.138",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 22.823,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "41.216.77.101",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 20.897,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "41.216.77.102",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 20.897,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        327996,
+        30844,
+        36962
+      ],
+      "country_path": [
+        "ZA",
+        "ZM"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (21,033 km, AS36962 \u2192 jnb02)",
+      "id": "ndt-virtual-pxctj_1772473280_00000000002816DA",
+      "date": "2026-04-05",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb02",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 268.166,
+      "ndt_throughput_mbps": 0.5060778531908021,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 21032.601916587915,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.40.0.85",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "172.253.65.5",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 3.906,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.175.242.4",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 20.77,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "5.11.14.132",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 167.434,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "41.175.246.197",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 163.955,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "212.133.107.17",
+          "asn": 3356,
+          "org": "Lumen AS3356",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 164.621,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "212.187.138.86",
+          "asn": 3356,
+          "org": "Lumen AS3356",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 200.057,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "41.181.244.178",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 206.502,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "41.181.105.162",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 269.05,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "41.181.245.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 268.839,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "41.216.83.132",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 268.316,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "41.216.83.138",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 269.449,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "41.216.77.102",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 269.449,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        15169,
+        30844,
+        3356,
+        16637,
+        36962
+      ],
+      "country_path": [
+        "ZA",
+        "GB",
+        "ZA",
+        "ZM"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (69.8%, AS36962 \u2192 jnb01)",
+      "id": "ndt-7sk94_1772349563_00000000002EF3B0",
+      "date": "2026-04-08",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 66.0,
+      "ndt_throughput_mbps": 0.9856230031948882,
+      "ndt_loss_rate": 0.6975647567986564,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 1.046,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.65,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.075,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 26.53,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,864 ms, AS37287 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_00000000005211A3",
+      "date": "2026-04-19",
+      "src_asn": 37287,
+      "src_asn_name": "Zain Zambia PLC",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4864.432,
+      "ndt_throughput_mbps": 0.11681990265008113,
+      "ndt_loss_rate": 0.15746208174134538,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.947,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.722,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.782,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (111 Mbps, AS36962 \u2192 jnb01)",
+      "id": "ndt-7sk94_1772349563_00000000001F1AF7",
+      "date": "2026-04-01",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 43.255,
+      "ndt_throughput_mbps": 110.68783065820313,
+      "ndt_loss_rate": 0.02856409666781644,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.928,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.72,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.026,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 25.214,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (23.5 ms, AS36962 \u2192 jnb01)",
+      "id": "ndt-7f9vl_1772271970_00000000002BC234",
+      "date": "2026-04-04",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 23.533,
+      "ndt_throughput_mbps": 3.897434401560905,
+      "ndt_loss_rate": 0.1264243040937957,
+      "distance_km": 1223.3510234669811,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 1.709,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.762,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.995,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 23.255,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.10.4",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 24.148,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.216.83.132",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 24.389,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "41.216.83.138",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 24.523,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.216.77.102",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 24.523,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        16637,
+        36962
+      ],
+      "country_path": [
+        "ZA",
+        "ZM"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (4,465 km, AS37154 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1777747939_000000000023239A",
+      "date": "2026-05-30",
+      "src_asn": 37154,
+      "src_asn_name": "Zambia Telecommunications Company Ltd aka ZAMTEL",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 130.173,
+      "ndt_throughput_mbps": 0.3303857375392937,
+      "ndt_loss_rate": 0.004528541130474817,
+      "distance_km": 4465.344693548105,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.82,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.413,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 66.292,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.91",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.312,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 53.394,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.155.250",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Ongwediva",
+          "rtt": 43.958,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (58.6%, AS36962 \u2192 jnb01)",
+      "id": "ndt-zg6np_1772271970_000000000052E753",
+      "date": "2026-05-04",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 43.0,
+      "ndt_throughput_mbps": 0.4160170314016468,
+      "ndt_loss_rate": 0.585555180560243,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.842,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.897,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.031,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 31.906,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (2,881 ms, AS36962 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1772349563_00000000004A7F26",
+      "date": "2026-05-04",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 2880.775,
+      "ndt_throughput_mbps": 0.6033829038483369,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 3553.411702610916,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.994,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.664,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.961,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 26.657,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.9.89",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 26.74,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest throughput (208 Mbps, AS36962 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1777747939_00000000001AB86C",
+      "date": "2026-05-31",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 41.692,
+      "ndt_throughput_mbps": 207.76510502988532,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.913,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 5.483,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.929,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 27.576,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (28.9 ms, AS37287 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1777747939_0000000000010646",
+      "date": "2026-05-04",
+      "src_asn": 37287,
+      "src_asn_name": "Zain Zambia PLC",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 28.944,
+      "ndt_throughput_mbps": 22.437147650210214,
+      "ndt_loss_rate": 0.13510957623463624,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.839,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.654,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.824,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (4,465 km, AS37154 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1777747939_000000000023239A",
+      "date": "2026-06-04",
+      "src_asn": 37154,
+      "src_asn_name": "Zambia Telecommunications Company Ltd aka ZAMTEL",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 130.173,
+      "ndt_throughput_mbps": 0.3303857375392937,
+      "ndt_loss_rate": 0.004528541130474817,
+      "distance_km": 4465.344693548105,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.82,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.413,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 66.292,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.91",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.312,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.70.55",
+          "asn": 20459,
+          "org": "Telecom Namibia",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 53.394,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.205.155.250",
+          "asn": 36996,
+          "org": "Telecom Namibia",
+          "ixp": "",
+          "country": "NA",
+          "city": "Ongwediva",
+          "rtt": 43.958,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        2018,
+        20459,
+        36996
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (51.8%, AS36962 \u2192 jnb01)",
+      "id": "ndt-h2rz6_1777647476_00000000004F4306",
+      "date": "2026-06-29",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 61.199,
+      "ndt_throughput_mbps": 0.2295925890722309,
+      "ndt_loss_rate": 0.5184908479641389,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 2.326,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.178,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.987,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 24.601,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (2,889 ms, AS37287 \u2192 jnb01)",
+      "id": "ndt-4j97z_1777747939_000000000048DAFE",
+      "date": "2026-06-30",
+      "src_asn": 37287,
+      "src_asn_name": "Zain Zambia PLC",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 2888.939,
+      "ndt_throughput_mbps": 0.0160542566578034,
+      "ndt_loss_rate": 0.011204481792717087,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.009,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.683,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.778,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (210 Mbps, AS37287 \u2192 jnb01)",
+      "id": "ndt-g6zth_1777747939_000000000040D8F0",
+      "date": "2026-06-25",
+      "src_asn": 37287,
+      "src_asn_name": "Zain Zambia PLC",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 38.084,
+      "ndt_throughput_mbps": 210.4055885028551,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1220.7689818662318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.392,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.92,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.83,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (24.0 ms, AS36962 \u2192 jnb01)",
+      "id": "ndt-rzbbn_1777647476_00000000003D336A",
+      "date": "2026-06-16",
+      "src_asn": 36962,
+      "src_asn_name": "MTN Zambia",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 23.977,
+      "ndt_throughput_mbps": 0.3380641645244515,
+      "ndt_loss_rate": 0.0999248083228558,
+      "distance_km": 1223.3510234669811,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.992,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.842,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.002,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.121",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 23.489,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.10.4",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 23.883,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "41.216.83.132",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 24.246,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "41.216.77.102",
+          "asn": 36962,
+          "org": "MTN Zambia",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 24.246,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        16637,
+        36962
+      ],
+      "country_path": [
+        "ZA",
+        "ZM"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ]
+}

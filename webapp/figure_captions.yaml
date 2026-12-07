@@ -1,0 +1,259 @@
+# Short, editable captions shown via the (i) toggle beside a figure.
+# Key: "<analysis-dir>/<figure-filename-without-extension-or-period>".
+# One caption applies to that figure across every country and period.
+# Every figure the pipeline produces should have an entry here.
+
+# ── Dataset overview / IXP crossing ───────────────────────────────
+ixp_crossing/ixp_crossing_by_server: >
+  Heatmap of Internet Exchange Points (shared peering facilities) against
+  destination server; each cell shows how often that IXP is crossed on the way
+  to that server. Darker cells are more frequent crossings.
+ixp_crossing/ixp_crossing_by_asn_local: >
+  Share of each provider's (ASN) domestic tests whose path crosses an IXP.
+  Higher bars mean that provider peers locally rather than routing abroad.
+
+# ── Loss analysis ─────────────────────────────────────────────────
+loss_analysis/loss_by_as_count_boxplot: >
+  Packet loss grouped by how many networks (ASes) the path crosses. Loss
+  typically rises as a path traverses more networks.
+loss_analysis/loss_by_as_count_boxplot_local_international: >
+  Packet loss by number of ASes crossed, split into domestic and international
+  paths — shows whether extra networks add loss differently at home vs abroad.
+loss_analysis/loss_vs_distance_scatter: >
+  Packet loss against the geographic distance the traffic travels. Useful for
+  separating distance-driven loss from network-driven loss.
+loss_analysis/loss_by_distance_boxplot: >
+  Packet loss grouped into geographic-distance buckets — shows whether
+  longer-distance paths tend to lose more packets.
+loss_analysis/loss_by_distance_boxplot_local_international: >
+  Packet loss by distance bucket, split into domestic and international paths.
+loss_analysis/cdf_loss_rate: >
+  Cumulative distribution of packet loss: the y fraction of tests have a loss
+  rate at or below x. A curve that rises steeply near 0 means most tests lose
+  few packets.
+loss_analysis/cdf_geographic_distance: >
+  Cumulative distribution of how far traffic travels: the y fraction of tests
+  cover at most x kilometres.
+
+# ── Average path length (CDFs) ────────────────────────────────────
+path_length/cdf_rtt: >
+  Cumulative distribution of round-trip time: the y fraction of tests have RTT
+  at or below x. Curves further to the left are faster.
+path_length/cdf_rtt_ms_by_server: >
+  Round-trip time distribution, one curve per destination server. Curves
+  further left mean that server is reached with lower latency.
+path_length/cdf_rtt_ms_by_asn: >
+  Round-trip time distribution, one curve per source network (ASN). Curves
+  further left mean that provider's schools see lower latency.
+path_length/cdf_n_hops_by_server: >
+  Cumulative distribution of IP hop count, one curve per destination server.
+  Curves further left take fewer router hops.
+path_length/cdf_n_hops_by_asn: >
+  Cumulative distribution of IP hop count, one curve per source network (ASN).
+path_length/cdf_n_as_by_server: >
+  Cumulative distribution of AS-path length (number of networks crossed), one
+  curve per destination server.
+path_length/cdf_n_as_by_asn: >
+  Cumulative distribution of AS-path length (number of networks crossed), one
+  curve per source network (ASN).
+path_length/cdf_geo_distance_km_by_server: >
+  Cumulative distribution of geographic path distance, one curve per
+  destination server.
+path_length/cdf_geo_distance_km_by_asn: >
+  Cumulative distribution of geographic path distance, one curve per source
+  network (ASN).
+
+# ── Transit country dependency ────────────────────────────────────
+transit_countries/transit_country_sankey: >
+  Traffic flow from the home country → transit countries → the server's
+  country. Wider bands carry more tests.
+transit_countries/transit_dependency: >
+  Share of international tests whose path passes through each foreign country,
+  by IP geolocation of the hops.
+transit_countries/transit_dependency_as_registration: >
+  Share of international tests passing through each foreign country, by the
+  registration country of the networks on the path (ownership view) — a
+  complement to the IP-geolocation version.
+
+# ── Country traversal graph ───────────────────────────────────────
+country_traversal/country_transition_matrix: >
+  Directed country-to-country steps observed on international paths: the cell at
+  row A, column B is the share of paths that go from A straight to B. Reading a
+  row shows where traffic leaving that country goes next; a row with a single
+  dark cell means traffic there has only one observed onward step.
+country_traversal/country_traversal_order: >
+  The same paths laid out by position rather than by country, so ordering is
+  visible: each column is a step along the route (home country at the left, the
+  server's country at the right) and a country appears in the column where it is
+  actually crossed. Unlike the transit-country Sankey, which collapses all
+  transit into one middle column, this separates "crossed first" from "crossed
+  last".
+
+# ── International transit concentration ───────────────────────────
+transit_concentration/transit_asn_concentration: >
+  Chokepoint coverage: the share of international tests whose path includes the
+  single most-traversed transit network. High values mean routing funnels
+  through one operator.
+transit_concentration/transit_hhi_by_asn: >
+  Egress concentration (Herfindahl–Hirschman Index) of international routing.
+  Near 1 means a single operator carries almost all traffic; lower means more
+  diverse egress.
+transit_concentration/transit_sankey: >
+  Flow of international tests through their egress/transit operators. Wider
+  bands carry more traffic, highlighting the dominant transit providers.
+transit_concentration/transit_treemap: >
+  Share of international tests handled by each transit operator, sized by
+  volume — larger tiles carry more traffic.
+
+# ── Per-school performance ────────────────────────────────────────
+school_performance/school_rtt_by_asn: >
+  Each box is one ISP (ASN); the spread shows how much median latency varies
+  from school to school within that provider. Lower and tighter is better.
+school_performance/school_rtt_vs_throughput: >
+  One point per school: median round-trip time (x) against median download
+  speed (y). The best-served schools sit toward the top-left — low latency and
+  high speed.
+school_performance/school_rtt_vs_loss: >
+  One point per school: median latency against median packet loss. Points
+  toward the top-right are the most degraded connections.
+
+# ── Temporal patterns ─────────────────────────────────────────────
+temporal/hourly_performance: >
+  Median RTT by hour of the local day (bars show test volume). A pronounced
+  rise in RTT during peak-usage hours suggests shared-infrastructure
+  congestion.
+temporal/daily_performance: >
+  Daily median RTT over the period (bars show test volume). Trends and spikes
+  flag day-to-day changes in path quality.
+temporal/daily_server_split: >
+  Number of tests per day, split by which M-Lab server was selected — shows how
+  measurement coverage shifts over time.
+temporal/dow_ndt_rtt: >
+  Round-trip time by day of week (5th–95th percentile). Reveals weekday vs
+  weekend differences.
+temporal/dow_ndt_throughput: >
+  Download throughput by day of week (5th–95th percentile).
+temporal/dow_ndt_loss_rate: >
+  Packet loss by day of week (5th–95th percentile).
+
+# ── Path quality ──────────────────────────────────────────────────
+path_quality/cdf_detour_ratio: >
+  Cumulative distribution of the detour ratio — how much longer the measured
+  path is than a straight line (path distance / great-circle distance). Read
+  it as: the y fraction of tests have a detour ratio at or below x. 1.0 is a
+  direct path; higher is more circuitous.
+path_quality/cdf_throughput: >
+  Cumulative distribution of download throughput: the y fraction of tests reach
+  at most x Mbps. Curves further to the right are faster.
+path_quality/path_stability: >
+  Heatmap of routing stability — the average number of distinct forward AS
+  paths per school→server flow. 1.0 means a single stable route; higher means
+  the path changed during the period.
+
+# ── RTT decomposition ─────────────────────────────────────────────
+rtt_decomposition/rtt_by_transit_asn: >
+  Estimated latency contributed by each transit network along the path,
+  highlighting where most delay is added.
+rtt_decomposition/rtt_breakdown_by_server: >
+  Median latency added on the way to each destination server — shows which
+  servers accumulate the most delay.
+rtt_decomposition/rtt_per_hop: >
+  Median latency added at each hop position along the path. Large jumps flag
+  where delay is introduced.
+
+# ── Network topology graphs ───────────────────────────────────────
+topology_graphs/as_graph: >
+  AS-level topology — the ownership view: each node is a whole network (AS),
+  each edge a peering or transit link observed in school traffic. Same
+  construction as the AS-city force-directed graph but with cities collapsed,
+  so one operator is a single node however far its footprint reaches. Node size
+  scales with how much traffic crosses it. Arrows follow the direction the
+  traceroute was measured (server → school).
+topology_graphs/as_city_force_directed: >
+  Force-directed view of the topology with networks resolved to city locations
+  (AS-city) — the same operator appears once per city where its routers were
+  seen, which is what makes localized routing behaviour visible. Clusters show
+  where routing concentrates. The best of the four graphs to start from. Arrows
+  follow the direction the traceroute was measured (server → school).
+topology_graphs/as_city_hierarchical: >
+  The same AS-city graph laid out left-to-right in layers, so it can be read one
+  tier at a time: which networks attract school traffic first, which sit behind
+  them, and so on. Schools occupy the leftmost layer, so the arrows — which
+  follow the measurement direction (server → school), the same as every other
+  view — run right-to-left against the layout.
+topology_graphs/as_city_layered_sankey: >
+  Layered flow from school networks (left), through transit ASes and IXPs, to
+  destination servers (right), at AS-city granularity. Band width is traffic
+  volume; low-volume links are pruned for readability. Good for relative
+  volumes, but it gets busy fast — usually the least informative of the four
+  topology views.
+
+# ── School-level study ────────────────────────────────────────────
+# Measurements attributed to GIGA schools by the M-Lab NDT test UUID, which
+# both the traceroute record and the Giga Meter API carry — so each test is
+# tied to the school that produced it rather than to its IP address.
+school_study/ips_per_school: >
+  How many distinct client IP addresses each school appeared on during the
+  period. Anything past 1 means the school's address changed, so counting IPs
+  does not count schools — the title states the totals for this country. The
+  reverse error happens too: a single address can serve several schools.
+school_study/school_rtt_vs_throughput: >
+  One point per school: median round-trip time against median download
+  throughput, coloured by the school's internet provider and sized by how many
+  tests it contributed. The lower-right is well served; the upper-left is not.
+  Only schools with at least five attributed tests appear.
+school_study/school_ixp_vs_rtt: >
+  One point per school: how often its traffic crossed an Internet Exchange
+  Point against its median latency. Hover shows which exchange. Read the
+  direction with care — tests sent to a foreign server both cross more
+  exchanges and take longer, so the report also reports this restricted to
+  domestic-server tests, where the destination is held fixed.
+school_study/school_ixps: >
+  Which Internet Exchange Points this country's school traffic actually passes
+  through, and how many schools reach each one. Naming the exchange matters: a
+  path through the national IXP means local peering, while one through a hub on
+  another continent means the traffic left the country to be exchanged.
+school_study/school_path_churn: >
+  Route stability per school: distinct AS-level paths divided by number of
+  tests. Near zero is one steady route; near one is a different path on every
+  test, which points at load balancing or an unstable upstream. Schools with
+  few tests sit high by construction, hence the log-scaled test count.
+school_study/school_rtt_by_period: >
+  Distribution of per-school median latency in each period, restricted to
+  schools measured in at least two periods so the same schools are compared
+  over time. A shifting box means the country's schools moved together; a
+  widening one means they diverged.
+school_study/school_rtt_stability: >
+  How much each school's latency moved between periods, as a coefficient of
+  variation (standard deviation over mean, so schools at different latency
+  scales are comparable). Near zero is a stable connection; above about 0.25
+  the month-to-month swing is larger than a stable link would explain.
+
+# ── Wi-Fi and school performance ──────────────────────────────────
+# The radio link inside the school, as reported by the Giga Meter client.
+# Network names, MAC addresses and interface names are discarded upstream.
+wifi_performance/wifi_estate: >
+  What Wi-Fi these schools actually run: generation (802.11n/ac/ax), radio band,
+  and security. Counted once per school using its most common configuration, so
+  a school that ran many tests does not outweigh one that ran few.
+wifi_performance/wifi_throughput_vs_signal: >
+  One point per school: median download throughput against median Wi-Fi signal
+  strength in dBm, coloured by band. Signal is shown in dBm because the client's
+  "quality" percentage is the same number rescaled, not a second measurement.
+  Weak signal costs throughput before it costs anything else.
+wifi_performance/wifi_throughput_by_band: >
+  School median throughput split by radio band. 5 GHz carries more capacity over
+  shorter range; 2.4 GHz reaches further but is narrower and far more congested.
+  A country still mostly on 2.4 GHz has headroom available from equipment alone.
+wifi_performance/wifi_throughput_by_phy: >
+  School median throughput by Wi-Fi generation, oldest to newest. Newer
+  generations should sit higher, but the gap also reflects that schools with
+  newer access points tend to have better connections behind them — this is not
+  an isolated measure of the radio's contribution.
+wifi_performance/wifi_radio_headroom: >
+  Measured throughput divided by the Wi-Fi link's negotiated rate, one point per
+  test. A TCP transfer realistically reaches 50-60% of the negotiated rate, so
+  the dashed line marks where the radio, rather than the school's internet
+  connection, is the plausible limit on the result. Mass well left of the line
+  means the bottleneck is upstream and the connectivity figures can be read at
+  face value.

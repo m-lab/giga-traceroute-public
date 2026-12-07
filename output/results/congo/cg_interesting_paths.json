@@ -1,0 +1,2162 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (29,216 km, AS37550 \u2192 los02)",
+      "id": "ndt-84dt7_1768374604_000000000017E13A",
+      "date": "2026-02-05",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 843.608,
+      "ndt_throughput_mbps": 0.2374754139052489,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 29212.740059002783,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.165",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.929,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.902,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 107.191,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 145.48,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.169",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 145.427,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "41.181.244.169",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 120.149,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "41.181.244.179",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 119.762,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "212.187.138.85",
+          "asn": 3356,
+          "org": "Lumen AS3356",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 144.013,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "171.75.8.243",
+          "asn": 3356,
+          "org": "Lumen AS3356",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 124.094,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "212.133.4.70",
+          "asn": 3356,
+          "org": "Lumen AS3356",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 280.283,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "105.16.32.2",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 290.471,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "105.16.32.2",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 290.471,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "105.25.160.165",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 401.156,
+          "change": "country"
+        },
+        {
+          "ttl": 13,
+          "ip": "105.25.160.165",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 401.156,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "10.55.24.214",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 411.417,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "10.55.24.213",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 145.938,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "10.55.24.213",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 162.831,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "154.54.61.214",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Porto",
+          "rtt": 180.234,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        29465,
+        16637,
+        3356,
+        37100,
+        174
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "FR",
+        "ZA",
+        "PT"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (20.9%, AS37550 \u2192 los02)",
+      "id": "ndt-6c896_1770354133_000000000004C7E3",
+      "date": "2026-02-17",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 244.835,
+      "ndt_throughput_mbps": 11.36216949612396,
+      "ndt_loss_rate": 0.20863856037822753,
+      "distance_km": 19889.63752144537,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.152",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.874,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 106.628,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 162.416,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.169",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "Erith",
+          "rtt": 106.449,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "41.181.244.160",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 161.727,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.181.245.180",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 162.459,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "41.181.189.167",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 162.219,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.181.105.166",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 233.215,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "41.181.247.157",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 234.59,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "10.55.24.214",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 234.194,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        16637
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "NG",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,668 ms, AS37550 \u2192 los02)",
+      "id": "ndt-84dt7_1770413590_0000000000031F62",
+      "date": "2026-02-11",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3668.036,
+      "ndt_throughput_mbps": 0.052653353488742144,
+      "ndt_loss_rate": 0.16082711085582999,
+      "distance_km": 19882.17750624165,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.165",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.9,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 727.804,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 162.283,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.169",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 106.028,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "41.181.244.160",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 162.085,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.181.245.180",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 162.041,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "41.181.189.167",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 162.168,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.181.105.166",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 241.496,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "41.181.247.157",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 240.262,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "10.55.24.214",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 241.893,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        16637
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "NG",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (12 Mbps, AS37550 \u2192 los02)",
+      "id": "ndt-84dt7_1770413590_0000000000036C75",
+      "date": "2026-02-13",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 244.779,
+      "ndt_throughput_mbps": 11.70485830728166,
+      "ndt_loss_rate": 0.17814740029572113,
+      "distance_km": 19882.17750624165,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.165",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 1.01,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 113.665,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 169.114,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.169",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 113.098,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "41.181.244.160",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 168.894,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.181.245.180",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 169.724,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "41.181.189.167",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 168.966,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.181.105.166",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 263.307,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "41.181.247.157",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 241.385,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "10.55.24.214",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 242.722,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        16637
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "NG",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (125.3 ms, AS37550 \u2192 los02)",
+      "id": "ndt-qnlpt_1770367863_0000000000099450",
+      "date": "2026-02-15",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 125.34,
+      "ndt_throughput_mbps": 1.7609066101517517,
+      "ndt_loss_rate": 0.09231774004887568,
+      "distance_km": 2124.8497827444435,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.139",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 1.301,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.867,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "41.220.79.190",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 123.344,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.216.148.71",
+          "asn": 37468,
+          "org": "Angola Cables",
+          "ixp": "IXPN_Lagos",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 119.412,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "100.64.194.174",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 143.108,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "100.64.194.77",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 177.562,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "102.130.68.77",
+          "asn": 37468,
+          "org": "Angola Cables",
+          "ixp": "",
+          "country": "AO",
+          "city": "Mbanza Kongo",
+          "rtt": 111.933,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "102.129.90.10",
+          "asn": 37451,
+          "org": "Congo Telecom",
+          "ixp": "",
+          "country": "CG",
+          "city": "Brazzaville",
+          "rtt": 115.512,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        29465,
+        37468,
+        37451
+      ],
+      "country_path": [
+        "NG",
+        "AO",
+        "CG"
+      ],
+      "ixps": [
+        "IXPN_Lagos"
+      ]
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (20,151 km, AS37550 \u2192 los02)",
+      "id": "ndt-9ntdm_1772288198_00000000000052EF",
+      "date": "2026-03-01",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 243.05,
+      "ndt_throughput_mbps": 1.9802390860207313,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 20150.92894259954,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.152",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.886,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 7.022,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 113.147,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 168.987,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.169",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 112.865,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "41.181.244.160",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 168.169,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.181.245.180",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Durban",
+          "rtt": 169.298,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "41.181.189.167",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 168.903,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "41.181.105.166",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 234.086,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "10.55.24.217",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 232.999,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        16637
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "NG",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (0.0%, AS37550 \u2192 los02)",
+      "id": "ndt-pbmkj_1772162909_00000000000E7184",
+      "date": "2026-03-10",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 118.008,
+      "ndt_throughput_mbps": 12.81924970850235,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 2593.392480988121,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.139",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 1.079,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 1.001,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "41.220.79.190",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 123.537,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.216.148.71",
+          "asn": 37468,
+          "org": "Angola Cables",
+          "ixp": "IXPN_Lagos",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 161.881,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "102.214.122.146",
+          "asn": 37468,
+          "org": "Angola Cables",
+          "ixp": "",
+          "country": "AO",
+          "city": "Luanda",
+          "rtt": 177.146,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "102.130.64.82",
+          "asn": 37468,
+          "org": "Angola Cables",
+          "ixp": "",
+          "country": "AO",
+          "city": "Luanda",
+          "rtt": 103.695,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "102.129.90.10",
+          "asn": 37451,
+          "org": "Congo Telecom",
+          "ixp": "",
+          "country": "CG",
+          "city": "Brazzaville",
+          "rtt": 104.195,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "10.55.24.218",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 104.109,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "10.55.24.217",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 103.878,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        37468,
+        37451
+      ],
+      "country_path": [
+        "NG",
+        "AO",
+        "CG"
+      ],
+      "ixps": [
+        "IXPN_Lagos"
+      ]
+    },
+    {
+      "reason": "Highest RTT (457 ms, AS37550 \u2192 los02)",
+      "id": "ndt-xdvxn_1772228578_000000000009618A",
+      "date": "2026-03-10",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 456.926,
+      "ndt_throughput_mbps": 0.007657562731840583,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 18809.179553656613,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.165",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.897,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 106.495,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 119.049,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.166",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 119.061,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "184.104.205.252",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 269.445,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "184.104.188.210",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 273.689,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "184.105.223.209",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 182.012,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "184.105.223.209",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 247.023,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "10.55.24.214",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 249.923,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        16637,
+        6939
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "ZA"
+      ],
+      "ixps": []
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (19,392 km, AS37550 \u2192 los02)",
+      "id": "ndt-pbmkj_1772162909_00000000002F885D",
+      "date": "2026-04-07",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 330.321,
+      "ndt_throughput_mbps": 0.4926260979071203,
+      "ndt_loss_rate": 0.005216061285451895,
+      "distance_km": 19392.396887481707,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.139",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.957,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 126.176,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 132.738,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.166",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 113.466,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "184.104.205.252",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 256.446,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "184.104.188.210",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 295.167,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "184.105.223.209",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 186.708,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "196.60.10.213",
+          "asn": 327708,
+          "org": "Airtel Rwanda AS327708",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 273.832,
+          "change": "ixp"
+        },
+        {
+          "ttl": 11,
+          "ip": "10.55.24.218",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 274.8,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "10.55.24.217",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 297.163,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        16637,
+        6939,
+        327708
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (23.2%, AS37550 \u2192 los02)",
+      "id": "ndt-8bnml_1772162909_0000000000436CA5",
+      "date": "2026-04-30",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 270.312,
+      "ndt_throughput_mbps": 0.23117025851517053,
+      "ndt_loss_rate": 0.23245615902385444,
+      "distance_km": 19392.396887481707,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.139",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 1.046,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 118.287,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 118.364,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.166",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 106.319,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "184.104.205.252",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 268.77,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "184.104.188.210",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 287.301,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "184.105.223.209",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 181.663,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "196.60.10.213",
+          "asn": 327708,
+          "org": "Airtel Rwanda AS327708",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 273.011,
+          "change": "ixp"
+        },
+        {
+          "ttl": 11,
+          "ip": "10.55.24.214",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 281.414,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        16637,
+        6939,
+        327708
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (552 ms, AS37550 \u2192 los02)",
+      "id": "ndt-9ntdm_1772288198_000000000027F4A2",
+      "date": "2026-04-07",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 552.326,
+      "ndt_throughput_mbps": 0.12313337290021094,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 19373.26477841189,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.152",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 1.022,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 113.866,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 129.658,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.166",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 113.289,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "184.104.205.252",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 269.533,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "184.104.188.210",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 289.001,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "184.105.223.209",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 295.306,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "10.55.24.214",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 296.584,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        16637,
+        6939
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (1 Mbps, AS37550 \u2192 los02)",
+      "id": "ndt-7dqgb_1772228578_0000000000431A3B",
+      "date": "2026-04-30",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 467.301,
+      "ndt_throughput_mbps": 0.8383479167590038,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 19373.26477841189,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.165",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.789,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 112.557,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 112.77,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.166",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 112.831,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "184.104.205.252",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 276.121,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "184.104.188.210",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 274.957,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "184.105.223.209",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 280.034,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "10.55.24.214",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 282.884,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        16637,
+        6939
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Typical path for AS37550 (Airtel Congo S.A)",
+      "id": "ndt-pbmkj_1772162909_000000000028CFD1",
+      "date": "2026-04-07",
+      "src_asn": 37550,
+      "src_asn_name": "Airtel Congo S.A",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 489.508,
+      "ndt_throughput_mbps": 0.21557039068777545,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 19351.886354247188,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.139",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.988,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 118.96,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 127.143,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.166",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 106.317,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "184.104.205.252",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 249.843,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "184.104.188.210",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 310.071,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "184.104.188.210",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 180.012,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "196.60.10.213",
+          "asn": 327708,
+          "org": "Airtel Rwanda AS327708",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 267.304,
+          "change": "ixp"
+        },
+        {
+          "ttl": 11,
+          "ip": "10.55.24.218",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 266.648,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "10.55.24.217",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 288.569,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        16637,
+        6939,
+        327708
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ]
+}

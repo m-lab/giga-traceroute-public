@@ -1,0 +1,2889 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (4,012 km, AS57888 \u2192 beg01)",
+      "id": "ndt-s4hlb_1770364309_00000000000F6555",
+      "date": "2026-02-21",
+      "src_asn": 57888,
+      "src_asn_name": "Telesat d.o.o.",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": true,
+      "ndt_rtt_ms": 52.69,
+      "ndt_throughput_mbps": 37.02943819671768,
+      "ndt_loss_rate": 0.025925855423014062,
+      "distance_km": 4010.5209263128145,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.24",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Pan\u010devo",
+          "rtt": 11.526,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "87.245.215.21",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 31.71,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "87.245.232.242",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 33.189,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "87.245.232.242",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 33.189,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "62.115.203.46",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 33.631,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "62.115.127.100",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 35.331,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "62.115.135.25",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 34.727,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "62.115.123.12",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt am Main",
+          "rtt": 33.592,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "62.115.137.203",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 45.567,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "62.115.138.203",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HU",
+          "city": "Budapest",
+          "rtt": 40.17,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "62.115.122.175",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 41.361,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "62.115.142.34",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 44.313,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "62.115.200.119",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 51.826,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "91.205.71.168",
+          "asn": 57888,
+          "org": "Telesat d.o.o.",
+          "ixp": "",
+          "country": "BA",
+          "city": "Br\u010dko",
+          "rtt": 51.826,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        13004,
+        9002,
+        1299,
+        57888
+      ],
+      "country_path": [
+        "RS",
+        "AT",
+        "GB",
+        "FR",
+        "DE",
+        "AT",
+        "HU",
+        "HR",
+        "BA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (63.1%, AS25144 \u2192 beg01)",
+      "id": "ndt-s4hlb_1768278104_00000000001B9302",
+      "date": "2026-02-08",
+      "src_asn": 25144,
+      "src_asn_name": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": false,
+      "ndt_rtt_ms": 34.742,
+      "ndt_throughput_mbps": 0.4635821624071685,
+      "ndt_loss_rate": 0.6314308053166536,
+      "distance_km": 301.9057042666732,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.24",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Pan\u010devo",
+          "rtt": 0.505,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.38",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Vra\u010dar",
+          "rtt": 0.513,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "212.200.7.85",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 4.045,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        13004,
+        8400
+      ],
+      "country_path": [
+        "RS"
+      ],
+      "ixps": [
+        "SOX_Serbia"
+      ]
+    },
+    {
+      "reason": "Highest RTT (3,540 ms, AS25144 \u2192 tgd01)",
+      "id": "ndt-jdfdv_1770439084_0000000000152B14",
+      "date": "2026-02-27",
+      "src_asn": 25144,
+      "src_asn_name": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3540.145,
+      "ndt_throughput_mbps": 1.0518647557209597,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 616.5667774592779,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.011,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.753,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 6.074,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.129.201",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 11.06,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.224.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 11.088,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.129.170",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 16.031,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585,
+        5391
+      ],
+      "country_path": [
+        "ME",
+        "HR"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (922 Mbps, AS9146 \u2192 tgd01)",
+      "id": "ndt-4hfqd_1768492635_00000000001CA95B",
+      "date": "2026-02-09",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 22.709,
+      "ndt_throughput_mbps": 921.6956709390479,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 755.1204724478245,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.003,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.295,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 6.439,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.224.165",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.427,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.144.49",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.443,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.144.26",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 22.478,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585,
+        5391
+      ],
+      "country_path": [
+        "ME",
+        "HR"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (1.9 ms, AS25144 \u2192 beg01)",
+      "id": "ndt-s4hlb_1768278104_00000000001C72CE",
+      "date": "2026-02-05",
+      "src_asn": 25144,
+      "src_asn_name": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1.895,
+      "ndt_throughput_mbps": 114.51251993692183,
+      "ndt_loss_rate": 0.07887839475847253,
+      "distance_km": 143.75635714869142,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.24",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Pan\u010devo",
+          "rtt": 0.6,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.38",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Vra\u010dar",
+          "rtt": 0.556,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "212.200.7.85",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 2.061,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "212.200.7.85",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 3.242,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "109.165.192.67",
+          "asn": 25144,
+          "org": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+          "ixp": "",
+          "country": "BA",
+          "city": "Bijeljina",
+          "rtt": 3.242,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        13004,
+        8400,
+        25144
+      ],
+      "country_path": [
+        "RS",
+        "BA"
+      ],
+      "ixps": [
+        "SOX_Serbia"
+      ]
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (4,335 km, AS57888 \u2192 beg01)",
+      "id": "ndt-mxgh8_1772273967_0000000000106F15",
+      "date": "2026-03-21",
+      "src_asn": 57888,
+      "src_asn_name": "Telesat d.o.o.",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": true,
+      "ndt_rtt_ms": 55.665,
+      "ndt_throughput_mbps": 35.5945034742031,
+      "ndt_loss_rate": 0.08892654720885215,
+      "distance_km": 4334.903632394635,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.11",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 12.302,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "87.245.215.21",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 39.446,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "87.245.232.102",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 40.367,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "87.245.232.102",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 44.107,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "62.115.139.180",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 41.995,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "62.115.143.29",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 43.482,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "62.115.137.203",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 48.613,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "62.115.138.203",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HU",
+          "city": "Budapest",
+          "rtt": 49.347,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "62.115.122.175",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 48.542,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "62.115.142.34",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 53.633,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "62.115.200.119",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 62.237,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "91.205.71.168",
+          "asn": 57888,
+          "org": "Telesat",
+          "ixp": "",
+          "country": "BA",
+          "city": "Tuzla",
+          "rtt": 62.237,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        13004,
+        9002,
+        1299,
+        57888
+      ],
+      "country_path": [
+        "RS",
+        "AT",
+        "SE",
+        "DE",
+        "AT",
+        "HU",
+        "HR",
+        "BA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (63.1%, AS20875 \u2192 tgd01)",
+      "id": "ndt-4wcdv_1772149871_00000000002006DE",
+      "date": "2026-03-26",
+      "src_asn": 20875,
+      "src_asn_name": "HT d.o.o. Mostar",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 42.943,
+      "ndt_throughput_mbps": 0.06187348370912275,
+      "ndt_loss_rate": 0.6313072066927007,
+      "distance_km": 777.5166856489825,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.98,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.745,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 8.534,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.240.145",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.879,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.3.145",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.739,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585,
+        5391
+      ],
+      "country_path": [
+        "ME",
+        "HR"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,448 ms, AS9146 \u2192 beg01)",
+      "id": "ndt-mxgh8_1772273967_00000000001D53BA",
+      "date": "2026-03-30",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3448.341,
+      "ndt_throughput_mbps": 0.011896465179140442,
+      "ndt_loss_rate": 0.052452857452496206,
+      "distance_km": 256.47594370282536,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.11",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.379,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.4",
+          "asn": 12401,
+          "org": "internic Datenkommunikations",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 22.741,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        13004,
+        12401
+      ],
+      "country_path": [
+        "RS"
+      ],
+      "ixps": [
+        "SOX_Serbia"
+      ]
+    },
+    {
+      "reason": "Highest throughput (918 Mbps, AS9146 \u2192 tgd01)",
+      "id": "ndt-jdfdv_1770439084_0000000000176DA6",
+      "date": "2026-03-03",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 22.81,
+      "ndt_throughput_mbps": 917.780550919616,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 824.2729276708569,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.914,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.561,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 6.466,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.224.165",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.421,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.144.49",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.453,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.144.26",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 22.831,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585,
+        5391
+      ],
+      "country_path": [
+        "ME",
+        "HR"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (1.9 ms, AS25144 \u2192 beg01)",
+      "id": "ndt-pkgsk_1772193697_000000000024B0C9",
+      "date": "2026-03-31",
+      "src_asn": 25144,
+      "src_asn_name": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": false,
+      "ndt_rtt_ms": 1.902,
+      "ndt_throughput_mbps": 99.2426411894981,
+      "ndt_loss_rate": 0.08186745464932851,
+      "distance_km": 142.67548780419975,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.24",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.379,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.38",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.553,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "212.200.7.85",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 2.077,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        13004,
+        8400
+      ],
+      "country_path": [
+        "RS"
+      ],
+      "ixps": [
+        "SOX_Serbia"
+      ]
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (4,280 km, AS57888 \u2192 beg01)",
+      "id": "ndt-mxgh8_1772273967_000000000022C30E",
+      "date": "2026-04-01",
+      "src_asn": 57888,
+      "src_asn_name": "Telesat d.o.o.",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": true,
+      "ndt_rtt_ms": 59.598,
+      "ndt_throughput_mbps": 15.883013388591744,
+      "ndt_loss_rate": 0.02068169639534535,
+      "distance_km": 4279.990108617383,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.11",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 11.944,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "87.245.215.21",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 38.393,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "87.245.232.102",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 40.541,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "87.245.232.102",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 43.095,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "62.115.139.186",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 41.729,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "62.115.138.105",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 41.923,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "62.115.138.23",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 48.438,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "62.115.138.205",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HU",
+          "city": "Budapest",
+          "rtt": 49.731,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "62.115.122.175",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 48.856,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "62.115.142.34",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 53.856,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "62.115.200.119",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 52.988,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "195.12.229.101",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 66.545,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "93.170.62.212",
+          "asn": 57888,
+          "org": "Telesat",
+          "ixp": "",
+          "country": "BA",
+          "city": "Slavonski Brod",
+          "rtt": 66.545,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        13004,
+        9002,
+        1299,
+        57888
+      ],
+      "country_path": [
+        "RS",
+        "AT",
+        "SE",
+        "DE",
+        "AT",
+        "HU",
+        "HR",
+        "BA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (54.5%, AS9146 \u2192 tgd01)",
+      "id": "ndt-jdfdv_1772202946_00000000003FCC1B",
+      "date": "2026-04-26",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 62.135,
+      "ndt_throughput_mbps": 0.12788820172359214,
+      "ndt_loss_rate": 0.5445549754719161,
+      "distance_km": 934.6578738062009,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.971,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.355,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Dubrovnik",
+          "rtt": 6.304,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.144.85",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Osijek",
+          "rtt": 11.083,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.240.5",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.901,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.240.162",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 24.931,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "92.36.205.9",
+          "asn": 9146,
+          "org": "BHTelecom",
+          "ixp": "",
+          "country": "BA",
+          "city": "Zenica",
+          "rtt": 27.111,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "92.36.205.10",
+          "asn": 9146,
+          "org": "BHTelecom",
+          "ixp": "",
+          "country": "BA",
+          "city": "Zenica",
+          "rtt": 27.111,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585,
+        5391,
+        9146
+      ],
+      "country_path": [
+        "ME",
+        "HR",
+        "BA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,637 ms, AS9146 \u2192 beg01)",
+      "id": "ndt-98s2q_1772273967_000000000049918D",
+      "date": "2026-04-29",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3636.721,
+      "ndt_throughput_mbps": 0.17068064172222008,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 405.8122770163902,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.11",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.35,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.4",
+          "asn": 12401,
+          "org": "internic Datenkommunikations",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 23.548,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        13004,
+        12401
+      ],
+      "country_path": [
+        "RS"
+      ],
+      "ixps": [
+        "SOX_Serbia"
+      ]
+    },
+    {
+      "reason": "Highest throughput (917 Mbps, AS9146 \u2192 tgd01)",
+      "id": "ndt-jdfdv_1772202946_0000000000289D5F",
+      "date": "2026-04-08",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 22.561,
+      "ndt_throughput_mbps": 917.3916905730359,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 786.233921538303,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.121,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.517,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Dubrovnik",
+          "rtt": 7.121,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.224.165",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.611,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.144.49",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.966,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.144.26",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 22.86,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585,
+        5391
+      ],
+      "country_path": [
+        "ME",
+        "HR"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (1.9 ms, AS25144 \u2192 beg01)",
+      "id": "ndt-pkgsk_1772193697_0000000000352935",
+      "date": "2026-04-16",
+      "src_asn": 25144,
+      "src_asn_name": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1.895,
+      "ndt_throughput_mbps": 118.58822272854499,
+      "ndt_loss_rate": 0.07146534672512324,
+      "distance_km": 143.75635714869142,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.24",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.392,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.38",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.647,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "212.200.7.85",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 3.332,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "109.165.198.101",
+          "asn": 25144,
+          "org": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+          "ixp": "",
+          "country": "BA",
+          "city": "Tuzla",
+          "rtt": 3.332,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        13004,
+        8400,
+        25144
+      ],
+      "country_path": [
+        "RS",
+        "BA"
+      ],
+      "ixps": [
+        "SOX_Serbia"
+      ]
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (3,302 km, AS9146 \u2192 beg01)",
+      "id": "ndt-h7hzw_1777580190_00000000001859D9",
+      "date": "2026-05-28",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": false,
+      "ndt_rtt_ms": 45.671,
+      "ndt_throughput_mbps": 1.4156034247929437,
+      "ndt_loss_rate": 0.111198300228597,
+      "distance_km": 3301.518645267878,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.24",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 17.684,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "193.251.141.139",
+          "asn": 5511,
+          "org": "Orange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 36.194,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "193.251.243.159",
+          "asn": 5511,
+          "org": "Orange",
+          "ixp": "",
+          "country": "FR",
+          "city": "Lyon",
+          "rtt": 40.843,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "154.54.38.65",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 44.214,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.63.69",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 50.01,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.62.122",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "DE",
+          "city": "Munich",
+          "rtt": 44.206,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.72.166",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 45.533,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "154.54.74.22",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 50.329,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "149.6.30.149",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 50.416,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        13004,
+        5511,
+        174
+      ],
+      "country_path": [
+        "RS",
+        "FR",
+        "DE",
+        "AT",
+        "HR"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (60.9%, AS9146 \u2192 beg01)",
+      "id": "ndt-98s2q_1777612923_0000000000034591",
+      "date": "2026-05-10",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": false,
+      "ndt_rtt_ms": 39.645,
+      "ndt_throughput_mbps": 0.05123541389560141,
+      "ndt_loss_rate": 0.6090242224217757,
+      "distance_km": 881.6254555542015,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.11",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 9.041,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "87.245.215.21",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 15.468,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "87.245.232.186",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 14.899,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "87.245.232.186",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 14.899,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "87.245.236.199",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 31.914,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.225.197",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 31.716,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "195.29.110.146",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 19.844,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.3.250",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 20.078,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        13004,
+        9002,
+        5391
+      ],
+      "country_path": [
+        "RS",
+        "AT",
+        "HR"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,637 ms, AS9146 \u2192 beg01)",
+      "id": "ndt-98s2q_1772273967_000000000049918D",
+      "date": "2026-05-04",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3636.721,
+      "ndt_throughput_mbps": 0.17068064172222008,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 405.8122770163902,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.11",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.35,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.4",
+          "asn": 12401,
+          "org": "internic Datenkommunikations",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 23.548,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        13004,
+        12401
+      ],
+      "country_path": [
+        "RS"
+      ],
+      "ixps": [
+        "SOX_Serbia"
+      ]
+    },
+    {
+      "reason": "Highest throughput (918 Mbps, AS9146 \u2192 tgd01)",
+      "id": "ndt-2rz66_1777643235_000000000007D0FC",
+      "date": "2026-05-08",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 22.791,
+      "ndt_throughput_mbps": 917.6604895192991,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 934.5884381790763,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.11",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.971,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.344,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Dubrovnik",
+          "rtt": 6.659,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.225.105",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Osijek",
+          "rtt": 10.992,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.224.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.916,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.240.130",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 22.758,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585,
+        5391
+      ],
+      "country_path": [
+        "ME",
+        "HR"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (1.9 ms, AS25144 \u2192 beg01)",
+      "id": "ndt-98s2q_1772273967_00000000004A7EA4",
+      "date": "2026-05-06",
+      "src_asn": 25144,
+      "src_asn_name": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1.921,
+      "ndt_throughput_mbps": 118.38896412257913,
+      "ndt_loss_rate": 0.06130309377117275,
+      "distance_km": 143.75635714869142,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.11",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 2.272,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.38",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.628,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "212.200.7.85",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 3.287,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "109.165.194.200",
+          "asn": 25144,
+          "org": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+          "ixp": "",
+          "country": "BA",
+          "city": "Tuzla",
+          "rtt": 3.287,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        13004,
+        8400,
+        25144
+      ],
+      "country_path": [
+        "RS",
+        "BA"
+      ],
+      "ixps": [
+        "SOX_Serbia"
+      ]
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (5,555 km, AS57888 \u2192 beg01)",
+      "id": "ndt-jnxdm_1777612923_000000000035D50C",
+      "date": "2026-06-19",
+      "src_asn": 57888,
+      "src_asn_name": "Telesat d.o.o.",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": true,
+      "ndt_rtt_ms": 41.464,
+      "ndt_throughput_mbps": 29.65580006516497,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 5554.94193521064,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.11",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 8.983,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "87.245.215.21",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 20.641,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "87.245.215.21",
+          "asn": 9002,
+          "org": "RETN",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 24.364,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "62.115.199.42",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 21.086,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "62.115.132.210",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 20.872,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "62.115.138.23",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 33.468,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "62.115.138.205",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HU",
+          "city": "Budapest",
+          "rtt": 32.727,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "62.115.122.175",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 32.749,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "62.115.142.34",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 36.866,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "62.115.200.119",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 35.355,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "195.12.229.101",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 36.325,
+          "change": "country"
+        },
+        {
+          "ttl": 13,
+          "ip": "5.149.79.231",
+          "asn": 57888,
+          "org": "Telesat",
+          "ixp": "",
+          "country": "BA",
+          "city": "Tuzla",
+          "rtt": 39.902,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "5.149.95.239",
+          "asn": 57888,
+          "org": "Telesat",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 39.902,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        13004,
+        9002,
+        1299,
+        57888
+      ],
+      "country_path": [
+        "RS",
+        "AT",
+        "DE",
+        "AT",
+        "HU",
+        "HR",
+        "SE",
+        "HR",
+        "BA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (52.1%, AS25144 \u2192 beg01)",
+      "id": "ndt-98s2q_1777612923_00000000002C70E4",
+      "date": "2026-06-14",
+      "src_asn": 25144,
+      "src_asn_name": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": false,
+      "ndt_rtt_ms": 35.0,
+      "ndt_throughput_mbps": 0.11795090765681618,
+      "ndt_loss_rate": 0.5208138214136261,
+      "distance_km": 301.9057042666732,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.11",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.492,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.38",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.606,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "212.200.7.85",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 9.959,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        13004,
+        8400
+      ],
+      "country_path": [
+        "RS"
+      ],
+      "ixps": [
+        "SOX_Serbia"
+      ]
+    },
+    {
+      "reason": "Highest RTT (3,908 ms, AS9146 \u2192 beg01)",
+      "id": "ndt-242ms_1777612923_000000000041D4A5",
+      "date": "2026-06-28",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": true,
+      "ndt_rtt_ms": 3908.323,
+      "ndt_throughput_mbps": 0.8689036815650047,
+      "ndt_loss_rate": 0.1235849859562516,
+      "distance_km": 957.1503844068692,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.11",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.524,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.4",
+          "asn": 2614,
+          "org": "RoEduNet",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 33.791,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "193.203.0.54",
+          "asn": 9146,
+          "org": "BHTelecom",
+          "ixp": "VIX",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 36.024,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        13004,
+        2614,
+        9146
+      ],
+      "country_path": [
+        "RS",
+        "AT"
+      ],
+      "ixps": [
+        "SOX_Serbia",
+        "VIX"
+      ]
+    },
+    {
+      "reason": "Highest throughput (840 Mbps, AS9146 \u2192 beg01)",
+      "id": "ndt-jnxdm_1777612923_00000000003085EC",
+      "date": "2026-06-19",
+      "src_asn": 9146,
+      "src_asn_name": "BH Telecom d.d. Sarajevo",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": true,
+      "ndt_rtt_ms": 25.551,
+      "ndt_throughput_mbps": 840.0967802127672,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1044.1949855308897,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.11",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.342,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.4",
+          "asn": 2614,
+          "org": "RoEduNet",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 25.431,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "193.203.0.54",
+          "asn": 9146,
+          "org": "BHTelecom",
+          "ixp": "VIX",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 25.375,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        13004,
+        2614,
+        9146
+      ],
+      "country_path": [
+        "RS",
+        "AT"
+      ],
+      "ixps": [
+        "SOX_Serbia",
+        "VIX"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (1.9 ms, AS25144 \u2192 beg01)",
+      "id": "ndt-6lg66_1777663378_00000000003616C0",
+      "date": "2026-06-17",
+      "src_asn": 25144,
+      "src_asn_name": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1.914,
+      "ndt_throughput_mbps": 118.58702970657394,
+      "ndt_loss_rate": 0.051659174772321834,
+      "distance_km": 143.75635714869142,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.37",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.584,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.27.38",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.525,
+          "change": "ixp"
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "212.200.7.85",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 3.264,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "109.165.197.145",
+          "asn": 25144,
+          "org": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+          "ixp": "",
+          "country": "BA",
+          "city": "Tuzla",
+          "rtt": 3.264,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        13004,
+        8400,
+        25144
+      ],
+      "country_path": [
+        "RS",
+        "BA"
+      ],
+      "ixps": [
+        "SOX_Serbia"
+      ]
+    }
+  ]
+}

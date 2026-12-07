@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}{{ view.country.name }} — GIGA Traceroute Studies{% endblock %}
+{% block content %}
+<nav class="crumb"><a href="{{ index_href }}">← All studies</a></nav>
+
+<header class="country-head">
+  <span class="country-flag">
+    <img src="https://flagcdn.com/{{ view.country.cc }}.svg" alt="{{ view.country.name }} flag"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+    <span class="flag-fallback" aria-hidden="true">{{ view.country.flag if view.country.flag else '' }}</span>
+  </span>
+  <div>
+    <h1 class="country-title">{{ view.country.name }}</h1>
+    <p class="country-sub">
+      Traceroute case study. Move through measurement periods on the timeline,
+      then open “Show plots” under any section for the interactive charts.
+    </p>
+  </div>
+</header>
+
+<div class="controls"
+     data-cc="{{ view.country.cc }}"
+     data-base="{{ site_base }}"
+     data-default-period="{{ view.default_period }}">
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="monthly">Monthly</button>
+    {% for s in view.periods.specials %}
+    <button class="tab" data-tab="special" data-period="{{ s.key }}">{{ s.label }}</button>
+    {% endfor %}
+    {% if view.country.has_security %}
+    <button class="tab tab-security" data-tab="security">Security</button>
+    {% endif %}
+  </div>
+
+  <div class="month-controls">
+    <div id="timeline" class="timeline" role="tablist" aria-label="Measurement month"></div>
+    <span id="range-selector" class="range-selector"></span>
+    <script type="application/json" id="months-data">{{ view.periods.months|tojson }}</script>
+  </div>
+</div>
+
+<div id="dataset-download" class="dataset-download" hidden></div>
+
+<section id="sections"></section>
+{% if security_enabled %}<section id="security-panel" class="security-panel" hidden></section>{% endif %}
+
+<script type="application/json" id="initial-view">{{ view|tojson }}</script>
+{% endblock %}
+{% block scripts %}
+<script src="https://cdn.plot.ly/plotly-3.4.0.min.js" integrity="sha256-KEmPoupLpFyGMyGAiOsiNDbKDKAvxXAn/W+oQa0ZAfk=" crossorigin="anonymous"></script>
+<script src="{{ static_url('app.js') }}"></script>
+{% endblock %}

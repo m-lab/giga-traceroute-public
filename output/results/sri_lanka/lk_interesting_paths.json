@@ -1,0 +1,3302 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (29,542 km, AS17470 \u2192 maa03)",
+      "id": "ndt-z2xtc_1770317935_000000000029AC24",
+      "date": "2026-02-24",
+      "src_asn": 17470,
+      "src_asn_name": "Etisalat Lanka (Pvt) Ltd.",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 476.459,
+      "ndt_throughput_mbps": 9.610196952965422,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 29540.860041561555,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.139",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 2.326,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.44.220.11",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 214.423,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "49.45.4.85",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "US",
+          "city": "Los Angeles",
+          "rtt": 207.554,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        55836,
+        64049
+      ],
+      "country_path": [
+        "IN",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (65.3%, AS9329 \u2192 maa01)",
+      "id": "ndt-mhtrp_1770473082_0000000000186237",
+      "date": "2026-02-20",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa01",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 4755,
+      "reached_dst": false,
+      "ndt_rtt_ms": 89.662,
+      "ndt_throughput_mbps": 0.07326912535280067,
+      "ndt_loss_rate": 0.6527157845921976,
+      "distance_km": 5687.796207895659,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "121.242.229.75",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 1.376,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "172.28.226.90",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 1.796,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "172.28.226.90",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 32.51,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "172.28.226.90",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 32.59,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "180.87.54.7",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 32.751,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "202.127.73.189",
+          "asn": 4637,
+          "org": "Telstra (International)",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 66.245,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "103.87.124.197",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 65.679,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "103.87.124.134",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 65.379,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        4755,
+        6453,
+        4637,
+        45489
+      ],
+      "country_path": [
+        "IN",
+        "SG",
+        "LK"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (4,308 ms, AS9329 \u2192 maa01)",
+      "id": "ndt-mhtrp_1768415744_000000000036B8CE",
+      "date": "2026-02-11",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa01",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 4755,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4307.973,
+      "ndt_throughput_mbps": 0.00864403931038753,
+      "ndt_loss_rate": 0.06652205350686913,
+      "distance_km": 5704.26047036333,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "121.242.229.75",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.609,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 106.237,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "180.87.54.7",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 32.422,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "202.127.73.189",
+          "asn": 4637,
+          "org": "Telstra (International)",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 72.809,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "103.87.124.69",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 65.687,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "103.87.124.94",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 64.962,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "103.87.125.130",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 65.131,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        4755,
+        6453,
+        4637,
+        45489
+      ],
+      "country_path": [
+        "IN",
+        "SG",
+        "LK"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (360 Mbps, AS18001 \u2192 maa03)",
+      "id": "ndt-hwkqs_1770351955_000000000015DF0E",
+      "date": "2026-02-17",
+      "src_asn": 18001,
+      "src_asn_name": "Dialog Telekom Ltd",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 61.606,
+      "ndt_throughput_mbps": 359.70454848480546,
+      "ndt_loss_rate": 0.00014302222712618442,
+      "distance_km": 2595.991263379595,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.165",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 26.483,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "103.198.140.176",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 64.984,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        55836,
+        64049
+      ],
+      "country_path": [
+        "IN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (52.7 ms, AS9329 \u2192 maa01)",
+      "id": "ndt-7j4fc_1770473082_0000000000272C42",
+      "date": "2026-02-24",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa01",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 4755,
+      "reached_dst": true,
+      "ndt_rtt_ms": 52.701,
+      "ndt_throughput_mbps": 25.69763620764383,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 2637.684348883644,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "121.242.229.75",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.984,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "172.31.167.53",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 16.142,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "180.87.37.1",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 22.47,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "209.58.105.228",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 22.957,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "180.87.39.9",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 25.498,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "180.87.38.146",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 46.023,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "180.87.38.183",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 53.551,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "103.87.124.5",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 53.644,
+          "change": "as"
+        },
+        {
+          "ttl": 11,
+          "ip": "103.87.124.94",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 52.717,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "103.87.125.130",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 56.01,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "222.165.175.50",
+          "asn": 9329,
+          "org": "Sri Lanka Telecom",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 53.664,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "203.115.18.166",
+          "asn": 9329,
+          "org": "Sri Lanka Telecom",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 53.664,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        4755,
+        6453,
+        45489,
+        9329
+      ],
+      "country_path": [
+        "IN",
+        "LK"
+      ],
+      "ixps": []
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (31,522 km, AS17470 \u2192 maa03)",
+      "id": "ndt-tsbwf_1772251156_00000000000881E5",
+      "date": "2026-03-06",
+      "src_asn": 17470,
+      "src_asn_name": "Etisalat Lanka (Pvt) Ltd.",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 495.603,
+      "ndt_throughput_mbps": 0.1860698837491494,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 31521.904983721633,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.165",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 7.888,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.44.220.11",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 213.596,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "49.45.4.85",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "US",
+          "city": "Los Angeles",
+          "rtt": 215.248,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.223.123.37",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "Equinix_Los_Angeles",
+          "country": "US",
+          "city": "Los Angeles",
+          "rtt": 212.42,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "184.104.189.162",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "US",
+          "city": "Los Angeles",
+          "rtt": 216.257,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "62.216.140.78",
+          "asn": 15412,
+          "org": "FLAG Telecom",
+          "ixp": "",
+          "country": "US",
+          "city": "Los Angeles",
+          "rtt": 222.857,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "62.216.129.206",
+          "asn": 15412,
+          "org": "FLAG Telecom",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 224.873,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "62.216.128.37",
+          "asn": 15412,
+          "org": "FLAG Telecom",
+          "ixp": "",
+          "country": "HK",
+          "city": "Hong Kong",
+          "rtt": 218.88,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "85.95.25.154",
+          "asn": 15412,
+          "org": "FLAG Telecom",
+          "ixp": "",
+          "country": "HK",
+          "city": "Hong Kong",
+          "rtt": 222.493,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "62.216.129.233",
+          "asn": 15412,
+          "org": "FLAG Telecom",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 476.581,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        55836,
+        64049,
+        6939,
+        15412
+      ],
+      "country_path": [
+        "IN",
+        "US",
+        "JP",
+        "HK",
+        "SG"
+      ],
+      "ixps": [
+        "Equinix_Los_Angeles"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (66.4%, AS9329 \u2192 maa01)",
+      "id": "ndt-gbxgc_1772160169_00000000004E12E6",
+      "date": "2026-03-31",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa01",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 4755,
+      "reached_dst": false,
+      "ndt_rtt_ms": 96.393,
+      "ndt_throughput_mbps": 0.05931632588817091,
+      "ndt_loss_rate": 0.6642883706835994,
+      "distance_km": 5674.593328280116,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "121.242.229.101",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.55,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.842,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "180.87.175.32",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 32.04,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "180.87.175.32",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 85.765,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "180.87.54.7",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 52.466,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "202.127.73.189",
+          "asn": 4637,
+          "org": "Telstra (International)",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 65.598,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "103.87.124.69",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 65.47,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "103.87.124.118",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 72.351,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        4755,
+        6453,
+        4637,
+        45489
+      ],
+      "country_path": [
+        "IN",
+        "SG",
+        "LK"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (4,490 ms, AS9329 \u2192 maa03)",
+      "id": "ndt-tsbwf_1772251156_000000000015AC21",
+      "date": "2026-03-11",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4490.274,
+      "ndt_throughput_mbps": 0.04231517509727627,
+      "ndt_loss_rate": 0.20569070373588183,
+      "distance_km": 16084.524939596158,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.165",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 21.964,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "103.198.140.176",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 116.171,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "103.198.140.29",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 123.396,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "185.1.47.114",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "DE-CIX_Marseille",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 333.247,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "103.87.124.173",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 324.933,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "103.87.124.134",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 328.336,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "103.87.125.130",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 343.272,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        55836,
+        64049,
+        45489
+      ],
+      "country_path": [
+        "IN",
+        "FR",
+        "LK"
+      ],
+      "ixps": [
+        "DE-CIX_Marseille"
+      ]
+    },
+    {
+      "reason": "Highest throughput (349 Mbps, AS18001 \u2192 maa03)",
+      "id": "ndt-z2xtc_1772266292_000000000041C242",
+      "date": "2026-03-26",
+      "src_asn": 18001,
+      "src_asn_name": "Dialog Telekom Ltd",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 64.09,
+      "ndt_throughput_mbps": 349.2483397430397,
+      "ndt_loss_rate": 4.490803029403561e-05,
+      "distance_km": 2594.90562357788,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.139",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 23.193,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "103.198.140.176",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 61.486,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        55836,
+        64049
+      ],
+      "country_path": [
+        "IN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (52.7 ms, AS9329 \u2192 maa01)",
+      "id": "ndt-7j4fc_1770473082_0000000000272C42",
+      "date": "2026-03-01",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa01",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 4755,
+      "reached_dst": true,
+      "ndt_rtt_ms": 52.701,
+      "ndt_throughput_mbps": 25.69763620764383,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 2637.684348883644,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "121.242.229.75",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.984,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "172.31.167.53",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 16.142,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "180.87.37.1",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 22.47,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "209.58.105.228",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 22.957,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "180.87.39.9",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 25.498,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "180.87.38.146",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 46.023,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "180.87.38.183",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 53.551,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "103.87.124.5",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 53.644,
+          "change": "as"
+        },
+        {
+          "ttl": 11,
+          "ip": "103.87.124.94",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 52.717,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "103.87.125.130",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 56.01,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "222.165.175.50",
+          "asn": 9329,
+          "org": "Sri Lanka Telecom",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 53.664,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "203.115.18.166",
+          "asn": 9329,
+          "org": "Sri Lanka Telecom",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 53.664,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        4755,
+        6453,
+        45489,
+        9329
+      ],
+      "country_path": [
+        "IN",
+        "LK"
+      ],
+      "ixps": []
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (39,872 km, AS45356 \u2192 maa03)",
+      "id": "ndt-kswww_1772266292_00000000008D0F64",
+      "date": "2026-04-30",
+      "src_asn": 45356,
+      "src_asn_name": "IS Group, No:108, W A D Ramanayake Mawatha,",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 311.602,
+      "ndt_throughput_mbps": 1.0865287938795358,
+      "ndt_loss_rate": 0.05707608431195836,
+      "distance_km": 39871.90319695401,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.139",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 25.649,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "103.198.140.174",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 215.846,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "103.198.140.202",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 231.396,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "157.238.230.92",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 328.768,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "129.250.3.34",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 268.404,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "129.250.6.51",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Seattle",
+          "rtt": 434.695,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "129.250.6.51",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Seattle",
+          "rtt": 428.599,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "129.250.6.71",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 266.615,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        55836,
+        64049,
+        2914
+      ],
+      "country_path": [
+        "IN",
+        "SG",
+        "US",
+        "SG"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (67.8%, AS9329 \u2192 maa03)",
+      "id": "ndt-td8gm_1772251156_0000000000A50826",
+      "date": "2026-04-30",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 356.706,
+      "ndt_throughput_mbps": 0.07448785396165176,
+      "ndt_loss_rate": 0.6777647212429821,
+      "distance_km": 2588.5391309915126,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.165",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 26.148,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "103.198.140.176",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 120.558,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "103.198.140.29",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 331.962,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "103.87.124.145",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 344.281,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "103.87.124.246",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 328.535,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        55836,
+        64049,
+        45489
+      ],
+      "country_path": [
+        "IN",
+        "LK"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,915 ms, AS132447 \u2192 maa01)",
+      "id": "ndt-7j4fc_1772171326_00000000005B2FC2",
+      "date": "2026-04-11",
+      "src_asn": 132447,
+      "src_asn_name": "Hutchison Telecommunications Lanka (Private) Limited",
+      "dst_site": "maa01",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 4755,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3915.481,
+      "ndt_throughput_mbps": 0.7569114532654112,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 5646.953555694325,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "121.242.229.75",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 1.261,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 32.951,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 32.1,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 32.356,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "180.87.102.86",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 32.326,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "180.87.104.130",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 32.315,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "120.29.214.10",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 32.18,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "62.216.157.161",
+          "asn": 15412,
+          "org": "FLAG Telecom",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 32.174,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        4755,
+        6453,
+        15412
+      ],
+      "country_path": [
+        "IN",
+        "SG"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (335 Mbps, AS18001 \u2192 maa03)",
+      "id": "ndt-td8gm_1772251156_00000000008E7AFE",
+      "date": "2026-04-28",
+      "src_asn": 18001,
+      "src_asn_name": "Dialog Telekom Ltd",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 62.973,
+      "ndt_throughput_mbps": 335.0094314087029,
+      "ndt_loss_rate": 0.006201163627174801,
+      "distance_km": 2589.6249999953216,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.165",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 22.265,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "103.198.140.176",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 62.741,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        55836,
+        64049
+      ],
+      "country_path": [
+        "IN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (58.4 ms, AS9329 \u2192 maa01)",
+      "id": "ndt-m9q24_1776513465_00000000001F6738",
+      "date": "2026-04-30",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa01",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 4755,
+      "reached_dst": true,
+      "ndt_rtt_ms": 58.359,
+      "ndt_throughput_mbps": 58.23125264782432,
+      "ndt_loss_rate": 0.01763330364580046,
+      "distance_km": 2598.0554842975466,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "121.242.229.75",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 25.698,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "172.25.81.134",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 66.446,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "180.87.38.183",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 78.533,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "103.87.124.141",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 58.032,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "103.87.124.134",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 57.261,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "103.87.125.130",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 66.494,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "222.165.175.50",
+          "asn": 9329,
+          "org": "Sri Lanka Telecom",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 59.892,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "124.43.241.79",
+          "asn": 9329,
+          "org": "Sri Lanka Telecom",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 59.892,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        4755,
+        6453,
+        45489,
+        9329
+      ],
+      "country_path": [
+        "IN",
+        "LK"
+      ],
+      "ixps": []
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (23,841 km, AS9329 \u2192 maa03)",
+      "id": "ndt-td8gm_1777645567_000000000044EBFA",
+      "date": "2026-05-28",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 337.94,
+      "ndt_throughput_mbps": 0.8650478484473667,
+      "ndt_loss_rate": 0.6340993328391401,
+      "distance_km": 23820.68689161707,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.165",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 25.569,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "103.198.140.176",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 139.092,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "103.198.140.211",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 139.057,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "185.1.47.114",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "DE-CIX_Marseille",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 232.563,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "103.87.124.30",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 333.58,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "103.87.124.145",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 340.717,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "103.87.124.134",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 334.001,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "103.87.125.130",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 346.32,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        55836,
+        64049,
+        45489
+      ],
+      "country_path": [
+        "IN",
+        "SG",
+        "FR",
+        "LK"
+      ],
+      "ixps": [
+        "DE-CIX_Marseille"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (67.8%, AS9329 \u2192 maa03)",
+      "id": "ndt-td8gm_1772251156_0000000000A50826",
+      "date": "2026-05-05",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 356.706,
+      "ndt_throughput_mbps": 0.07448785396165176,
+      "ndt_loss_rate": 0.6777647212429821,
+      "distance_km": 2588.2896750690693,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.165",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 26.148,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "103.198.140.176",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 120.558,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "103.198.140.29",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 331.962,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "103.87.124.145",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 344.281,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "103.87.124.246",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 328.535,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        55836,
+        64049,
+        45489
+      ],
+      "country_path": [
+        "IN",
+        "LK"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (4,379 ms, AS9329 \u2192 maa01)",
+      "id": "ndt-m2d9w_1777740669_000000000031BB1D",
+      "date": "2026-05-24",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa01",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 4755,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4378.507,
+      "ndt_throughput_mbps": 0.2590601529528118,
+      "ndt_loss_rate": 0.16486885432042694,
+      "distance_km": 17494.226041235448,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "121.242.229.88",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 26.651,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "172.25.81.134",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 134.973,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "195.219.213.137",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 138.485,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "62.115.120.74",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 142.195,
+          "change": "as"
+        },
+        {
+          "ttl": 11,
+          "ip": "62.115.135.25",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 133.356,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "62.115.124.55",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 135.81,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "62.115.49.126",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 139.819,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "103.87.124.30",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 170.608,
+          "change": "as"
+        },
+        {
+          "ttl": 15,
+          "ip": "103.87.124.145",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 177.694,
+          "change": "country"
+        },
+        {
+          "ttl": 16,
+          "ip": "103.87.124.134",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 170.293,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "103.87.125.130",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 217.345,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        4755,
+        6453,
+        1299,
+        45489
+      ],
+      "country_path": [
+        "IN",
+        "GB",
+        "FR",
+        "LK"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (334 Mbps, AS18001 \u2192 maa03)",
+      "id": "ndt-kswww_1772266292_00000000009A7856",
+      "date": "2026-05-02",
+      "src_asn": 18001,
+      "src_asn_name": "Dialog Telekom Ltd",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 61.136,
+      "ndt_throughput_mbps": 333.8664676027386,
+      "ndt_loss_rate": 0.01346661968479321,
+      "distance_km": 2587.91803988857,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.139",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 24.855,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "103.198.140.176",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 61.107,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        55836,
+        64049
+      ],
+      "country_path": [
+        "IN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (52.0 ms, AS9329 \u2192 maa01)",
+      "id": "ndt-m2d9w_1777740669_0000000000066937",
+      "date": "2026-05-06",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa01",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 4755,
+      "reached_dst": true,
+      "ndt_rtt_ms": 52.0,
+      "ndt_throughput_mbps": 2.2221505003380755,
+      "ndt_loss_rate": 0.19973480230312632,
+      "distance_km": 2617.7051104951684,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "121.242.229.88",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 16.786,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "172.31.29.245",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 37.544,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "180.87.38.183",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 51.639,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "103.87.124.5",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 58.797,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "103.87.124.94",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 50.926,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "103.87.125.130",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 76.874,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "222.165.175.50",
+          "asn": 9329,
+          "org": "Sri Lanka Telecom",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 87.024,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "124.43.241.115",
+          "asn": 9329,
+          "org": "Sri Lanka Telecom",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 87.024,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        4755,
+        6453,
+        45489,
+        9329
+      ],
+      "country_path": [
+        "IN",
+        "LK"
+      ],
+      "ixps": []
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (42,963 km, AS17470 \u2192 maa03)",
+      "id": "ndt-bm2xd_1777512057_0000000000601F85",
+      "date": "2026-06-09",
+      "src_asn": 17470,
+      "src_asn_name": "Etisalat Lanka (Pvt) Ltd.",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 386.511,
+      "ndt_throughput_mbps": 29.241103588964112,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 19478.70214603777,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.152",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Vellore",
+          "rtt": 24.42,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "103.198.140.174",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 122.37,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "103.198.140.105",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 129.548,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "37.49.232.13",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "France-IX_Marseille",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 156.884,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "184.104.193.5",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 147.394,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "184.104.196.231",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 176.283,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "62.216.128.210",
+          "asn": 15412,
+          "org": "FLAG Telecom",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 178.567,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "62.216.131.153",
+          "asn": 15412,
+          "org": "FLAG Telecom",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 176.37,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "62.216.130.82",
+          "asn": 15412,
+          "org": "FLAG Telecom",
+          "ixp": "",
+          "country": "AE",
+          "city": "Dubai",
+          "rtt": 177.327,
+          "change": "country"
+        },
+        {
+          "ttl": 14,
+          "ip": "85.95.26.181",
+          "asn": 15412,
+          "org": "FLAG Telecom",
+          "ixp": "",
+          "country": "AE",
+          "city": "Dubai",
+          "rtt": 363.254,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        55836,
+        64049,
+        6939,
+        15412
+      ],
+      "country_path": [
+        "IN",
+        "FR",
+        "AE"
+      ],
+      "ixps": [
+        "France-IX_Marseille"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (65.7%, AS9329 \u2192 maa03)",
+      "id": "ndt-fsf7m_1777645567_000000000078445C",
+      "date": "2026-06-14",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 382.74,
+      "ndt_throughput_mbps": 0.0515393022245513,
+      "ndt_loss_rate": 0.657365840182333,
+      "distance_km": 16623.70516588883,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.165",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Vellore",
+          "rtt": 21.538,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "103.198.140.174",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 130.316,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "103.198.140.27",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Malegaon",
+          "rtt": 124.338,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "185.1.47.114",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "DE-CIX_Marseille",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 214.857,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "103.87.124.30",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 324.291,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "103.87.124.37",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 331.751,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "103.87.124.94",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 331.676,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "103.87.125.130",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 328.297,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        55836,
+        64049,
+        45489
+      ],
+      "country_path": [
+        "IN",
+        "FR",
+        "LK"
+      ],
+      "ixps": [
+        "DE-CIX_Marseille"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,903 ms, AS9329 \u2192 maa02)",
+      "id": "ndt-4fpx9_1777531294_000000000035E37C",
+      "date": "2026-06-19",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa02",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 9498,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4902.621,
+      "ndt_throughput_mbps": 0.015979137778321318,
+      "ndt_loss_rate": 0.13240901213171577,
+      "distance_km": 16308.71315610377,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "61.95.154.101",
+          "asn": 9498,
+          "org": "Bharti Airtel Limited",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "61.95.154.65",
+          "asn": 9498,
+          "org": "Bharti Airtel Limited",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 147.417,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "182.79.154.134",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 164.474,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "193.239.119.251",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "NL-ix",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 186.178,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "103.87.124.145",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 205.249,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "103.87.124.134",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 171.381,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "103.87.125.130",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 171.473,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        9498,
+        45489
+      ],
+      "country_path": [
+        "IN",
+        "NL",
+        "LK"
+      ],
+      "ixps": [
+        "NL-ix"
+      ]
+    },
+    {
+      "reason": "Highest throughput (300 Mbps, AS18001 \u2192 maa03)",
+      "id": "ndt-kswww_1777680048_00000000004DFB2B",
+      "date": "2026-06-02",
+      "src_asn": 18001,
+      "src_asn_name": "Dialog Telekom Ltd",
+      "dst_site": "maa03",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": false,
+      "ndt_rtt_ms": 61.21,
+      "ndt_throughput_mbps": 300.1711422116647,
+      "ndt_loss_rate": 0.015560587740747735,
+      "distance_km": 2589.6134759137294,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.139",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.129",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 23.266,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "103.198.140.176",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 61.079,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        55836,
+        64049
+      ],
+      "country_path": [
+        "IN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (52.9 ms, AS9329 \u2192 maa01)",
+      "id": "ndt-m2d9w_1777740669_00000000003E3C8E",
+      "date": "2026-06-01",
+      "src_asn": 9329,
+      "src_asn_name": "Sri Lanka Telecom Internet",
+      "dst_site": "maa01",
+      "dst_city": "Chennai",
+      "dst_country": "IN",
+      "dst_asn": 4755,
+      "reached_dst": true,
+      "ndt_rtt_ms": 52.896,
+      "ndt_throughput_mbps": 85.88814599015181,
+      "ndt_loss_rate": 0.04740328389250126,
+      "distance_km": 2622.579757384623,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "121.242.229.88",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "121.242.229.65",
+          "asn": 4755,
+          "org": "Tata Communications AS4755",
+          "ixp": "",
+          "country": "IN",
+          "city": "Chennai",
+          "rtt": 21.227,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "172.25.81.134",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 24.241,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "172.25.81.134",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 41.964,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "180.87.38.183",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 55.803,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "103.87.124.5",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 62.571,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "103.87.124.94",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 54.994,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "103.87.125.130",
+          "asn": 45489,
+          "org": "Sri Lanka Telecom Global",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 79.818,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "222.165.175.50",
+          "asn": 9329,
+          "org": "Sri Lanka Telecom",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 77.296,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "124.43.241.145",
+          "asn": 9329,
+          "org": "Sri Lanka Telecom",
+          "ixp": "",
+          "country": "LK",
+          "city": "Colombo",
+          "rtt": 77.296,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        4755,
+        6453,
+        45489,
+        9329
+      ],
+      "country_path": [
+        "IN",
+        "LK"
+      ],
+      "ixps": []
+    }
+  ]
+}

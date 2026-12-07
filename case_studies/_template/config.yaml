@@ -1,0 +1,96 @@
+# GIGA Traceroute Case Study Configuration
+# ==========================================
+# Copy this template to a new directory and fill in the values for your country.
+#
+# Example:
+#   cp -r case_studies/_template case_studies/kenya
+#   vim case_studies/kenya/config.yaml
+#   python -m giga_traceroute case_studies/kenya/config.yaml
+
+# ── Country identity ──────────────────────────────────────────────
+
+country_code: "XX"          # ISO 3166-1 alpha-2 (e.g. "MN", "KE", "RW")
+country_name: "Country Name"
+
+# ── School IP lists ───────────────────────────────────────────────
+# Each entry defines a labeled set of school IP addresses. One bigquery
+# entry covers every month: the table is month by month, so changing school
+# IPs need no extra entries. CSV paths are relative to this config's directory.
+
+school_ip_lists:
+  # School IPs from hermes_union.giga_school_ips. Each data period is filtered
+  # with the IPs listed up to and including its month (giga_traceroute/school_ips.py).
+  - label: "all"
+    source: "bigquery"
+    iso3_code: "XXX"          # ISO 3166-1 alpha-3 (e.g. "KEN", "ZAF")
+  # Alternatively, a fixed CSV with an ip_address column, applied to every
+  # month -- only for a country the table does not cover:
+  # - label: "all"
+  #   csv: "school_ips/all.csv"
+
+# ── Data periods ──────────────────────────────────────────────────
+# Each period maps to a HERMES-enriched parquet file (relative to repo root).
+# If the parquet is absent and date_start/date_end are set, the pipeline
+# fetches it from BigQuery on the first run (giga_meter or hermes_broad) and
+# caches it to that path; otherwise it reads the existing parquet.
+# Pre-fetching is optional — fetching requires gcloud ADC (see README).
+
+data_periods:
+  - label: "May 2026"
+    parquet: "output/cache/giga_XX_may2026.parquet"
+    school_ips: "all"         # must match a label from school_ip_lists
+    source: "giga_meter"      # or "hermes_broad" for pre-flag data
+    date_start: "2026-05-01"  # inclusive; enables auto-fetch from BigQuery
+    date_end: "2026-05-31"    # inclusive
+
+# ── Server metadata ───────────────────────────────────────────────
+# City names for plot labels. Local vs international is determined
+# automatically by comparing dst_country to country_code in the data.
+# You only need to list servers here if you want city names in plots.
+# Check your data: df[['dst_site','dst_city','dst_country']].drop_duplicates()
+
+servers:
+  local: []
+    # - site: "nbo01"         # M-Lab site ID
+    #   city: "Nairobi"
+  international: []
+    # - site: "icn02"
+    #   city: "Seoul"
+
+# ── Server hosting ASNs ──────────────────────────────────────────
+# ASNs belonging to M-Lab / Google server infrastructure.
+# These are excluded from transit analysis (they are the destination).
+# You usually don't need to change these.
+
+server_hosting_asns: [396982, 15169]
+
+# ── Map viewport ──────────────────────────────────────────────────
+# Geographic bounds for the path map visualizations.
+
+map_viewport:
+  center_lat: 0
+  center_lon: 37              # adjust for your country
+  lat_range: [-35, 35]
+  lon_range: [-20, 60]
+
+# ── Representative paths (optional) ──────────────────────────────
+# For the per-path map visualization, define specific source-ASN/server
+# combinations that represent interesting routing patterns.
+# Leave empty to skip this visualization.
+
+representative_paths: []
+  # - label: "Domestic: ISP-A → Local Server"
+  #   dst_site: "nbo01"
+  #   src_asn: 12345
+
+# ── ASN colors (optional) ────────────────────────────────────────
+# Override colors for specific ASNs in plots. Uses hex codes.
+
+asn_colors: {}
+  # 15169: "#4285F4"    # Google
+  # 12345: "#0F9D58"    # Your ISP
+
+# ── Output ────────────────────────────────────────────────────────
+
+output_dir: "output/plots"
+results_dir: "output/results"

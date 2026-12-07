@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "giga-traceroute"
+version = "0.1.0"
+description = "Traceroute analysis toolkit for GIGA-connected school connectivity studies"
+requires-python = ">=3.10"
+dependencies = [
+    # <3: CI installed pandas 3.0.6 on 2026-10-04 while the corpus was built and
+    # checked on 2.3. Lift only after running the corpus under pandas 3.
+    "pandas>=2.2,<3",
+    "numpy",
+    "pyarrow",
+    "plotly",
+    "pyvis",
+    "networkx",
+    "pyyaml",
+    "geopy",
+    "scikit-learn",
+    "scipy",
+    "db-dtypes",
+    # giga_traceroute.assign maps a CSV-only config's country to ISO3 on every
+    # cold-start fetch, so this is no longer webapp-only.
+    "pycountry",
+]
+
+[project.optional-dependencies]
+bigquery = [
+    "google-cloud-bigquery",
+    "google-cloud-bigquery-storage",
+    "google-cloud-storage",
+]
+webapp = [
+    "flask",
+    "markdown",
+    "nh3",
+]
+
+[tool.setuptools.packages.find]
+include = ["giga_traceroute*", "webapp*"]

@@ -1,0 +1,220 @@
+# Moldova GIGA School Traceroute Analysis
+# =========================================
+
+country_code: "MD"
+country_name: "Moldova"
+
+school_ip_lists:
+  - label: "all"
+    source: "bigquery"
+    iso3_code: "MDA"
+
+data_periods:
+  - label: "January 2025"
+    parquet: "output/cache/giga_MD_january2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-01-01"
+    date_end: "2025-01-31"
+
+  - label: "February 2025"
+    parquet: "output/cache/giga_MD_february2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-02-01"
+    date_end: "2025-02-28"
+
+  - label: "March 2025"
+    parquet: "output/cache/giga_MD_march2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-03-01"
+    date_end: "2025-03-31"
+
+  - label: "April 2025"
+    parquet: "output/cache/giga_MD_april2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-04-01"
+    date_end: "2025-04-30"
+
+  - label: "May 2025"
+    parquet: "output/cache/giga_MD_may2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-05-01"
+    date_end: "2025-05-31"
+
+  - label: "June 2025"
+    parquet: "output/cache/giga_MD_june2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-06-01"
+    date_end: "2025-06-30"
+
+  - label: "July 2025"
+    parquet: "output/cache/giga_MD_july2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-07-01"
+    date_end: "2025-07-31"
+
+  - label: "August 2025"
+    parquet: "output/cache/giga_MD_august2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-08-01"
+    date_end: "2025-08-31"
+
+  - label: "September 2025"
+    parquet: "output/cache/giga_MD_september2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-09-01"
+    date_end: "2025-09-30"
+
+  - label: "October 2025"
+    parquet: "output/cache/giga_MD_october2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-10-01"
+    date_end: "2025-10-31"
+
+  - label: "November 2025"
+    parquet: "output/cache/giga_MD_november2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-11-01"
+    date_end: "2025-11-30"
+
+  - label: "December 2025"
+    parquet: "output/cache/giga_MD_december2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-12-01"
+    date_end: "2025-12-31"
+
+  - label: "January 2026"
+    parquet: "output/cache/giga_MD_january2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-01-01"
+    date_end: "2026-01-31"
+
+  - label: "February 2026"
+    parquet: "output/cache/giga_MD_february2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-02-01"
+    date_end: "2026-02-28"
+
+  - label: "March 2026"
+    parquet: "output/cache/giga_MD_march2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-03-01"
+    date_end: "2026-03-31"
+
+  - label: "April 2026"
+    parquet: "output/cache/giga_MD_april2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-04-01"
+    date_end: "2026-04-30"
+
+  - label: "May 2026"
+    parquet: "output/cache/giga_MD_may2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-05-01"
+    date_end: "2026-05-31"
+
+# Server metadata (city names for plot labels).
+# Local vs international is determined from dst_country vs country_code.
+  - label: "June 2026"
+    parquet: "output/cache/giga_MD_june2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-06-01"
+    date_end: "2026-06-30"
+
+  - label: "July 2026"
+    parquet: "output/cache/giga_MD_july2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-07-01"
+    date_end: "2026-07-31"
+
+  - label: "August 2026"
+    parquet: "output/cache/giga_MD_august2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-08-01"
+    date_end: "2026-08-31"
+
+  - label: "September 2026"
+    parquet: "output/cache/giga_MD_september2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-09-01"
+    date_end: "2026-09-30"
+
+  - label: "October 2026"
+    parquet: "output/cache/giga_MD_october2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-10-01"
+    date_end: "2026-10-31"
+
+  - label: "November 2026"
+    parquet: "output/cache/giga_MD_november2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-11-01"
+    date_end: "2026-11-30"
+servers:
+  local: []
+  international:
+    - site: "sof01"
+      city: "Sofia"
+    - site: "sof02"
+      city: "Sofia"
+    - site: "waw02"
+      city: "Warsaw"
+    - site: "beg01"
+      city: "Belgrade"
+
+server_hosting_asns: [396982, 15169]
+
+map_viewport:
+  center_lat: 47
+  center_lon: 30
+  lat_range: [35, 58]
+  lon_range: [10, 50]
+
+representative_paths:
+  - label: "Moldtelecom → Sofia"
+    dst_site: "sof02"
+    src_asn: 8926
+  - label: "StarNet → Sofia"
+    dst_site: "sof02"
+    src_asn: 31252
+  - label: "Moldtelecom → Warsaw"
+    dst_site: "waw02"
+    src_asn: 8926
+  - label: "Moldtelecom → Belgrade"
+    dst_site: "beg01"
+    src_asn: 8926
+
+asn_colors:
+  8926: "#4285F4"      # Moldtelecom
+  31252: "#0F9D58"     # StarNet
+  62013: "#F4511E"     # Click-COM
+  25454: "#FF6D01"     # Orange Moldova
+  51056: "#AB47BC"     # Inet Tehno
+  48480: "#00ACC1"     # AltNet
+  15169: "#9E9E9E"     # Google
+  396982: "#9E9E9E"    # Google M-Lab
+
+output_dir: "output/plots"
+results_dir: "output/results/moldova"

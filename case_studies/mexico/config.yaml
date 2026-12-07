@@ -1,0 +1,61 @@
+country_code: "MX"
+country_name: "Mexico"
+
+# Added by scripts/detect_new_countries.py: GIGA's school registry lists
+# MEX and it first had Giga Meter tests in 2026-06.
+school_ip_lists:
+  - label: "all"
+    source: "bigquery"
+    iso3_code: "MEX"
+
+data_periods:
+  - label: "June 2026"
+    parquet: "output/cache/giga_MX_june2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-06-01"
+    date_end: "2026-06-30"
+
+  - label: "July 2026"
+    parquet: "output/cache/giga_MX_july2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-07-01"
+    date_end: "2026-07-31"
+
+  - label: "August 2026"
+    parquet: "output/cache/giga_MX_august2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-08-01"
+    date_end: "2026-08-31"
+
+  - label: "September 2026"
+    parquet: "output/cache/giga_MX_september2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-09-01"
+    date_end: "2026-09-30"
+
+  - label: "October 2026"
+    parquet: "output/cache/giga_MX_october2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-10-01"
+    date_end: "2026-10-31"
+
+  - label: "November 2026"
+    parquet: "output/cache/giga_MX_november2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-11-01"
+    date_end: "2026-11-30"
+
+servers:
+  local: []
+  international: []
+
+server_hosting_asns: [396982, 15169]
+
+output_dir: "output/plots"
+results_dir: "output/results/mexico"

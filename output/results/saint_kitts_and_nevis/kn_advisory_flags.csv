@@ -1,0 +1,1 @@
+measurement_id,period,src_country,src_asn,src_asn_name,dst_site,dst_city,dst_country,n_hops,gc_km,path_km,extra_km,detour_ratio,path_countries,path_asns,unexpected_transit_countries,ndt_rtt_ms,flag_reason

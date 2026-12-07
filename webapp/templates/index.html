@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-routes" aria-hidden="true">
+    <svg viewBox="0 0 1200 400" preserveAspectRatio="none">
+      <path d="M-20,320 C300,120 520,120 620,200 S1000,340 1240,140" />
+      <path d="M-20,120 C220,300 560,260 760,180 S1040,60 1240,260" />
+      <path d="M-20,240 C360,220 500,60 720,120 S980,300 1240,60" />
+    </svg>
+  </div>
+  <div class="hero-inner">
+    <p class="eyebrow">School connectivity, traced hop by hop</p>
+    <h1 class="hero-title">Where does a school's<br><em>Internet</em> actually go?</h1>
+    <p class="hero-lede">
+      We analyze traceroute data from M-Lab speed tests at
+      GIGA-connected schools. For each country we follow the routes packets take
+      to leave the network, cross exchanges and borders, and reach test servers.
+      The result shows how direct, resilient, and local each country's path to
+      the Internet is.
+    </p>
+    <div class="stat-row">
+      <div class="stat"><span class="stat-num">{{ stats.countries }}</span><span class="stat-lab">countries</span></div>
+      <div class="stat"><span class="stat-num">{{ stats.months }}</span><span class="stat-lab">study months</span></div>
+      {% if security_enabled %}
+      <div class="stat"><span class="stat-num">{{ stats.with_security }}</span><span class="stat-lab">security reports</span></div>
+      {% endif %}
+    </div>
+    <a class="hero-cta" href="#countries">Explore a country ↓</a>
+  </div>
+</section>
+
+<section class="howto">
+  <h2 class="section-kicker">How to read these studies</h2>
+  <ol class="steps">
+    <li class="step">
+      <span class="step-n">1</span>
+      <h3>Pick a country</h3>
+      <p>Open a case study below. Each one collects every analysis we've run for that country.</p>
+    </li>
+    <li class="step">
+      <span class="step-n">2</span>
+      <h3>Slide through time</h3>
+      <p>Use the month slider to move across measurement periods. Some months split into finer date ranges.</p>
+    </li>
+    <li class="step">
+      <span class="step-n">3</span>
+      <h3>Read the analysis</h3>
+      <p>Each section explains what it measures in plain language, with the key figures written out.</p>
+    </li>
+    <li class="step">
+      <span class="step-n">4</span>
+      <h3>Open the plots</h3>
+      <p>Hit “Show plots” to load the interactive charts on demand, so the page stays fast.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="countries" id="countries">
+  <h2 class="section-kicker">Case studies</h2>
+  <div class="country-grid">
+    {% for c in countries %}
+    <a class="country-card" href="{{ country_href(c.cc) }}" style="--i: {{ loop.index0 }}">
+      <span class="cc-flag">
+        <img src="https://flagcdn.com/{{ c.cc }}.svg" alt="{{ c.name }} flag" loading="lazy"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+        <span class="flag-fallback" aria-hidden="true">{{ c.flag }}</span>
+      </span>
+      <span class="cc-name">{{ c.name }}</span>
+      <span class="cc-meta">
+        <span class="cc-months">{{ c.month_count }} month{{ '' if c.month_count == 1 else 's' }}</span>
+        <span class="cc-latest">latest · {{ c.latest_label }}</span>
+      </span>
+      {% if c.has_security %}<span class="cc-badge">security</span>{% endif %}
+      <span class="cc-go" aria-hidden="true">→</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="method">
+  <h2 class="section-kicker">What's behind the numbers</h2>
+  <p>
+    Measurements come from M-Lab: NDT speed tests run by real users on school
+    networks, annotated with per-hop routing detail. We filter each
+    dataset to known school IP ranges, reconstruct the forward path to domestic
+    and international test servers, and summarize path length, exchange-point
+    crossings, transit-country dependency, latency decomposition, loss, and
+    performance over time.{% if security_enabled %} Security reports add
+    externally observed exposure of school-facing IPs.{% endif %} Every figure
+    on a country page comes from that pipeline.
+  </p>
+</section>
+{% endblock %}

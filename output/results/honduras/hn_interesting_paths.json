@@ -1,0 +1,4684 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (19,270 km, AS14754 \u2192 mex04)",
+      "id": "ndt-c526s_1770360688_0000000000164D21",
+      "date": "2026-02-24",
+      "src_asn": 14754,
+      "src_asn_name": "Telgua",
+      "dst_site": "mex04",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 174,
+      "reached_dst": false,
+      "ndt_rtt_ms": 131.143,
+      "ndt_throughput_mbps": 36.19656093364944,
+      "ndt_loss_rate": 0.008936060923801548,
+      "distance_km": 19270.03136354158,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "38.77.64.203",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "154.24.50.150",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.275,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "154.24.56.153",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 2.809,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "154.24.25.133",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 4.544,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "154.54.24.241",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.043,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.165.113",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "McAllen",
+          "rtt": 14.778,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.171.246",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "McAllen",
+          "rtt": 17.138,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.84.57",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Laredo",
+          "rtt": 25.292,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "154.54.170.157",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 25.575,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "154.54.28.74",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 25.235,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "154.54.10.214",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 98.772,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "139.4.76.22",
+          "asn": 702,
+          "org": "Verizon - EMEA",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 98.563,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        174,
+        702
+      ],
+      "country_path": [
+        "MX",
+        "US",
+        "DE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (46.9%, AS52262 \u2192 mex01)",
+      "id": "ndt-gjhjx_1770311583_000000000017998D",
+      "date": "2026-02-24",
+      "src_asn": 52262,
+      "src_asn_name": "Telef\u00f3nica Celular S.A",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": false,
+      "ndt_rtt_ms": 370.807,
+      "ndt_throughput_mbps": 1.0469065431658948,
+      "ndt_loss_rate": 0.4685494223363286,
+      "distance_km": 1261.4707205795671,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.75",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.209,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.250.67",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.942,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.723,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        32098
+      ],
+      "country_path": [
+        "MX"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (2,369 ms, AS27884 \u2192 mex01)",
+      "id": "ndt-gjhjx_1770311583_000000000018D723",
+      "date": "2026-02-24",
+      "src_asn": 27884,
+      "src_asn_name": "CABLECOLOR S.A.",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": true,
+      "ndt_rtt_ms": 2369.318,
+      "ndt_throughput_mbps": 0.04229852703632031,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 6206.7380423451705,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.75",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.461,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.252.90",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 2.251,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.679,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "187.251.3.123",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.086,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "187.251.2.212",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.249,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "187.251.2.220",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 3.633,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "187.251.2.184",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 3.662,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "187.251.2.173",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.313,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "187.251.2.170",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Villanueva",
+          "rtt": 15.438,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "187.251.2.156",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Reynosa",
+          "rtt": 18.415,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "187.251.2.143",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Monterrey",
+          "rtt": 26.893,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "187.251.2.131",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.555,
+          "change": "country"
+        },
+        {
+          "ttl": 14,
+          "ip": "187.251.0.43",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.591,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "201.174.250.209",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.803,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "157.238.230.172",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.888,
+          "change": "as"
+        },
+        {
+          "ttl": 17,
+          "ip": "129.250.3.246",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.735,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "129.250.3.59",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.705,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "94.142.107.78",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 56.064,
+          "change": "as"
+        },
+        {
+          "ttl": 20,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "213.140.35.119",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 85.053,
+          "change": ""
+        },
+        {
+          "ttl": 22,
+          "ip": "84.16.11.133",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "GT",
+          "city": "Guatemala",
+          "rtt": 87.593,
+          "change": "country"
+        },
+        {
+          "ttl": 23,
+          "ip": "172.22.27.121",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 87.509,
+          "change": ""
+        },
+        {
+          "ttl": 24,
+          "ip": "192.168.220.122",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 89.961,
+          "change": ""
+        },
+        {
+          "ttl": 25,
+          "ip": "190.92.95.138",
+          "asn": 27884,
+          "org": "CABLE COLOR",
+          "ixp": "",
+          "country": "HN",
+          "city": "La Ceiba",
+          "rtt": 89.961,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        32098,
+        2914,
+        12956,
+        27884
+      ],
+      "country_path": [
+        "MX",
+        "US",
+        "GT",
+        "HN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (352 Mbps, AS27884 \u2192 mia05)",
+      "id": "ndt-lmtj6_1770453128_00000000000A6EB0",
+      "date": "2026-02-17",
+      "src_asn": 27884,
+      "src_asn_name": "CABLECOLOR S.A.",
+      "dst_site": "mia05",
+      "dst_city": "Miami",
+      "dst_country": "US",
+      "dst_asn": 6461,
+      "reached_dst": false,
+      "ndt_rtt_ms": 25.274,
+      "ndt_throughput_mbps": 351.9981840459436,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1452.8592274316532,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "128.177.109.37",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "128.177.109.1",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.304,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "128.177.109.1",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.304,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "64.125.19.78",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.26,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "64.125.19.78",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.26,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.19.78",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 116.356,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.19.78",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 116.356,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "38.104.94.178",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 2.951,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "69.79.104.0",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "US",
+          "city": "North Miami",
+          "rtt": 26.385,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        6461,
+        174,
+        23520
+      ],
+      "country_path": [
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (24.0 ms, AS264847 \u2192 mia04)",
+      "id": "ndt-9b44f_1768262686_00000000001D7AEB",
+      "date": "2026-02-10",
+      "src_asn": 264847,
+      "src_asn_name": "ENRED S.DE.R.L",
+      "dst_site": "mia04",
+      "dst_city": "Miami",
+      "dst_country": "US",
+      "dst_asn": 3257,
+      "reached_dst": false,
+      "ndt_rtt_ms": 24.0,
+      "ndt_throughput_mbps": 32.42626808813268,
+      "ndt_loss_rate": 0.0033661637701912677,
+      "distance_km": 1629.6812722844318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "173.205.3.139",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "173.205.3.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 19.589,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "69.79.104.0",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "US",
+          "city": "North Miami",
+          "rtt": 21.105,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "69.79.100.193",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 23.765,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "190.242.178.63",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 24.568,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        3257,
+        23520
+      ],
+      "country_path": [
+        "US",
+        "HN"
+      ],
+      "ixps": []
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (19,270 km, AS14754 \u2192 mex04)",
+      "id": "ndt-c526s_1772154877_000000000000E043",
+      "date": "2026-03-06",
+      "src_asn": 14754,
+      "src_asn_name": "Telgua",
+      "dst_site": "mex04",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 174,
+      "reached_dst": false,
+      "ndt_rtt_ms": 129.332,
+      "ndt_throughput_mbps": 9.17526607110573,
+      "ndt_loss_rate": 0.0009404281923098884,
+      "distance_km": 19270.03136354158,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "38.77.64.203",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Nezahualcoyotl",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "154.24.50.150",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.129,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "154.24.56.153",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 2.351,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "154.24.25.133",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 5.193,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "154.54.24.241",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.883,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.165.113",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Monterrey",
+          "rtt": 20.649,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.171.246",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "McAllen",
+          "rtt": 17.125,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.84.57",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Laredo",
+          "rtt": 25.241,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "154.54.170.157",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 25.491,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "154.54.28.74",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 98.635,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "139.4.76.22",
+          "asn": 702,
+          "org": "Verizon - EMEA",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 102.173,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        174,
+        702
+      ],
+      "country_path": [
+        "MX",
+        "US",
+        "DE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (43.9%, AS14754 \u2192 mex01)",
+      "id": "ndt-n7pkh_1772225044_00000000000689F1",
+      "date": "2026-03-07",
+      "src_asn": 14754,
+      "src_asn_name": "Telgua",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": false,
+      "ndt_rtt_ms": 97.184,
+      "ndt_throughput_mbps": 16.881168213646227,
+      "ndt_loss_rate": 0.4387721927508306,
+      "distance_km": 4543.08277379444,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.88",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Nezahualcoyotl",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.517,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.252.90",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.517,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.713,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "187.251.3.123",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.863,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "187.251.2.212",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.159,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "187.251.2.220",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 3.671,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "187.251.2.184",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 4.129,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "187.251.2.173",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.462,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "187.251.2.170",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Villanueva",
+          "rtt": 15.422,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "187.251.2.156",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Reynosa",
+          "rtt": 18.821,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "187.251.2.143",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Monterrey",
+          "rtt": 26.888,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "187.251.2.131",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.588,
+          "change": "country"
+        },
+        {
+          "ttl": 14,
+          "ip": "187.251.0.43",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.672,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "201.174.250.209",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.921,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "66.198.86.0",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 56.287,
+          "change": "as"
+        },
+        {
+          "ttl": 17,
+          "ip": "66.198.86.0",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 55.463,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "66.198.86.0",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 55.536,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "66.198.86.0",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 56.193,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "66.198.86.0",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 97.338,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        32098,
+        6453
+      ],
+      "country_path": [
+        "MX",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (2,369 ms, AS27884 \u2192 mex01)",
+      "id": "ndt-gjhjx_1770311583_000000000018D723",
+      "date": "2026-03-01",
+      "src_asn": 27884,
+      "src_asn_name": "CABLECOLOR S.A.",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": true,
+      "ndt_rtt_ms": 2369.318,
+      "ndt_throughput_mbps": 0.04229852703632031,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 6206.7380423451705,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.75",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Nezahualcoyotl",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.461,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.252.90",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 2.251,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.679,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "187.251.3.123",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.086,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "187.251.2.212",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.249,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "187.251.2.220",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 3.633,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "187.251.2.184",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 3.662,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "187.251.2.173",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.313,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "187.251.2.170",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Villanueva",
+          "rtt": 15.438,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "187.251.2.156",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Reynosa",
+          "rtt": 18.415,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "187.251.2.143",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Monterrey",
+          "rtt": 26.893,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "187.251.2.131",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.555,
+          "change": "country"
+        },
+        {
+          "ttl": 14,
+          "ip": "187.251.0.43",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.591,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "201.174.250.209",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.803,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "157.238.230.172",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.888,
+          "change": "as"
+        },
+        {
+          "ttl": 17,
+          "ip": "129.250.3.246",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.735,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "129.250.3.59",
+          "asn": 2914,
+          "org": "NTT Global IP Network",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.705,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "94.142.107.78",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 56.064,
+          "change": "as"
+        },
+        {
+          "ttl": 20,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "213.140.35.119",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 85.053,
+          "change": ""
+        },
+        {
+          "ttl": 22,
+          "ip": "84.16.11.133",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "GT",
+          "city": "Guatemala",
+          "rtt": 87.593,
+          "change": "country"
+        },
+        {
+          "ttl": 23,
+          "ip": "172.22.27.121",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 87.509,
+          "change": ""
+        },
+        {
+          "ttl": 24,
+          "ip": "192.168.220.122",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 89.961,
+          "change": ""
+        },
+        {
+          "ttl": 25,
+          "ip": "190.92.95.138",
+          "asn": 27884,
+          "org": "CABLE COLOR",
+          "ixp": "",
+          "country": "HN",
+          "city": "La Ceiba",
+          "rtt": 89.961,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        32098,
+        2914,
+        12956,
+        27884
+      ],
+      "country_path": [
+        "MX",
+        "US",
+        "GT",
+        "HN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (172 Mbps, AS14754 \u2192 mex04)",
+      "id": "ndt-c526s_1772154877_0000000000262A4D",
+      "date": "2026-03-29",
+      "src_asn": 14754,
+      "src_asn_name": "Telgua",
+      "dst_site": "mex04",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 174,
+      "reached_dst": false,
+      "ndt_rtt_ms": 85.237,
+      "ndt_throughput_mbps": 172.3137339918423,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 4625.880078615595,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "38.77.64.203",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Nezahualcoyotl",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "154.24.56.153",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.286,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "154.24.25.133",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 4.052,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.24.241",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 13.903,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "154.54.165.109",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Monterrey",
+          "rtt": 15.151,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.171.226",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "McAllen",
+          "rtt": 22.495,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.47.33",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 29.753,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.170.126",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Jackson",
+          "rtt": 51.207,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "154.54.3.146",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 50.989,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "154.54.167.185",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 74.663,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "38.142.155.74",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 82.32,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        174
+      ],
+      "country_path": [
+        "MX",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (24.0 ms, AS264847 \u2192 mia04)",
+      "id": "ndt-kdzjk_1772339188_000000000012A65C",
+      "date": "2026-03-21",
+      "src_asn": 264847,
+      "src_asn_name": "ENRED S.DE.R.L",
+      "dst_site": "mia04",
+      "dst_city": "Miami",
+      "dst_country": "US",
+      "dst_asn": 3257,
+      "reached_dst": false,
+      "ndt_rtt_ms": 24.0,
+      "ndt_throughput_mbps": 22.261492789474204,
+      "ndt_loss_rate": 0.0007782852677084534,
+      "distance_km": 1629.6812722844318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "173.205.3.165",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "173.205.3.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 1.266,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "69.79.104.0",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 20.985,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "69.79.100.191",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 23.798,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "190.242.178.63",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 24.508,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        23520
+      ],
+      "country_path": [
+        "US",
+        "HN"
+      ],
+      "ixps": []
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (10,302 km, AS52262 \u2192 mex01)",
+      "id": "ndt-rmkgw_1772237091_000000000031F312",
+      "date": "2026-04-13",
+      "src_asn": 52262,
+      "src_asn_name": "Telef\u00f3nica Celular S.A",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": false,
+      "ndt_rtt_ms": 123.939,
+      "ndt_throughput_mbps": 44.72521039874355,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 10301.831485065071,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.101",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Nezahualcoyotl",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.326,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.252.90",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 6.39,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.682,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "201.174.254.204",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.029,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "187.251.2.212",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.714,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "187.251.2.184",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 3.861,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "187.251.2.173",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.52,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "187.251.2.170",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.789,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "187.251.2.156",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Reynosa",
+          "rtt": 15.504,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "187.251.2.157",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Monterrey",
+          "rtt": 16.886,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "187.251.2.180",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Monterrey",
+          "rtt": 19.889,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "187.251.2.246",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Ciudad Ju\u00e1rez",
+          "rtt": 29.96,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "187.251.2.249",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Ciudad Ju\u00e1rez",
+          "rtt": 35.337,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "187.251.2.148",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 35.04,
+          "change": "country"
+        },
+        {
+          "ttl": 19,
+          "ip": "187.251.0.43",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 65.587,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "201.174.149.47",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 71.969,
+          "change": "country"
+        },
+        {
+          "ttl": 21,
+          "ip": "198.32.125.209",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 97.525,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        32098
+      ],
+      "country_path": [
+        "MX",
+        "US",
+        "MX",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (41.7%, AS14754 \u2192 mex01)",
+      "id": "ndt-rmkgw_1772237091_00000000003E90D2",
+      "date": "2026-04-18",
+      "src_asn": 14754,
+      "src_asn_name": "Telgua",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": false,
+      "ndt_rtt_ms": 109.932,
+      "ndt_throughput_mbps": 0.07438079851941302,
+      "ndt_loss_rate": 0.4173767471522968,
+      "distance_km": 3922.330488621433,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.101",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Nezahualcoyotl",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 2.157,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.252.50",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.807,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.808,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "201.174.254.204",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.854,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "187.251.2.212",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.718,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "187.251.2.184",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 3.893,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "187.251.2.173",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.897,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "187.251.2.170",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.425,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "187.251.2.156",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Reynosa",
+          "rtt": 18.541,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "187.251.2.143",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "San Antonio",
+          "rtt": 27.303,
+          "change": "country"
+        },
+        {
+          "ttl": 14,
+          "ip": "187.251.2.131",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 26.62,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "187.251.0.43",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 30.433,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "201.174.250.209",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 30.735,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "66.198.86.0",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 96.128,
+          "change": "as"
+        },
+        {
+          "ttl": 21,
+          "ip": "10.192.145.73",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 102.078,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        32098,
+        6453
+      ],
+      "country_path": [
+        "MX",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (1,182 ms, AS52262 \u2192 mex01)",
+      "id": "ndt-gjhjx_1772150775_0000000000340BE3",
+      "date": "2026-04-12",
+      "src_asn": 52262,
+      "src_asn_name": "Telef\u00f3nica Celular S.A",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": false,
+      "ndt_rtt_ms": 1182.466,
+      "ndt_throughput_mbps": 1.0181706190329536,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 10180.52145526396,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.75",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Nezahualcoyotl",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.051,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.252.90",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.971,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.83,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "201.174.254.204",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.187,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "187.251.2.212",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.696,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "187.251.2.184",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 3.842,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "187.251.2.173",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.511,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "187.251.2.173",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.449,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "187.251.2.156",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Reynosa",
+          "rtt": 15.427,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "187.251.2.156",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Reynosa",
+          "rtt": 16.84,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "187.251.2.180",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Monterrey",
+          "rtt": 19.921,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "187.251.2.246",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Ciudad Ju\u00e1rez",
+          "rtt": 29.994,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "187.251.2.249",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Ciudad Ju\u00e1rez",
+          "rtt": 35.417,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "187.251.2.148",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 35.087,
+          "change": "country"
+        },
+        {
+          "ttl": 19,
+          "ip": "187.251.0.43",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 65.616,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "201.174.149.47",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 71.969,
+          "change": "country"
+        },
+        {
+          "ttl": 21,
+          "ip": "198.32.125.209",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 93.283,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        32098
+      ],
+      "country_path": [
+        "MX",
+        "US",
+        "MX",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (227 Mbps, AS274120 \u2192 mex01)",
+      "id": "ndt-nbsh8_1772225044_000000000048B6A1",
+      "date": "2026-04-30",
+      "src_asn": 274120,
+      "src_asn_name": "",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": false,
+      "ndt_rtt_ms": 99.04,
+      "ndt_throughput_mbps": 227.41087062795432,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 9443.238424581503,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.88",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Nezahualcoyotl",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 13.086,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.250.67",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.725,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.856,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "201.174.254.204",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.95,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "187.251.2.212",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.852,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "187.251.2.173",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.904,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "187.251.2.170",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 15.606,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "187.251.2.156",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Reynosa",
+          "rtt": 18.614,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "187.251.2.143",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "San Antonio",
+          "rtt": 35.367,
+          "change": "country"
+        },
+        {
+          "ttl": 15,
+          "ip": "187.251.2.149",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Ciudad Ju\u00e1rez",
+          "rtt": 35.046,
+          "change": "country"
+        },
+        {
+          "ttl": 16,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "187.251.0.96",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Puebla",
+          "rtt": 36.453,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "154.54.87.65",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "El Paso",
+          "rtt": 47.099,
+          "change": "as"
+        },
+        {
+          "ttl": 19,
+          "ip": "154.54.165.29",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 54.012,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "154.54.41.54",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Jackson",
+          "rtt": 76.947,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "154.54.5.162",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 75.161,
+          "change": ""
+        },
+        {
+          "ttl": 22,
+          "ip": "154.54.168.85",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 95.454,
+          "change": ""
+        },
+        {
+          "ttl": 23,
+          "ip": "38.104.94.178",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 76.067,
+          "change": ""
+        },
+        {
+          "ttl": 24,
+          "ip": "69.79.104.0",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 95.895,
+          "change": "as"
+        },
+        {
+          "ttl": 25,
+          "ip": "69.79.100.171",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 95.779,
+          "change": "country"
+        },
+        {
+          "ttl": 26,
+          "ip": "190.242.178.41",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 95.829,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        32098,
+        174,
+        23520
+      ],
+      "country_path": [
+        "MX",
+        "US",
+        "MX",
+        "US",
+        "HN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (24.0 ms, AS264847 \u2192 mia04)",
+      "id": "ndt-c2kg7_1772192321_00000000002A3FE3",
+      "date": "2026-04-07",
+      "src_asn": 264847,
+      "src_asn_name": "ENRED S.DE.R.L",
+      "dst_site": "mia04",
+      "dst_city": "Miami",
+      "dst_country": "US",
+      "dst_asn": 3257,
+      "reached_dst": false,
+      "ndt_rtt_ms": 24.0,
+      "ndt_throughput_mbps": 15.846776465280099,
+      "ndt_loss_rate": 0.0017422691943273375,
+      "distance_km": 1629.6812722844318,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "173.205.3.139",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "173.205.3.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 1.364,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "69.79.104.0",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 21.143,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "69.79.100.187",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 23.78,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "190.242.178.63",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 24.65,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        23520
+      ],
+      "country_path": [
+        "US",
+        "HN"
+      ],
+      "ixps": []
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (10,646 km, AS262146 \u2192 mex01)",
+      "id": "ndt-hkf2w_1777704660_0000000000243B32",
+      "date": "2026-05-29",
+      "src_asn": 262146,
+      "src_asn_name": "Datos",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": true,
+      "ndt_rtt_ms": 99.554,
+      "ndt_throughput_mbps": 16.778472370208625,
+      "ndt_loss_rate": 0.1934425698520446,
+      "distance_km": 10645.949665612172,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.101",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.641,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.252.90",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.82,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.751,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "201.174.254.204",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 4.333,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "201.174.255.91",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 4.561,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "187.251.2.173",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 14.515,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "187.251.3.62",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Ciudad Ju\u00e1rez",
+          "rtt": 17.526,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "187.251.2.143",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "San Antonio",
+          "rtt": 34.283,
+          "change": "country"
+        },
+        {
+          "ttl": 14,
+          "ip": "187.251.2.149",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Ciudad Ju\u00e1rez",
+          "rtt": 34.06,
+          "change": "country"
+        },
+        {
+          "ttl": 15,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "187.251.0.96",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Puebla",
+          "rtt": 35.452,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "154.54.87.65",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "El Paso",
+          "rtt": 45.995,
+          "change": "as"
+        },
+        {
+          "ttl": 18,
+          "ip": "154.54.165.29",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 53.074,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "154.54.41.54",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "New Orleans",
+          "rtt": 74.996,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "154.54.5.162",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 74.377,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "154.54.168.85",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 113.891,
+          "change": ""
+        },
+        {
+          "ttl": 22,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 23,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 24,
+          "ip": "38.88.57.26",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 95.539,
+          "change": ""
+        },
+        {
+          "ttl": 25,
+          "ip": "190.242.178.41",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 97.664,
+          "change": "as"
+        },
+        {
+          "ttl": 26,
+          "ip": "190.92.35.74",
+          "asn": 27884,
+          "org": "CABLE COLOR",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 99.968,
+          "change": "as"
+        },
+        {
+          "ttl": 27,
+          "ip": "186.96.252.201",
+          "asn": 262146,
+          "org": "Datos",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 99.968,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        32098,
+        174,
+        23520,
+        27884,
+        262146
+      ],
+      "country_path": [
+        "MX",
+        "US",
+        "MX",
+        "US",
+        "HN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (39.6%, AS263725 \u2192 mex01)",
+      "id": "ndt-hkf2w_1777704660_00000000001239AA",
+      "date": "2026-05-21",
+      "src_asn": 263725,
+      "src_asn_name": "MULTICABLE DE HONDURAS",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": false,
+      "ndt_rtt_ms": 85.951,
+      "ndt_throughput_mbps": 14.267602264044267,
+      "ndt_loss_rate": 0.39554102583523737,
+      "distance_km": 8098.449725477413,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.101",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.994,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.252.50",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.158,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.648,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "201.174.254.204",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 4.573,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "201.174.255.91",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 4.699,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "187.251.2.173",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 16.191,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "187.251.2.170",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 16.467,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "187.251.2.156",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Reynosa",
+          "rtt": 19.471,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "187.251.2.143",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "San Antonio",
+          "rtt": 27.625,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "187.251.2.131",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 27.291,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "187.251.0.43",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 30.238,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "208.116.218.89",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 36.788,
+          "change": "as"
+        },
+        {
+          "ttl": 15,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "89.149.185.58",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 35.221,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "62.115.141.160",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "US",
+          "city": "Phoenix",
+          "rtt": 54.419,
+          "change": "as"
+        },
+        {
+          "ttl": 18,
+          "ip": "62.115.137.44",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "US",
+          "city": "Nashville",
+          "rtt": 51.649,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "62.115.137.54",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 65.493,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "62.115.140.172",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 64.081,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "62.115.140.175",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 64.03,
+          "change": ""
+        },
+        {
+          "ttl": 22,
+          "ip": "62.115.161.203",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 84.953,
+          "change": ""
+        },
+        {
+          "ttl": 23,
+          "ip": "23.168.104.6",
+          "asn": 54082,
+          "org": "MULTICABLE NETWORK",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 83.871,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        32098,
+        3257,
+        1299,
+        54082
+      ],
+      "country_path": [
+        "MX",
+        "US",
+        "HN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (2,164 ms, AS52262 \u2192 mex04)",
+      "id": "ndt-skx8p_1777508008_0000000000216BEB",
+      "date": "2026-05-31",
+      "src_asn": 52262,
+      "src_asn_name": "Telef\u00f3nica Celular S.A",
+      "dst_site": "mex04",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 174,
+      "reached_dst": false,
+      "ndt_rtt_ms": 2163.913,
+      "ndt_throughput_mbps": 0.05583759251190291,
+      "ndt_loss_rate": 0.004322187227769216,
+      "distance_km": 4509.209912240656,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "38.77.64.203",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "154.24.56.153",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.098,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "154.24.25.133",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 4.278,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "154.54.24.241",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 14.498,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.171.246",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "McAllen",
+          "rtt": 22.176,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.47.45",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 29.095,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.170.130",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "New Orleans",
+          "rtt": 52.077,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "154.54.5.162",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 50.33,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "38.88.57.243",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 97.369,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        174
+      ],
+      "country_path": [
+        "MX",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (256 Mbps, AS27923 \u2192 mia02)",
+      "id": "ndt-bcmxj_1777512500_000000000017E3E0",
+      "date": "2026-05-20",
+      "src_asn": 27923,
+      "src_asn_name": "TEVISAT, S.A.",
+      "dst_site": "mia02",
+      "dst_city": "Miami",
+      "dst_country": "US",
+      "dst_asn": 174,
+      "reached_dst": false,
+      "ndt_rtt_ms": 30.008,
+      "ndt_throughput_mbps": 255.71486919338764,
+      "ndt_loss_rate": 0.0006909142856865371,
+      "distance_km": 1316.6219592975763,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "38.109.21.11",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "38.109.21.1",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.63,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "38.104.94.178",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 1.303,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "69.79.104.0",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 21.189,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        174,
+        23520
+      ],
+      "country_path": [
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (24.0 ms, AS264847 \u2192 mia04)",
+      "id": "ndt-7d4mb_1777703437_00000000000B1905",
+      "date": "2026-05-12",
+      "src_asn": 264847,
+      "src_asn_name": "ENRED S.DE.R.L",
+      "dst_site": "mia04",
+      "dst_city": "Miami",
+      "dst_country": "US",
+      "dst_asn": 3257,
+      "reached_dst": false,
+      "ndt_rtt_ms": 24.0,
+      "ndt_throughput_mbps": 21.934644810615843,
+      "ndt_loss_rate": 0.001391586165872535,
+      "distance_km": 1283.615339526278,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "173.205.3.165",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "173.205.3.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 1.298,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "69.79.104.0",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 24.003,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        3257,
+        23520
+      ],
+      "country_path": [
+        "US"
+      ],
+      "ixps": []
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (10,720 km, AS269780 \u2192 mex01)",
+      "id": "ndt-nbsh8_1777589675_000000000028E21F",
+      "date": "2026-06-09",
+      "src_asn": 269780,
+      "src_asn_name": "",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": false,
+      "ndt_rtt_ms": 107.799,
+      "ndt_throughput_mbps": 9.468922392749617,
+      "ndt_loss_rate": 0.17941620103782266,
+      "distance_km": 6258.505507534923,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.88",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 2.48,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.252.90",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.145,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.891,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "201.174.254.204",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 4.544,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "201.174.255.91",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 4.531,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "187.251.2.173",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 14.733,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "187.251.3.62",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Monterrey",
+          "rtt": 17.752,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "187.251.2.143",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Monterrey",
+          "rtt": 34.237,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "187.251.2.149",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Reynosa",
+          "rtt": 33.964,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "187.251.0.96",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Reynosa",
+          "rtt": 35.468,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "154.54.87.25",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "El Paso",
+          "rtt": 45.964,
+          "change": "as"
+        },
+        {
+          "ttl": 18,
+          "ip": "154.54.165.25",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Dallas",
+          "rtt": 52.925,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "154.54.40.250",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "New Orleans",
+          "rtt": 74.1,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "154.54.167.185",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 74.398,
+          "change": ""
+        },
+        {
+          "ttl": 22,
+          "ip": "38.104.94.178",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 95.444,
+          "change": ""
+        },
+        {
+          "ttl": 23,
+          "ip": "69.79.106.49",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "HN",
+          "city": "San Pedro Sula",
+          "rtt": 100.962,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        32098,
+        174,
+        23520
+      ],
+      "country_path": [
+        "MX",
+        "US",
+        "HN"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (40.4%, AS271781 \u2192 mex01)",
+      "id": "ndt-fq2hp_1777589675_00000000004C4B66",
+      "date": "2026-06-30",
+      "src_asn": 271781,
+      "src_asn_name": "",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": false,
+      "ndt_rtt_ms": 352.115,
+      "ndt_throughput_mbps": 7.653898354200104,
+      "ndt_loss_rate": 0.4036025855919548,
+      "distance_km": 1324.4495063769016,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.88",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.969,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.250.67",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.383,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.741,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "201.174.254.204",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.921,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        32098
+      ],
+      "country_path": [
+        "MX"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (217 Mbps, AS264847 \u2192 mia05)",
+      "id": "ndt-zmwvb_1777549147_000000000033B938",
+      "date": "2026-06-16",
+      "src_asn": 264847,
+      "src_asn_name": "ENRED S.DE.R.L",
+      "dst_site": "mia05",
+      "dst_city": "Miami",
+      "dst_country": "US",
+      "dst_asn": 6461,
+      "reached_dst": false,
+      "ndt_rtt_ms": 27.648,
+      "ndt_throughput_mbps": 217.44954017072874,
+      "ndt_loss_rate": 0.004735367155032416,
+      "distance_km": 1323.3437691383544,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "128.177.109.11",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "128.177.109.1",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.479,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "128.177.109.1",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.479,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "128.177.109.1",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.571,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "128.177.109.1",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.571,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "62.115.180.174",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 4.078,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "62.115.140.174",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 1.171,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "62.115.40.209",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 24.36,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        6461,
+        1299
+      ],
+      "country_path": [
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (24.0 ms, AS264847 \u2192 mia04)",
+      "id": "ndt-77fww_1777526999_0000000000443AA9",
+      "date": "2026-06-30",
+      "src_asn": 264847,
+      "src_asn_name": "ENRED S.DE.R.L",
+      "dst_site": "mia04",
+      "dst_city": "Miami",
+      "dst_country": "US",
+      "dst_asn": 3257,
+      "reached_dst": false,
+      "ndt_rtt_ms": 24.0,
+      "ndt_throughput_mbps": 139.80420781158844,
+      "ndt_loss_rate": 0.0014743600055478578,
+      "distance_km": 1283.615339526278,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "173.205.3.139",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "173.205.3.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 1.401,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "69.79.104.0",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 23.698,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        3257,
+        23520
+      ],
+      "country_path": [
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Typical path for AS14754 (Telgua)",
+      "id": "ndt-kcv2z_1777704660_00000000003CB332",
+      "date": "2026-06-19",
+      "src_asn": 14754,
+      "src_asn_name": "Telgua",
+      "dst_site": "mex01",
+      "dst_city": "Mexico City",
+      "dst_country": "MX",
+      "dst_asn": 32098,
+      "reached_dst": false,
+      "ndt_rtt_ms": 105.07,
+      "ndt_throughput_mbps": 28.02620176807699,
+      "ndt_loss_rate": 0.31726035620646503,
+      "distance_km": 1774.6345262191953,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "201.174.189.101",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "201.174.189.65",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 1.619,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "201.174.252.50",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 0.936,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "201.174.250.71",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 3.916,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "201.174.254.204",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Mexico City",
+          "rtt": 4.546,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "201.174.255.91",
+          "asn": 32098,
+          "org": "Fl\u014d Networks",
+          "ixp": "",
+          "country": "MX",
+          "city": "Quer\u00e9taro",
+          "rtt": 16.201,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        32098
+      ],
+      "country_path": [
+        "MX"
+      ],
+      "ixps": []
+    }
+  ]
+}

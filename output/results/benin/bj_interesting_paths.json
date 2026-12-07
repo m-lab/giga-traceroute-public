@@ -1,0 +1,1520 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (19,645 km, AS37136 \u2192 los02)",
+      "id": "ndt-84dt7_1770413590_00000000000BF981",
+      "date": "2026-02-24",
+      "src_asn": 37136,
+      "src_asn_name": "ETISALAT BENIN",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": false,
+      "ndt_rtt_ms": 393.705,
+      "ndt_throughput_mbps": 0.5557573092695159,
+      "ndt_loss_rate": 0.039372590479488885,
+      "distance_km": 19645.208034737814,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.165",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.919,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 279.028,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.177.13.7",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 106.627,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.181.244.169",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 106.171,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "41.181.244.160",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 106.373,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.186.105.200",
+          "asn": 36890,
+          "org": "MTN Rwandacell",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 113.525,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "105.177.10.161",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 113.704,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        29465,
+        16637,
+        36890,
+        16637
+      ],
+      "country_path": [
+        "NG",
+        "GB",
+        "NG",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (41.4%, AS37424 \u2192 los02)",
+      "id": "ndt-xdvxn_1770413590_0000000000117972",
+      "date": "2026-02-23",
+      "src_asn": 37424,
+      "src_asn_name": "SPACETEL BENIN SA",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": true,
+      "ndt_rtt_ms": 103.76,
+      "ndt_throughput_mbps": 2.918027973725782,
+      "ndt_loss_rate": 0.4144172556412509,
+      "distance_km": 9588.18789663693,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.165",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.875,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 117.061,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.251.23",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 118.193,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.79.218.19",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 115.167,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.79.218.9",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 116.787,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "41.79.217.101",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 122.976,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.79.217.101",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 116.795,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        37424
+      ],
+      "country_path": [
+        "NG",
+        "ZA",
+        "BJ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (58 Mbps, AS37424 \u2192 los02)",
+      "id": "ndt-6c896_1770354133_000000000008A2DA",
+      "date": "2026-02-18",
+      "src_asn": 37424,
+      "src_asn_name": "SPACETEL BENIN SA",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": true,
+      "ndt_rtt_ms": 118.185,
+      "ndt_throughput_mbps": 57.770827550291465,
+      "ndt_loss_rate": 0.00602244662533337,
+      "distance_km": 9588.18789663693,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.152",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 1.779,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 101.602,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.251.23",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 117.795,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.79.218.19",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 121.728,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.79.218.7",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 113.56,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.79.217.101",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 113.953,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        37424
+      ],
+      "country_path": [
+        "NG",
+        "ZA",
+        "BJ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (100.6 ms, AS37424 \u2192 los02)",
+      "id": "ndt-6c896_1770354133_00000000000D9D83",
+      "date": "2026-02-24",
+      "src_asn": 37424,
+      "src_asn_name": "SPACETEL BENIN SA",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": true,
+      "ndt_rtt_ms": 100.646,
+      "ndt_throughput_mbps": 3.92661701753033,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 9588.18789663693,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.152",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 1.052,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 1.341,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 101.078,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.251.23",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 117.58,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.79.218.19",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 114.587,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.79.218.9",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 113.387,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "41.79.217.101",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 114.397,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.79.217.101",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 114.268,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        37424
+      ],
+      "country_path": [
+        "NG",
+        "ZA",
+        "BJ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Typical path for AS37424 (SPACETEL BENIN SA)",
+      "id": "ndt-9ntdm_1770354133_000000000013277D",
+      "date": "2026-02-23",
+      "src_asn": 37424,
+      "src_asn_name": "SPACETEL BENIN SA",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": true,
+      "ndt_rtt_ms": 120.489,
+      "ndt_throughput_mbps": 15.978137340655362,
+      "ndt_loss_rate": 0.00041880277211444277,
+      "distance_km": 9588.18789663693,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.152",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.973,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 100.929,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.251.23",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 117.423,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.79.218.19",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 119.223,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.79.218.7",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 113.62,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "41.79.217.101",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 118.697,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.79.217.101",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 113.631,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        37424
+      ],
+      "country_path": [
+        "NG",
+        "ZA",
+        "BJ"
+      ],
+      "ixps": []
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (9,588 km, AS37424 \u2192 los02)",
+      "id": "ndt-xdvxn_1770413590_000000000014C1E8",
+      "date": "2026-03-01",
+      "src_asn": 37424,
+      "src_asn_name": "SPACETEL BENIN SA",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": true,
+      "ndt_rtt_ms": 136.648,
+      "ndt_throughput_mbps": 5.8028657057782205,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 9588.18789663693,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.165",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 3.843,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 121.219,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.251.23",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 116.744,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.79.218.19",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 115.027,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.79.218.9",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 116.576,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.79.217.101",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 117.46,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        37424
+      ],
+      "country_path": [
+        "NG",
+        "ZA",
+        "BJ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (0.3%, AS37424 \u2192 los02)",
+      "id": "ndt-xdvxn_1770413590_0000000000115C25",
+      "date": "2026-03-01",
+      "src_asn": 37424,
+      "src_asn_name": "SPACETEL BENIN SA",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": true,
+      "ndt_rtt_ms": 246.267,
+      "ndt_throughput_mbps": 2.130131673795346,
+      "ndt_loss_rate": 0.00275197659201087,
+      "distance_km": 9588.18789663693,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.165",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.826,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 116.36,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.251.23",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 117.356,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.79.218.19",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 121.193,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.79.218.7",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 116.051,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "41.79.217.101",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 120.402,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "41.79.217.101",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 116.182,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        37424
+      ],
+      "country_path": [
+        "NG",
+        "ZA",
+        "BJ"
+      ],
+      "ixps": []
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (9,589 km, AS37424 \u2192 los02)",
+      "id": "ndt-7dqgb_1772228578_00000000004996AD",
+      "date": "2026-04-30",
+      "src_asn": 37424,
+      "src_asn_name": "SPACETEL BENIN SA",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": true,
+      "ndt_rtt_ms": 117.413,
+      "ndt_throughput_mbps": 26.98244294765025,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 9589.432171285054,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.165",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.883,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 116.468,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.251.23",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 101.386,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.79.218.26",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 132.316,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.79.218.23",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 113.447,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "197.234.219.5",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 101.467,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "197.234.219.5",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 115.764,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        37424
+      ],
+      "country_path": [
+        "NG",
+        "ZA",
+        "BJ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (101.1 ms, AS37424 \u2192 los02)",
+      "id": "ndt-8bnml_1777521571_000000000001010B",
+      "date": "2026-04-30",
+      "src_asn": 37424,
+      "src_asn_name": "SPACETEL BENIN SA",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": true,
+      "ndt_rtt_ms": 101.08,
+      "ndt_throughput_mbps": 24.524799973121763,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 9589.432171285054,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.139",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.838,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 117.661,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.251.23",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 101.661,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.79.218.26",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 115.29,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.79.218.21",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 101.187,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "197.234.219.5",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 101.376,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        37424
+      ],
+      "country_path": [
+        "NG",
+        "ZA",
+        "BJ"
+      ],
+      "ixps": []
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (9,589 km, AS37424 \u2192 los02)",
+      "id": "ndt-7dqgb_1772228578_00000000004996AD",
+      "date": "2026-05-05",
+      "src_asn": 37424,
+      "src_asn_name": "SPACETEL BENIN SA",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": true,
+      "ndt_rtt_ms": 117.413,
+      "ndt_throughput_mbps": 26.98244294765025,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 9589.432171285054,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.165",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.883,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 116.468,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.251.23",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 101.386,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.79.218.26",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 132.316,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.79.218.23",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 113.447,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "197.234.219.5",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 101.467,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "197.234.219.5",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 115.764,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        37424
+      ],
+      "country_path": [
+        "NG",
+        "ZA",
+        "BJ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (101.1 ms, AS37424 \u2192 los02)",
+      "id": "ndt-8bnml_1777521571_000000000001010B",
+      "date": "2026-05-05",
+      "src_asn": 37424,
+      "src_asn_name": "SPACETEL BENIN SA",
+      "dst_site": "los02",
+      "dst_city": "Lagos",
+      "dst_country": "NG",
+      "dst_asn": 29465,
+      "reached_dst": true,
+      "ndt_rtt_ms": 101.08,
+      "ndt_throughput_mbps": 24.524799973121763,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 9589.432171285054,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "102.88.1.139",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.88.1.129",
+          "asn": 29465,
+          "org": "MTN NIGERIA Communication",
+          "ixp": "",
+          "country": "NG",
+          "city": "Lagos",
+          "rtt": 0.811,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.2.254.185",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 117.519,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.177.251.23",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 101.527,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.79.218.26",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 114.252,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.79.218.21",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 101.125,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "197.234.219.5",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 121.049,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "197.234.219.5",
+          "asn": 37424,
+          "org": "MTN BENIN",
+          "ixp": "",
+          "country": "BJ",
+          "city": "Cotonou",
+          "rtt": 101.715,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        29465,
+        37424
+      ],
+      "country_path": [
+        "NG",
+        "ZA",
+        "BJ"
+      ],
+      "ixps": []
+    }
+  ]
+}

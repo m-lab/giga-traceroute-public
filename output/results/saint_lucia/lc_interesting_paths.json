@@ -1,0 +1,2159 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (12,820 km, AS33582 \u2192 bog05)",
+      "id": "ndt-m5tfz_1768378868_000000000011D299",
+      "date": "2026-02-04",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 297.365,
+      "ndt_throughput_mbps": 8.380240283487826,
+      "ndt_loss_rate": 0.007417861648026891,
+      "distance_km": 12819.536970741596,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.101",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogot\u00e1",
+          "rtt": 84.832,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.37.131",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Los Angeles",
+          "rtt": 85.674,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.35.197",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Los Angeles",
+          "rtt": 111.975,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 109.809,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York City",
+          "rtt": 112.172,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        6762,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (31.8%, AS33582 \u2192 bog02)",
+      "id": "ndt-49kps_1770452801_00000000000EC138",
+      "date": "2026-02-19",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 145.299,
+      "ndt_throughput_mbps": 0.09832525899676926,
+      "ndt_loss_rate": 0.31837777422960245,
+      "distance_km": 7498.975290300433,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogot\u00e1",
+          "rtt": 52.182,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Medell\u00edn",
+          "rtt": 53.096,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.119.188",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 56.72,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 88.541,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 84.526,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York City",
+          "rtt": 87.828,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (149 Mbps, AS33582 \u2192 bog02)",
+      "id": "ndt-49kps_1768464353_000000000016A23F",
+      "date": "2026-02-06",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 133.244,
+      "ndt_throughput_mbps": 149.43935077420352,
+      "ndt_loss_rate": 0.012404261981145847,
+      "distance_km": 7498.975290300433,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogot\u00e1",
+          "rtt": 52.002,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Medell\u00edn",
+          "rtt": 53.22,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.119.188",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 52.861,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 111.183,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 82.931,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York City",
+          "rtt": 85.769,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (113.2 ms, AS15344 \u2192 bog02)",
+      "id": "ndt-p8cn5_1770420358_000000000011C70E",
+      "date": "2026-02-21",
+      "src_asn": 15344,
+      "src_asn_name": "Karib Cable",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": true,
+      "ndt_rtt_ms": 113.217,
+      "ndt_throughput_mbps": 0.5144318443495509,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 6969.404738978581,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.203",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogot\u00e1",
+          "rtt": 52.943,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "84.16.15.31",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogot\u00e1",
+          "rtt": 54.325,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "94.142.97.39",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 54.257,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "213.140.43.206",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 54.32,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.168.85",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 52.74,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "38.104.94.178",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 112.471,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "190.242.166.35",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "CO",
+          "city": "Colombia",
+          "rtt": 101.804,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "162.212.209.33",
+          "asn": 15344,
+          "org": "Columbus Communications St. Lucia Ltd",
+          "ixp": "",
+          "country": "LC",
+          "city": "Vieux Fort",
+          "rtt": 101.778,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        12956,
+        174,
+        23520,
+        15344
+      ],
+      "country_path": [
+        "CO",
+        "US",
+        "CO",
+        "LC"
+      ],
+      "ixps": []
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (7,470 km, AS33582 \u2192 bog02)",
+      "id": "ndt-qhqcg_1772231849_0000000000429D4E",
+      "date": "2026-04-29",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 154.732,
+      "ndt_throughput_mbps": 12.759324019209874,
+      "ndt_loss_rate": 0.0004998946176261997,
+      "distance_km": 7469.557083673633,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.229",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 53.459,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 53.049,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.119.188",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 53.984,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 139.05,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 82.664,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 83.197,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (23.7%, AS33582 \u2192 bog02)",
+      "id": "ndt-qhqcg_1772231849_000000000040898F",
+      "date": "2026-04-29",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 132.896,
+      "ndt_throughput_mbps": 48.7623518598193,
+      "ndt_loss_rate": 0.2374476607611803,
+      "distance_km": 7469.557083673633,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.229",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 53.107,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 53.136,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.119.188",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 54.503,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 100.312,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 88.106,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 88.397,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (1,265 ms, AS15344 \u2192 bog02)",
+      "id": "ndt-9nsjh_1772239887_000000000044ED9E",
+      "date": "2026-04-29",
+      "src_asn": 15344,
+      "src_asn_name": "Karib Cable",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 1265.215,
+      "ndt_throughput_mbps": 0.06021527947997059,
+      "ndt_loss_rate": 0.013369742534931556,
+      "distance_km": 6931.619056341475,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.203",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 52.804,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "84.16.15.31",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 52.999,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "84.16.15.31",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 52.195,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.168.85",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 52.89,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "38.88.57.26",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 105.597,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "190.242.166.35",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "CO",
+          "city": "Neiva",
+          "rtt": 106.11,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        12956,
+        174,
+        23520
+      ],
+      "country_path": [
+        "CO",
+        "US",
+        "CO"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (88 Mbps, AS33582 \u2192 bog05)",
+      "id": "ndt-495tq_1772254976_0000000000449EB0",
+      "date": "2026-04-29",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 144.177,
+      "ndt_throughput_mbps": 88.10315002985163,
+      "ndt_loss_rate": 0.0434501012930614,
+      "distance_km": 7458.578104343385,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.101",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 58.615,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 60.403,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.193",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 84.72,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "89.149.129.218",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 90.918,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 90.939,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        6762,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (112.7 ms, AS33582 \u2192 bog05)",
+      "id": "ndt-p6zsf_1772214376_000000000044267E",
+      "date": "2026-04-30",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 112.746,
+      "ndt_throughput_mbps": 2.090541771143762,
+      "ndt_loss_rate": 0.004283014124635711,
+      "distance_km": 7458.578104343385,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.88",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 70.517,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.115",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 64.732,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.193",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 78.784,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 87.236,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 81.415,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        6762,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (7,470 km, AS33582 \u2192 bog02)",
+      "id": "ndt-xspkz_1777508876_000000000015BFEC",
+      "date": "2026-05-26",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 138.599,
+      "ndt_throughput_mbps": 26.368745451575055,
+      "ndt_loss_rate": 0.28174439168233445,
+      "distance_km": 7469.557083673633,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 54.731,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 52.244,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "5.53.7.117",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 54.733,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.118.184",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 54.714,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 84.137,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 83.075,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 80.86,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (32.6%, AS33582 \u2192 bog02)",
+      "id": "ndt-xspkz_1777508876_000000000005072B",
+      "date": "2026-05-10",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 135.663,
+      "ndt_throughput_mbps": 17.887700920335696,
+      "ndt_loss_rate": 0.3262813373360932,
+      "distance_km": 7469.557083673633,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 54.018,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "84.16.15.31",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 54.571,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "94.142.97.39",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 53.687,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.118.184",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 53.873,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 87.767,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 80.282,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 83.503,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (736 ms, AS15344 \u2192 bog02)",
+      "id": "ndt-xspkz_1777508876_000000000018C783",
+      "date": "2026-05-25",
+      "src_asn": 15344,
+      "src_asn_name": "Karib Cable",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 735.595,
+      "ndt_throughput_mbps": 0.12029337064432993,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 6946.494580783153,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 56.323,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 55.718,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "154.54.10.161",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 56.32,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.168.85",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 57.002,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "38.88.57.26",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 107.059,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "190.242.166.35",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "CO",
+          "city": "Neiva",
+          "rtt": 112.411,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        12956,
+        174,
+        23520
+      ],
+      "country_path": [
+        "CO",
+        "US",
+        "CO"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (201 Mbps, AS33582 \u2192 bog05)",
+      "id": "ndt-p6zsf_1777571324_00000000001F40FE",
+      "date": "2026-05-28",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 109.693,
+      "ndt_throughput_mbps": 200.71655630194363,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 7458.578104343385,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.88",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 63.024,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.115",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 61.454,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.193",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 96.426,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 93.679,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 93.752,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        6762,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (104.7 ms, AS33582 \u2192 bog05)",
+      "id": "ndt-h5qv7_1777702745_00000000001E8804",
+      "date": "2026-05-29",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 104.749,
+      "ndt_throughput_mbps": 61.214308387313245,
+      "ndt_loss_rate": 0.14430295182399008,
+      "distance_km": 7458.578104343385,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.75",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 78.776,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.115",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 60.41,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.193",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 96.251,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 92.546,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 99.143,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        6762,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (7,500 km, AS33582 \u2192 bog02)",
+      "id": "ndt-xspkz_1777508876_00000000002A0682",
+      "date": "2026-06-09",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 138.378,
+      "ndt_throughput_mbps": 29.017854477387687,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 7499.762498018894,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 56.329,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "84.16.15.31",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Santa Marta",
+          "rtt": 56.439,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "94.142.97.39",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 56.424,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.118.184",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 57.044,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 94.564,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.218",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 86.756,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 91.723,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (23.2%, AS33582 \u2192 bog02)",
+      "id": "ndt-xspkz_1777508876_000000000020C568",
+      "date": "2026-06-04",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 138.306,
+      "ndt_throughput_mbps": 43.68523132761436,
+      "ndt_loss_rate": 0.23248071460574166,
+      "distance_km": 7469.557083673633,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 56.247,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 54.559,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.119.188",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 55.04,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 90.33,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 82.977,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 84.836,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (156 ms, AS33582 \u2192 bog02)",
+      "id": "ndt-9nsjh_1777646295_00000000002C5D18",
+      "date": "2026-06-10",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 155.99,
+      "ndt_throughput_mbps": 32.321438285531926,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 7499.762498018894,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.203",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 54.706,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.31",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Santa Marta",
+          "rtt": 54.805,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.119.188",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 55.252,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 81.065,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 88.156,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 81.679,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (208 Mbps, AS33582 \u2192 bog05)",
+      "id": "ndt-6prqv_1777594606_00000000003B6FF6",
+      "date": "2026-06-26",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 107.362,
+      "ndt_throughput_mbps": 207.95757730393993,
+      "ndt_loss_rate": 6.904371346075934e-05,
+      "distance_km": 7458.578104343385,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.101",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 63.102,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.115",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 56.474,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.193",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 88.688,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 97.795,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 86.396,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        6762,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (100.8 ms, AS33582 \u2192 bog05)",
+      "id": "ndt-6prqv_1777594606_00000000003F3411",
+      "date": "2026-06-29",
+      "src_asn": 33582,
+      "src_asn_name": "Digicel St.Lucia Ltd",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 100.808,
+      "ndt_throughput_mbps": 63.80787735398378,
+      "ndt_loss_rate": 0.09765329119102442,
+      "distance_km": 7458.578104343385,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.101",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 50.67,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.115",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 58.308,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.193",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 82.092,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 81.02,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 92.407,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        6762,
+        3257
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    }
+  ]
+}

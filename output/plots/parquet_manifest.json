@@ -1,0 +1,2858 @@
+{
+ "al": {
+  "april_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 26335136,
+   "filename": "giga_AL_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 26350225,
+   "filename": "giga_AL_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 17586,
+   "filename": "giga_AL_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 17586,
+   "filename": "giga_AL_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 16179484,
+   "filename": "giga_AL_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 19255472,
+   "filename": "giga_AL_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 12739146,
+   "filename": "giga_AL_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 68271002,
+   "filename": "giga_AL_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 30764248,
+   "filename": "giga_AL_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 72662286,
+   "filename": "giga_AL_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 17586,
+   "filename": "giga_AL_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 66697161,
+   "filename": "giga_AL_september2026.parquet"
+  }
+ },
+ "ba": {
+  "april_2025": {
+   "bytes": 34671441,
+   "filename": "giga_BA_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 22265962,
+   "filename": "giga_BA_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 9012591,
+   "filename": "giga_BA_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 23957410,
+   "filename": "giga_BA_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 18030385,
+   "filename": "giga_BA_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 59371111,
+   "filename": "giga_BA_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 16621865,
+   "filename": "giga_BA_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 9120239,
+   "filename": "giga_BA_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 14024956,
+   "filename": "giga_BA_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 17501283,
+   "filename": "giga_BA_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 10398002,
+   "filename": "giga_BA_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 58702884,
+   "filename": "giga_BA_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 13705992,
+   "filename": "giga_BA_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 81177953,
+   "filename": "giga_BA_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 19566761,
+   "filename": "giga_BA_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 53733171,
+   "filename": "giga_BA_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 57797004,
+   "filename": "giga_BA_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 12809609,
+   "filename": "giga_BA_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 19422814,
+   "filename": "giga_BA_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 14724961,
+   "filename": "giga_BA_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 46306380,
+   "filename": "giga_BA_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 13316401,
+   "filename": "giga_BA_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 47481742,
+   "filename": "giga_BA_september2026.parquet"
+  }
+ },
+ "bj": {
+  "april_2025": {
+   "bytes": 801499,
+   "filename": "giga_BJ_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 503233,
+   "filename": "giga_BJ_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 65402,
+   "filename": "giga_BJ_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 551726,
+   "filename": "giga_BJ_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 17586,
+   "filename": "giga_BJ_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 706421,
+   "filename": "giga_BJ_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 1474007,
+   "filename": "giga_BJ_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 199571,
+   "filename": "giga_BJ_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 622312,
+   "filename": "giga_BJ_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 218101,
+   "filename": "giga_BJ_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 382361,
+   "filename": "giga_BJ_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 161205,
+   "filename": "giga_BJ_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 17586,
+   "filename": "giga_BJ_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 5171290,
+   "filename": "giga_BJ_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 1367624,
+   "filename": "giga_BJ_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 1525203,
+   "filename": "giga_BJ_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 2071368,
+   "filename": "giga_BJ_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 247558,
+   "filename": "giga_BJ_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 1798613,
+   "filename": "giga_BJ_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 458126,
+   "filename": "giga_BJ_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 2100689,
+   "filename": "giga_BJ_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 139639,
+   "filename": "giga_BJ_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 761995,
+   "filename": "giga_BJ_september2026.parquet"
+  }
+ },
+ "bw": {
+  "april_2025": {
+   "bytes": 7492125,
+   "filename": "giga_BW_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 7464144,
+   "filename": "giga_BW_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 4573738,
+   "filename": "giga_BW_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 9433330,
+   "filename": "giga_BW_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 6038592,
+   "filename": "giga_BW_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 29860015,
+   "filename": "giga_BW_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 8564716,
+   "filename": "giga_BW_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 3211068,
+   "filename": "giga_BW_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 7645477,
+   "filename": "giga_BW_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 8576453,
+   "filename": "giga_BW_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 2611400,
+   "filename": "giga_BW_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 25263074,
+   "filename": "giga_BW_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 3743598,
+   "filename": "giga_BW_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 34536575,
+   "filename": "giga_BW_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 8682525,
+   "filename": "giga_BW_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 24132068,
+   "filename": "giga_BW_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 19548978,
+   "filename": "giga_BW_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 3822495,
+   "filename": "giga_BW_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 6005164,
+   "filename": "giga_BW_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 4554560,
+   "filename": "giga_BW_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 18524928,
+   "filename": "giga_BW_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 3561601,
+   "filename": "giga_BW_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 17008649,
+   "filename": "giga_BW_september2026.parquet"
+  }
+ },
+ "bz": {
+  "april_2025": {
+   "bytes": 330316,
+   "filename": "giga_BZ_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 9206614,
+   "filename": "giga_BZ_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 3479844,
+   "filename": "giga_BZ_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 8961842,
+   "filename": "giga_BZ_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 15270115,
+   "filename": "giga_BZ_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 738011,
+   "filename": "giga_BZ_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 14212543,
+   "filename": "giga_BZ_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_BZ_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 17584092,
+   "filename": "giga_BZ_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 6577237,
+   "filename": "giga_BZ_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 2266183,
+   "filename": "giga_BZ_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 27583899,
+   "filename": "giga_BZ_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 3288696,
+   "filename": "giga_BZ_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 2668415,
+   "filename": "giga_BZ_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 12697755,
+   "filename": "giga_BZ_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 802128,
+   "filename": "giga_BZ_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 19834575,
+   "filename": "giga_BZ_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 5673770,
+   "filename": "giga_BZ_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 6325509,
+   "filename": "giga_BZ_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 3731966,
+   "filename": "giga_BZ_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 19089704,
+   "filename": "giga_BZ_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 3537586,
+   "filename": "giga_BZ_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 19030817,
+   "filename": "giga_BZ_september2026.parquet"
+  }
+ },
+ "cg": {
+  "april_2025": {
+   "bytes": 250364,
+   "filename": "giga_CG_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 83920,
+   "filename": "giga_CG_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 17586,
+   "filename": "giga_CG_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 63800,
+   "filename": "giga_CG_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 300984,
+   "filename": "giga_CG_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 1298579,
+   "filename": "giga_CG_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 562500,
+   "filename": "giga_CG_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 132796,
+   "filename": "giga_CG_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 1315859,
+   "filename": "giga_CG_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 234037,
+   "filename": "giga_CG_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 171660,
+   "filename": "giga_CG_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 852848,
+   "filename": "giga_CG_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 17586,
+   "filename": "giga_CG_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 1313550,
+   "filename": "giga_CG_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 82688,
+   "filename": "giga_CG_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 1610030,
+   "filename": "giga_CG_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 17586,
+   "filename": "giga_CG_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 229101,
+   "filename": "giga_CG_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 27779,
+   "filename": "giga_CG_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 433258,
+   "filename": "giga_CG_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 723925,
+   "filename": "giga_CG_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 65355,
+   "filename": "giga_CG_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 227534,
+   "filename": "giga_CG_september2026.parquet"
+  }
+ },
+ "dm": {
+  "april_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 2561610,
+   "filename": "giga_DM_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 2126779,
+   "filename": "giga_DM_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 2717359,
+   "filename": "giga_DM_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 17586,
+   "filename": "giga_DM_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 809653,
+   "filename": "giga_DM_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 1280244,
+   "filename": "giga_DM_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 3851449,
+   "filename": "giga_DM_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 6275268,
+   "filename": "giga_DM_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 4111401,
+   "filename": "giga_DM_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 9066456,
+   "filename": "giga_DM_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 17586,
+   "filename": "giga_DM_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 8614559,
+   "filename": "giga_DM_september2026.parquet"
+  }
+ },
+ "fj": {
+  "april_2025": {
+   "bytes": 15397642,
+   "filename": "giga_FJ_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 9910880,
+   "filename": "giga_FJ_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 6043503,
+   "filename": "giga_FJ_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 13988625,
+   "filename": "giga_FJ_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 10889055,
+   "filename": "giga_FJ_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 30619146,
+   "filename": "giga_FJ_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 9971674,
+   "filename": "giga_FJ_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 3220676,
+   "filename": "giga_FJ_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 13959190,
+   "filename": "giga_FJ_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 17338689,
+   "filename": "giga_FJ_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 5458325,
+   "filename": "giga_FJ_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 34992899,
+   "filename": "giga_FJ_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 5799109,
+   "filename": "giga_FJ_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 38017630,
+   "filename": "giga_FJ_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 11557429,
+   "filename": "giga_FJ_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 28289633,
+   "filename": "giga_FJ_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 26930468,
+   "filename": "giga_FJ_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 4406074,
+   "filename": "giga_FJ_2025-11.parquet"
+  },
+  "november_2026": {
+   "bytes": 10977271,
+   "filename": "giga_FJ_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 4372190,
+   "filename": "giga_FJ_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 32893875,
+   "filename": "giga_FJ_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 3533014,
+   "filename": "giga_FJ_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 29529923,
+   "filename": "giga_FJ_september2026.parquet"
+  }
+ },
+ "gd": {
+  "april_2025": {
+   "bytes": 2317881,
+   "filename": "giga_GD_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 522362,
+   "filename": "giga_GD_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 326190,
+   "filename": "giga_GD_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 2038927,
+   "filename": "giga_GD_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 863022,
+   "filename": "giga_GD_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 8746917,
+   "filename": "giga_GD_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 727682,
+   "filename": "giga_GD_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 769574,
+   "filename": "giga_GD_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 932333,
+   "filename": "giga_GD_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 1932219,
+   "filename": "giga_GD_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 370368,
+   "filename": "giga_GD_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 6629397,
+   "filename": "giga_GD_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 49415,
+   "filename": "giga_GD_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 10490045,
+   "filename": "giga_GD_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 1045764,
+   "filename": "giga_GD_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 7577882,
+   "filename": "giga_GD_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 1370543,
+   "filename": "giga_GD_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 439796,
+   "filename": "giga_GD_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 3572096,
+   "filename": "giga_GD_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 757238,
+   "filename": "giga_GD_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 3124438,
+   "filename": "giga_GD_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 662815,
+   "filename": "giga_GD_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 2941681,
+   "filename": "giga_GD_september2026.parquet"
+  }
+ },
+ "hn": {
+  "april_2025": {
+   "bytes": 2526478,
+   "filename": "giga_HN_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 6520039,
+   "filename": "giga_HN_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 1394852,
+   "filename": "giga_HN_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 7261218,
+   "filename": "giga_HN_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 3248581,
+   "filename": "giga_HN_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 3651278,
+   "filename": "giga_HN_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 8134874,
+   "filename": "giga_HN_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_HN_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 5785676,
+   "filename": "giga_HN_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 2445299,
+   "filename": "giga_HN_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 1910239,
+   "filename": "giga_HN_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 7577624,
+   "filename": "giga_HN_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 2742779,
+   "filename": "giga_HN_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 4015838,
+   "filename": "giga_HN_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 6692906,
+   "filename": "giga_HN_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 8316618,
+   "filename": "giga_HN_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 10707388,
+   "filename": "giga_HN_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 3920351,
+   "filename": "giga_HN_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 11427036,
+   "filename": "giga_HN_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 2802106,
+   "filename": "giga_HN_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 29698901,
+   "filename": "giga_HN_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 2063621,
+   "filename": "giga_HN_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 20253229,
+   "filename": "giga_HN_september2026.parquet"
+  }
+ },
+ "ke": {
+  "april_2025": {
+   "bytes": 6008616,
+   "filename": "giga_KE_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 4609328,
+   "filename": "giga_KE_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 3206176,
+   "filename": "giga_KE_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 23148604,
+   "filename": "giga_KE_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 5653146,
+   "filename": "giga_KE_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 26005594,
+   "filename": "giga_KE_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 3719594,
+   "filename": "giga_KE_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 2934723,
+   "filename": "giga_KE_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 9705823,
+   "filename": "giga_KE_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 13635482,
+   "filename": "giga_KE_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 14713221,
+   "filename": "giga_KE_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 22324757,
+   "filename": "giga_KE_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 200352,
+   "filename": "giga_KE_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 30786621,
+   "filename": "giga_KE_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 5760289,
+   "filename": "giga_KE_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 24516715,
+   "filename": "giga_KE_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 34765026,
+   "filename": "giga_KE_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 4293834,
+   "filename": "giga_KE_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 12999917,
+   "filename": "giga_KE_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 3793333,
+   "filename": "giga_KE_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 65927444,
+   "filename": "giga_KE_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 3007121,
+   "filename": "giga_KE_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 59024731,
+   "filename": "giga_KE_september2026.parquet"
+  }
+ },
+ "kg": {
+  "april_2025": {
+   "bytes": 343116,
+   "filename": "giga_KG_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 434919,
+   "filename": "giga_KG_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 146277,
+   "filename": "giga_KG_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 215308,
+   "filename": "giga_KG_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 849186,
+   "filename": "giga_KG_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 17586,
+   "filename": "giga_KG_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 855136,
+   "filename": "giga_KG_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_KG_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 439195,
+   "filename": "giga_KG_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 148618,
+   "filename": "giga_KG_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 139981,
+   "filename": "giga_KG_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 1495333,
+   "filename": "giga_KG_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 200146,
+   "filename": "giga_KG_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 17586,
+   "filename": "giga_KG_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 643755,
+   "filename": "giga_KG_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 1834096,
+   "filename": "giga_KG_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 750753,
+   "filename": "giga_KG_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 331273,
+   "filename": "giga_KG_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 607616,
+   "filename": "giga_KG_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 321556,
+   "filename": "giga_KG_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 508105,
+   "filename": "giga_KG_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 492002,
+   "filename": "giga_KG_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 564116,
+   "filename": "giga_KG_september2026.parquet"
+  }
+ },
+ "kn": {
+  "april_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 17586,
+   "filename": "giga_KN_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 17586,
+   "filename": "giga_KN_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 17586,
+   "filename": "giga_KN_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 17586,
+   "filename": "giga_KN_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 17586,
+   "filename": "giga_KN_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 17586,
+   "filename": "giga_KN_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 17586,
+   "filename": "giga_KN_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 17586,
+   "filename": "giga_KN_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 17586,
+   "filename": "giga_KN_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 17586,
+   "filename": "giga_KN_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 17586,
+   "filename": "giga_KN_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 17586,
+   "filename": "giga_KN_september2026.parquet"
+  }
+ },
+ "kz": {
+  "april_2025": {
+   "bytes": 24454707,
+   "filename": "giga_KZ_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 28673246,
+   "filename": "giga_KZ_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 5334234,
+   "filename": "giga_KZ_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 28479933,
+   "filename": "giga_KZ_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 36193402,
+   "filename": "giga_KZ_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 48734104,
+   "filename": "giga_KZ_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 33517372,
+   "filename": "giga_KZ_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 8274458,
+   "filename": "giga_KZ_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 43308339,
+   "filename": "giga_KZ_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 9065849,
+   "filename": "giga_KZ_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 3988198,
+   "filename": "giga_KZ_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 40767943,
+   "filename": "giga_KZ_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 5550894,
+   "filename": "giga_KZ_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 57224565,
+   "filename": "giga_KZ_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 25176963,
+   "filename": "giga_KZ_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 48445754,
+   "filename": "giga_KZ_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 41555802,
+   "filename": "giga_KZ_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 9482390,
+   "filename": "giga_KZ_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 13529290,
+   "filename": "giga_KZ_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 7128401,
+   "filename": "giga_KZ_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 38949383,
+   "filename": "giga_KZ_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 7999083,
+   "filename": "giga_KZ_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 41693896,
+   "filename": "giga_KZ_september2026.parquet"
+  }
+ },
+ "lc": {
+  "april_2025": {
+   "bytes": 1191245,
+   "filename": "giga_LC_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 226909,
+   "filename": "giga_LC_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 509992,
+   "filename": "giga_LC_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 1556555,
+   "filename": "giga_LC_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 390346,
+   "filename": "giga_LC_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 3313721,
+   "filename": "giga_LC_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 1447161,
+   "filename": "giga_LC_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 230332,
+   "filename": "giga_LC_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 1596474,
+   "filename": "giga_LC_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 1436607,
+   "filename": "giga_LC_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 361200,
+   "filename": "giga_LC_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 5455572,
+   "filename": "giga_LC_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 682040,
+   "filename": "giga_LC_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 3243952,
+   "filename": "giga_LC_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 377151,
+   "filename": "giga_LC_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 5692218,
+   "filename": "giga_LC_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 1931732,
+   "filename": "giga_LC_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 734867,
+   "filename": "giga_LC_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 2650409,
+   "filename": "giga_LC_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 690315,
+   "filename": "giga_LC_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 3314261,
+   "filename": "giga_LC_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 268499,
+   "filename": "giga_LC_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 3019723,
+   "filename": "giga_LC_september2026.parquet"
+  }
+ },
+ "lk": {
+  "april_2025": {
+   "bytes": 10649014,
+   "filename": "giga_LK_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 25767811,
+   "filename": "giga_LK_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 11843252,
+   "filename": "giga_LK_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 30427034,
+   "filename": "giga_LK_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 21030690,
+   "filename": "giga_LK_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 25785165,
+   "filename": "giga_LK_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 19033213,
+   "filename": "giga_LK_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 3051402,
+   "filename": "giga_LK_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 30384063,
+   "filename": "giga_LK_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 35464222,
+   "filename": "giga_LK_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 24725180,
+   "filename": "giga_LK_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 48640593,
+   "filename": "giga_LK_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 7907641,
+   "filename": "giga_LK_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 26408754,
+   "filename": "giga_LK_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 25328340,
+   "filename": "giga_LK_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 29335923,
+   "filename": "giga_LK_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 43520988,
+   "filename": "giga_LK_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 7100842,
+   "filename": "giga_LK_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 8942463,
+   "filename": "giga_LK_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 12246879,
+   "filename": "giga_LK_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 31409171,
+   "filename": "giga_LK_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 10342330,
+   "filename": "giga_LK_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 75730078,
+   "filename": "giga_LK_september2026.parquet"
+  }
+ },
+ "ls": {
+  "april_2025": {
+   "bytes": 17586,
+   "filename": "giga_LS_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 2070966,
+   "filename": "giga_LS_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 17586,
+   "filename": "giga_LS_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 3707777,
+   "filename": "giga_LS_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 583331,
+   "filename": "giga_LS_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 17586,
+   "filename": "giga_LS_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 1424480,
+   "filename": "giga_LS_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_LS_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 1663505,
+   "filename": "giga_LS_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 17586,
+   "filename": "giga_LS_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 602537,
+   "filename": "giga_LS_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 17586,
+   "filename": "giga_LS_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 975633,
+   "filename": "giga_LS_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 17586,
+   "filename": "giga_LS_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 1958523,
+   "filename": "giga_LS_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 17586,
+   "filename": "giga_LS_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 3107015,
+   "filename": "giga_LS_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 17586,
+   "filename": "giga_LS_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 3118797,
+   "filename": "giga_LS_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 17586,
+   "filename": "giga_LS_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 3698830,
+   "filename": "giga_LS_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 17586,
+   "filename": "giga_LS_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 4593738,
+   "filename": "giga_LS_september2026.parquet"
+  }
+ },
+ "md": {
+  "april_2025": {
+   "bytes": 17586,
+   "filename": "giga_MD_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 11714081,
+   "filename": "giga_MD_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 17586,
+   "filename": "giga_MD_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 10656661,
+   "filename": "giga_MD_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 9331723,
+   "filename": "giga_MD_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 17586,
+   "filename": "giga_MD_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 11011335,
+   "filename": "giga_MD_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_MD_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 8516660,
+   "filename": "giga_MD_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 17586,
+   "filename": "giga_MD_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 2586414,
+   "filename": "giga_MD_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 17586,
+   "filename": "giga_MD_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 5036378,
+   "filename": "giga_MD_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 17586,
+   "filename": "giga_MD_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 12341533,
+   "filename": "giga_MD_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 17586,
+   "filename": "giga_MD_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 29149614,
+   "filename": "giga_MD_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 3355664,
+   "filename": "giga_MD_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 8451897,
+   "filename": "giga_MD_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 17586,
+   "filename": "giga_MD_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 23656813,
+   "filename": "giga_MD_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 17586,
+   "filename": "giga_MD_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 24769909,
+   "filename": "giga_MD_september2026.parquet"
+  }
+ },
+ "me": {
+  "april_2025": {
+   "bytes": 17586,
+   "filename": "giga_ME_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 20970174,
+   "filename": "giga_ME_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 17586,
+   "filename": "giga_ME_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 12886289,
+   "filename": "giga_ME_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 4669124,
+   "filename": "giga_ME_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 17586,
+   "filename": "giga_ME_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 15414332,
+   "filename": "giga_ME_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_ME_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 11474577,
+   "filename": "giga_ME_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 17586,
+   "filename": "giga_ME_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 4317805,
+   "filename": "giga_ME_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 17586,
+   "filename": "giga_ME_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 7490865,
+   "filename": "giga_ME_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 17586,
+   "filename": "giga_ME_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 17846582,
+   "filename": "giga_ME_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 17586,
+   "filename": "giga_ME_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 44903789,
+   "filename": "giga_ME_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 17586,
+   "filename": "giga_ME_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 11199823,
+   "filename": "giga_ME_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 17586,
+   "filename": "giga_ME_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 36679427,
+   "filename": "giga_ME_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 17586,
+   "filename": "giga_ME_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 33757676,
+   "filename": "giga_ME_september2026.parquet"
+  }
+ },
+ "mn": {
+  "april_2025": {
+   "bytes": 14438427,
+   "filename": "giga_MN_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 28815928,
+   "filename": "giga_MN_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 2977183,
+   "filename": "giga_MN_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 18559755,
+   "filename": "giga_MN_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 12175010,
+   "filename": "giga_MN_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 42909648,
+   "filename": "giga_MN_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 26808768,
+   "filename": "giga_MN_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 4685771,
+   "filename": "giga_MN_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 28338131,
+   "filename": "giga_MN_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 3726607,
+   "filename": "giga_MN_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 3018251,
+   "filename": "giga_MN_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 35460538,
+   "filename": "giga_MN_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 8177781,
+   "filename": "giga_MN_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 41632238,
+   "filename": "giga_MN_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 33666502,
+   "filename": "giga_MN_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 47701311,
+   "filename": "giga_MN_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 50739917,
+   "filename": "giga_MN_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 4157600,
+   "filename": "giga_MN_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 14987408,
+   "filename": "giga_MN_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 4414032,
+   "filename": "giga_MN_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 54141099,
+   "filename": "giga_MN_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 4016161,
+   "filename": "giga_MN_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 49177053,
+   "filename": "giga_MN_september2026.parquet"
+  }
+ },
+ "mw": {
+  "april_2025": {
+   "bytes": 17586,
+   "filename": "giga_MW_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 9515282,
+   "filename": "giga_MW_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 1781636,
+   "filename": "giga_MW_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 12497495,
+   "filename": "giga_MW_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 9289206,
+   "filename": "giga_MW_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 17586,
+   "filename": "giga_MW_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 9535413,
+   "filename": "giga_MW_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_MW_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 10034974,
+   "filename": "giga_MW_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 5253988,
+   "filename": "giga_MW_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 3126514,
+   "filename": "giga_MW_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 10739272,
+   "filename": "giga_MW_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 3221587,
+   "filename": "giga_MW_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 17586,
+   "filename": "giga_MW_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 10578404,
+   "filename": "giga_MW_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 17586,
+   "filename": "giga_MW_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 37891304,
+   "filename": "giga_MW_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 4187414,
+   "filename": "giga_MW_2025-11.parquet"
+  },
+  "november_2026": {
+   "bytes": 7437308,
+   "filename": "giga_MW_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 1940937,
+   "filename": "giga_MW_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 27892639,
+   "filename": "giga_MW_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 1621458,
+   "filename": "giga_MW_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 24393077,
+   "filename": "giga_MW_september2026.parquet"
+  }
+ },
+ "mx": {
+  "august_2026": {
+   "bytes": 6321258,
+   "filename": "giga_MX_august2026.parquet"
+  },
+  "july_2026": {
+   "bytes": 1099684,
+   "filename": "giga_MX_july2026.parquet"
+  },
+  "june_2026": {
+   "bytes": 693672,
+   "filename": "giga_MX_june2026.parquet"
+  },
+  "november_2026": {
+   "bytes": 6141531,
+   "filename": "giga_MX_november2026.parquet"
+  },
+  "october_2026": {
+   "bytes": 19232778,
+   "filename": "giga_MX_october2026.parquet"
+  },
+  "september_2026": {
+   "bytes": 11758946,
+   "filename": "giga_MX_september2026.parquet"
+  }
+ },
+ "mz": {
+  "november_2026": {
+   "bytes": 7410711,
+   "filename": "giga_MZ_november2026.parquet"
+  },
+  "october_2026": {
+   "bytes": 11420198,
+   "filename": "giga_MZ_october2026.parquet"
+  }
+ },
+ "na": {
+  "april_2025": {
+   "bytes": 6266807,
+   "filename": "giga_NA_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 12053629,
+   "filename": "giga_NA_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 4306783,
+   "filename": "giga_NA_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 10214887,
+   "filename": "giga_NA_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 7196111,
+   "filename": "giga_NA_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 22975770,
+   "filename": "giga_NA_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 8603631,
+   "filename": "giga_NA_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 2363134,
+   "filename": "giga_NA_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 9326371,
+   "filename": "giga_NA_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 6716338,
+   "filename": "giga_NA_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 4467427,
+   "filename": "giga_NA_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 19422303,
+   "filename": "giga_NA_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 4285979,
+   "filename": "giga_NA_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 26316933,
+   "filename": "giga_NA_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 10373389,
+   "filename": "giga_NA_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 22170739,
+   "filename": "giga_NA_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 8517406,
+   "filename": "giga_NA_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 3521564,
+   "filename": "giga_NA_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 8651569,
+   "filename": "giga_NA_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 4039770,
+   "filename": "giga_NA_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 31397995,
+   "filename": "giga_NA_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 3469460,
+   "filename": "giga_NA_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 28159903,
+   "filename": "giga_NA_september2026.parquet"
+  }
+ },
+ "rw": {
+  "april_2025": {
+   "bytes": 2078122,
+   "filename": "giga_RW_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 2905973,
+   "filename": "giga_RW_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 1235747,
+   "filename": "giga_RW_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 7309949,
+   "filename": "giga_RW_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 3451538,
+   "filename": "giga_RW_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 13583425,
+   "filename": "giga_RW_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 3223614,
+   "filename": "giga_RW_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 1351112,
+   "filename": "giga_RW_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 4024341,
+   "filename": "giga_RW_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 2284098,
+   "filename": "giga_RW_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 951974,
+   "filename": "giga_RW_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 8670669,
+   "filename": "giga_RW_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 2160494,
+   "filename": "giga_RW_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 14722130,
+   "filename": "giga_RW_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 4088104,
+   "filename": "giga_RW_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 12490356,
+   "filename": "giga_RW_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 10631381,
+   "filename": "giga_RW_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 1620209,
+   "filename": "giga_RW_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 4841674,
+   "filename": "giga_RW_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 1452324,
+   "filename": "giga_RW_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 14386208,
+   "filename": "giga_RW_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 1212835,
+   "filename": "giga_RW_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 12637529,
+   "filename": "giga_RW_september2026.parquet"
+  }
+ },
+ "sl": {
+  "april_2025": {
+   "bytes": 1150427,
+   "filename": "giga_SL_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 17586,
+   "filename": "giga_SL_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 84827,
+   "filename": "giga_SL_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 17586,
+   "filename": "giga_SL_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 17586,
+   "filename": "giga_SL_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 769784,
+   "filename": "giga_SL_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 65451,
+   "filename": "giga_SL_february2026.parquet"
+  },
+  "january_2026": {
+   "bytes": 260078,
+   "filename": "giga_SL_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 121656,
+   "filename": "giga_SL_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 17586,
+   "filename": "giga_SL_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 740200,
+   "filename": "giga_SL_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 17586,
+   "filename": "giga_SL_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 4600344,
+   "filename": "giga_SL_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 17586,
+   "filename": "giga_SL_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 948618,
+   "filename": "giga_SL_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 17586,
+   "filename": "giga_SL_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 17586,
+   "filename": "giga_SL_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 17586,
+   "filename": "giga_SL_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 17586,
+   "filename": "giga_SL_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 17586,
+   "filename": "giga_SL_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 103196,
+   "filename": "giga_SL_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 17586,
+   "filename": "giga_SL_september2026.parquet"
+  }
+ },
+ "sn": {
+  "november_2026": {
+   "bytes": 4136804,
+   "filename": "giga_SN_november2026.parquet"
+  },
+  "october_2026": {
+   "bytes": 8196418,
+   "filename": "giga_SN_october2026.parquet"
+  }
+ },
+ "tc": {
+  "april_2026": {
+   "bytes": 17586,
+   "filename": "giga_TC_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 213823,
+   "filename": "giga_TC_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 3166271,
+   "filename": "giga_TC_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 824027,
+   "filename": "giga_TC_december2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 1910246,
+   "filename": "giga_TC_february2026.parquet"
+  },
+  "january_2026": {
+   "bytes": 461759,
+   "filename": "giga_TC_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 1860263,
+   "filename": "giga_TC_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 17586,
+   "filename": "giga_TC_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 10959224,
+   "filename": "giga_TC_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 17586,
+   "filename": "giga_TC_june2026.parquet"
+  },
+  "march_2026": {
+   "bytes": 3117738,
+   "filename": "giga_TC_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 4300695,
+   "filename": "giga_TC_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 83490,
+   "filename": "giga_TC_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 45343,
+   "filename": "giga_TC_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 4756600,
+   "filename": "giga_TC_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 290794,
+   "filename": "giga_TC_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 8115758,
+   "filename": "giga_TC_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 17586,
+   "filename": "giga_TC_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 7310293,
+   "filename": "giga_TC_september2026.parquet"
+  }
+ },
+ "tt": {
+  "april_2025": {
+   "bytes": 3762425,
+   "filename": "giga_TT_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 4027981,
+   "filename": "giga_TT_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 1856186,
+   "filename": "giga_TT_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 4537925,
+   "filename": "giga_TT_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 5974460,
+   "filename": "giga_TT_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 12007836,
+   "filename": "giga_TT_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 10366493,
+   "filename": "giga_TT_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 1168715,
+   "filename": "giga_TT_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 9327258,
+   "filename": "giga_TT_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 5178635,
+   "filename": "giga_TT_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 1392251,
+   "filename": "giga_TT_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 14877790,
+   "filename": "giga_TT_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 1424684,
+   "filename": "giga_TT_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 15127684,
+   "filename": "giga_TT_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 4137334,
+   "filename": "giga_TT_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 11639154,
+   "filename": "giga_TT_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 10313931,
+   "filename": "giga_TT_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 3053210,
+   "filename": "giga_TT_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 5156637,
+   "filename": "giga_TT_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 2131465,
+   "filename": "giga_TT_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 11515943,
+   "filename": "giga_TT_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 2118116,
+   "filename": "giga_TT_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 9727870,
+   "filename": "giga_TT_september2026.parquet"
+  }
+ },
+ "ug": {
+  "november_2026": {
+   "bytes": 3908520,
+   "filename": "giga_UG_november2026.parquet"
+  },
+  "october_2026": {
+   "bytes": 13597101,
+   "filename": "giga_UG_october2026.parquet"
+  },
+  "september_2026": {
+   "bytes": 1029787,
+   "filename": "giga_UG_september2026.parquet"
+  }
+ },
+ "uz": {
+  "april_2025": {
+   "bytes": 5853178,
+   "filename": "giga_UZ_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 274402521,
+   "filename": "giga_UZ_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 4221678,
+   "filename": "giga_UZ_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 111684772,
+   "filename": "giga_UZ_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 292755520,
+   "filename": "giga_UZ_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 20627203,
+   "filename": "giga_UZ_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 244074927,
+   "filename": "giga_UZ_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 3744083,
+   "filename": "giga_UZ_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 271313334,
+   "filename": "giga_UZ_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 7323449,
+   "filename": "giga_UZ_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 34807109,
+   "filename": "giga_UZ_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 23762591,
+   "filename": "giga_UZ_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 7802843,
+   "filename": "giga_UZ_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 20835542,
+   "filename": "giga_UZ_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 244945234,
+   "filename": "giga_UZ_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 17711964,
+   "filename": "giga_UZ_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 192338234,
+   "filename": "giga_UZ_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 72618701,
+   "filename": "giga_UZ_november2025.parquet"
+  },
+  "october_2025": {
+   "bytes": 5283124,
+   "filename": "giga_UZ_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 120162662,
+   "filename": "giga_UZ_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 8797833,
+   "filename": "giga_UZ_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 128367435,
+   "filename": "giga_UZ_september2026.parquet"
+  }
+ },
+ "vc": {
+  "april_2025": {
+   "bytes": 738652,
+   "filename": "giga_VC_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 2506113,
+   "filename": "giga_VC_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 17586,
+   "filename": "giga_VC_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 1027592,
+   "filename": "giga_VC_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 943962,
+   "filename": "giga_VC_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 5913451,
+   "filename": "giga_VC_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 1903355,
+   "filename": "giga_VC_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 481575,
+   "filename": "giga_VC_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 1514313,
+   "filename": "giga_VC_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 503121,
+   "filename": "giga_VC_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 275569,
+   "filename": "giga_VC_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 4729219,
+   "filename": "giga_VC_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 1232289,
+   "filename": "giga_VC_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 5202119,
+   "filename": "giga_VC_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 2893657,
+   "filename": "giga_VC_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 5836586,
+   "filename": "giga_VC_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 7088862,
+   "filename": "giga_VC_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 538715,
+   "filename": "giga_VC_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 4877581,
+   "filename": "giga_VC_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 806474,
+   "filename": "giga_VC_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 6947813,
+   "filename": "giga_VC_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 604098,
+   "filename": "giga_VC_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 6127059,
+   "filename": "giga_VC_september2026.parquet"
+  }
+ },
+ "za": {
+  "april_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZA_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 18576692,
+   "filename": "giga_ZA_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZA_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 23305140,
+   "filename": "giga_ZA_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 13424226,
+   "filename": "giga_ZA_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZA_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 16256434,
+   "filename": "giga_ZA_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZA_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 13897621,
+   "filename": "giga_ZA_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZA_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 8218986,
+   "filename": "giga_ZA_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZA_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 1974548,
+   "filename": "giga_ZA_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZA_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 20969674,
+   "filename": "giga_ZA_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZA_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 48097605,
+   "filename": "giga_ZA_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 5458687,
+   "filename": "giga_ZA_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 14677363,
+   "filename": "giga_ZA_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 5958932,
+   "filename": "giga_ZA_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 46662413,
+   "filename": "giga_ZA_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 3637795,
+   "filename": "giga_ZA_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 51022011,
+   "filename": "giga_ZA_september2026.parquet"
+  }
+ },
+ "zm": {
+  "april_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZM_april2025.parquet"
+  },
+  "april_2026": {
+   "bytes": 3535519,
+   "filename": "giga_ZM_april2026.parquet"
+  },
+  "august_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZM_august2025.parquet"
+  },
+  "august_2026": {
+   "bytes": 6688768,
+   "filename": "giga_ZM_august2026.parquet"
+  },
+  "december_2025": {
+   "bytes": 3537639,
+   "filename": "giga_ZM_december2025.parquet"
+  },
+  "february_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZM_february2025.parquet"
+  },
+  "february_2026": {
+   "bytes": 7995389,
+   "filename": "giga_ZM_february2026.parquet"
+  },
+  "january_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZM_january2025.parquet"
+  },
+  "january_2026": {
+   "bytes": 13654840,
+   "filename": "giga_ZM_january2026.parquet"
+  },
+  "july_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZM_july2025.parquet"
+  },
+  "july_2026": {
+   "bytes": 1357619,
+   "filename": "giga_ZM_july2026.parquet"
+  },
+  "june_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZM_june2025.parquet"
+  },
+  "june_2026": {
+   "bytes": 2296961,
+   "filename": "giga_ZM_june2026.parquet"
+  },
+  "march_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZM_march2025.parquet"
+  },
+  "march_2026": {
+   "bytes": 5693854,
+   "filename": "giga_ZM_march2026.parquet"
+  },
+  "may_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZM_may2025.parquet"
+  },
+  "may_2026": {
+   "bytes": 14013707,
+   "filename": "giga_ZM_may2026.parquet"
+  },
+  "november_2025": {
+   "bytes": 779816,
+   "filename": "giga_ZM_november2025.parquet"
+  },
+  "november_2026": {
+   "bytes": 4967452,
+   "filename": "giga_ZM_november2026.parquet"
+  },
+  "october_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZM_october2025.parquet"
+  },
+  "october_2026": {
+   "bytes": 14262385,
+   "filename": "giga_ZM_october2026.parquet"
+  },
+  "september_2025": {
+   "bytes": 17586,
+   "filename": "giga_ZM_september2025.parquet"
+  },
+  "september_2026": {
+   "bytes": 12906504,
+   "filename": "giga_ZM_september2026.parquet"
+  }
+ }
+}

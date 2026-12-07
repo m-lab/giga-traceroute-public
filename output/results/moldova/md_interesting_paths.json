@@ -1,0 +1,4028 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (5,867 km, AS8926 \u2192 sof01)",
+      "id": "ndt-8bscf_1768418013_0000000000102EBF",
+      "date": "2026-02-01",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 75.264,
+      "ndt_throughput_mbps": 85.98764635604302,
+      "ndt_loss_rate": 0.030413195455916395,
+      "distance_km": 5866.906845309309,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.165",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 48.434,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "141.136.108.170",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 47.515,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "141.136.108.170",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 64.331,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "62.140.239.20",
+          "asn": 28917,
+          "org": "FIORD",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 58.052,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "80.77.167.153",
+          "asn": 28917,
+          "org": "FIORD",
+          "ixp": "",
+          "country": "PL",
+          "city": "Warsaw",
+          "rtt": 71.166,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "80.77.167.218",
+          "asn": 28917,
+          "org": "FIORD",
+          "ixp": "",
+          "country": "UA",
+          "city": "Kiev",
+          "rtt": 60.888,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "62.140.255.59",
+          "asn": 28917,
+          "org": "FIORD",
+          "ixp": "",
+          "country": "UA",
+          "city": "Kyiv",
+          "rtt": 61.824,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 82.752,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "89.37.104.67",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 73.679,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "93.116.254.49",
+          "asn": 41221,
+          "org": "Moldtelecom SA",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 82.501,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "93.116.254.50",
+          "asn": 41221,
+          "org": "Moldtelecom SA",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 82.501,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        28917,
+        8926,
+        41221
+      ],
+      "country_path": [
+        "BG",
+        "SE",
+        "RU",
+        "PL",
+        "UA",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (49.6%, AS31252 \u2192 sof02)",
+      "id": "ndt-6k5wn_1770536827_000000000012D8EC",
+      "date": "2026-02-24",
+      "src_asn": 31252,
+      "src_asn_name": "StarNet Solutii SRL",
+      "dst_site": "sof02",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 1299,
+      "reached_dst": true,
+      "ndt_rtt_ms": 53.948,
+      "ndt_throughput_mbps": 0.03138764125722098,
+      "ndt_loss_rate": 0.4962815234173958,
+      "distance_km": 2303.9220527781513,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "209.170.79.11",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "209.170.79.1",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 15.666,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "62.115.136.122",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 30.371,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "62.115.114.111",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 30.972,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "62.115.155.55",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 42.186,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "37.233.0.202",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 53.416,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "37.233.0.203",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 48.621,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "95.65.98.1",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Cahul",
+          "rtt": 52.236,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "95.65.99.84",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Cahul",
+          "rtt": 52.236,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        1299,
+        31252
+      ],
+      "country_path": [
+        "BG",
+        "AT",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,226 ms, AS31252 \u2192 sof02)",
+      "id": "ndt-twdxr_1770445327_000000000003AE7C",
+      "date": "2026-02-12",
+      "src_asn": 31252,
+      "src_asn_name": "StarNet Solutii SRL",
+      "dst_site": "sof02",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 1299,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3226.413,
+      "ndt_throughput_mbps": 0.028477377643125187,
+      "ndt_loss_rate": 0.0190809968847352,
+      "distance_km": 2038.0944796713407,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "209.170.79.24",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "209.170.79.1",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 17.03,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "62.115.123.36",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 35.054,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "62.115.114.113",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 33.114,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "62.115.155.55",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 42.781,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        1299
+      ],
+      "country_path": [
+        "BG",
+        "AT",
+        "RO"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (873 Mbps, AS8926 \u2192 sof01)",
+      "id": "ndt-98rdb_1768319089_0000000000193CED",
+      "date": "2026-02-09",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 17.101,
+      "ndt_throughput_mbps": 872.907699250788,
+      "ndt_loss_rate": 0.01760643579421099,
+      "distance_km": 665.4178929971198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.152",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 9.062,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 15.951,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 41.061,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 41.052,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 16.287,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "89.37.104.101",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 16.249,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "86.106.213.18",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 27.738,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "188.237.200.64",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 27.738,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (14.9 ms, AS8926 \u2192 sof01)",
+      "id": "ndt-8bscf_1768418013_00000000001AC741",
+      "date": "2026-02-09",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 14.913,
+      "ndt_throughput_mbps": 291.14504452207706,
+      "ndt_loss_rate": 0.09203711201145781,
+      "distance_km": 665.4178929971198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.165",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 9.146,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 16.115,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 16.208,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 16.475,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 15.669,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "89.37.104.101",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 40.23,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "86.106.213.18",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 38.247,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "188.237.200.64",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chisinau",
+          "rtt": 38.247,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (15,942 km, AS8926 \u2192 sof02)",
+      "id": "ndt-6k5wn_1772209505_00000000001E232A",
+      "date": "2026-03-25",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof02",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 1299,
+      "reached_dst": true,
+      "ndt_rtt_ms": 145.016,
+      "ndt_throughput_mbps": 64.8540932294001,
+      "ndt_loss_rate": 0.13020021986597802,
+      "distance_km": 15942.090945979133,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "209.170.79.11",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "209.170.79.1",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 15.636,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "62.115.136.122",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 25.924,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "62.115.137.202",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 35.012,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "62.115.123.13",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 41.174,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "62.115.135.24",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 109.334,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "62.115.139.244",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 118.701,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "62.115.137.143",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "CA",
+          "city": "Montr\u00e9al",
+          "rtt": 116.211,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "62.115.140.81",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "CA",
+          "city": "Montr\u00e9al",
+          "rtt": 116.611,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "154.54.45.114",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "CA",
+          "city": "Montr\u00e9al",
+          "rtt": 116.034,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "154.54.10.178",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "CA",
+          "city": "Montr\u00e9al",
+          "rtt": 145.247,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "141.136.108.170",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 126.937,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "46.33.68.198",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 134.025,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "80.77.167.158",
+          "asn": 28917,
+          "org": "FIORD",
+          "ixp": "",
+          "country": "LT",
+          "city": "Riga",
+          "rtt": 149.023,
+          "change": "as"
+        },
+        {
+          "ttl": 17,
+          "ip": "80.77.167.221",
+          "asn": 28917,
+          "org": "FIORD",
+          "ixp": "",
+          "country": "LT",
+          "city": "Kiev",
+          "rtt": 144.953,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "62.140.255.59",
+          "asn": 28917,
+          "org": "FIORD",
+          "ixp": "",
+          "country": "UA",
+          "city": "Kiev",
+          "rtt": 162.548,
+          "change": "country"
+        },
+        {
+          "ttl": 19,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 143.969,
+          "change": "as"
+        },
+        {
+          "ttl": 20,
+          "ip": "89.37.104.101",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 145.058,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "86.106.213.18",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 142.194,
+          "change": ""
+        },
+        {
+          "ttl": 22,
+          "ip": "93.116.226.64",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 142.194,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        1299,
+        174,
+        3257,
+        28917,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "AT",
+        "DE",
+        "FR",
+        "GB",
+        "US",
+        "CA",
+        "SE",
+        "LT",
+        "UA",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (49.6%, AS31252 \u2192 sof02)",
+      "id": "ndt-6k5wn_1770536827_000000000012D8EC",
+      "date": "2026-03-03",
+      "src_asn": 31252,
+      "src_asn_name": "StarNet Solutii SRL",
+      "dst_site": "sof02",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 1299,
+      "reached_dst": true,
+      "ndt_rtt_ms": 53.948,
+      "ndt_throughput_mbps": 0.03138764125722098,
+      "ndt_loss_rate": 0.4962815234173958,
+      "distance_km": 2303.9220527781513,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "209.170.79.11",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "209.170.79.1",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 15.666,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "62.115.136.122",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 30.371,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "62.115.114.111",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 30.972,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "62.115.155.55",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 42.186,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "37.233.0.202",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 53.416,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "37.233.0.203",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 48.621,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "95.65.98.1",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Cahul",
+          "rtt": 52.236,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "95.65.99.84",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Cahul",
+          "rtt": 52.236,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        1299,
+        31252
+      ],
+      "country_path": [
+        "BG",
+        "AT",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (1,052 ms, AS8926 \u2192 sof02)",
+      "id": "ndt-frbtp_1772235693_00000000000E2C06",
+      "date": "2026-03-13",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof02",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 1299,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1051.924,
+      "ndt_throughput_mbps": 0.1446052774782084,
+      "ndt_loss_rate": 0.0032570379635796553,
+      "distance_km": 665.4178929971198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "209.170.79.24",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "209.170.79.1",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 20.163,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 26.985,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 31.536,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 37.458,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.247",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 29.056,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "212.0.199.15",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 28.958,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "86.106.213.16",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 26.709,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "109.185.175.74",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 26.709,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        1299,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (822 Mbps, AS8926 \u2192 sof01)",
+      "id": "ndt-qmzh6_1772181243_000000000003A811",
+      "date": "2026-03-07",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 16.036,
+      "ndt_throughput_mbps": 821.6213077605648,
+      "ndt_loss_rate": 0.039671011501258305,
+      "distance_km": 665.4178929971198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.152",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 9.114,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 15.984,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 37.73,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 37.778,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 16.353,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "89.37.104.101",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 16.348,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "86.106.213.18",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.697,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "188.237.200.64",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.697,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (14.9 ms, AS8926 \u2192 sof01)",
+      "id": "ndt-qmzh6_1772181243_00000000000EECBD",
+      "date": "2026-03-14",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 14.95,
+      "ndt_throughput_mbps": 354.36349131207896,
+      "ndt_loss_rate": 0.16871398637061627,
+      "distance_km": 653.2690097107919,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.152",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 15.867,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 37.833,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 37.711,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 16.455,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "89.37.104.101",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 16.245,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "86.106.213.18",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.754,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "188.237.200.64",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.754,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (15,942 km, AS8926 \u2192 sof02)",
+      "id": "ndt-6k5wn_1772209505_00000000001E232A",
+      "date": "2026-04-01",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof02",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 1299,
+      "reached_dst": true,
+      "ndt_rtt_ms": 145.016,
+      "ndt_throughput_mbps": 64.8540932294001,
+      "ndt_loss_rate": 0.13020021986597802,
+      "distance_km": 15942.090945979133,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "209.170.79.11",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "209.170.79.1",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 15.636,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "62.115.136.122",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 25.924,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "62.115.137.202",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 35.012,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "62.115.123.13",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 41.174,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "62.115.135.24",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 109.334,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "62.115.139.244",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 118.701,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "62.115.137.143",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "CA",
+          "city": "Montr\u00e9al",
+          "rtt": 116.211,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "62.115.140.81",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "CA",
+          "city": "Montr\u00e9al",
+          "rtt": 116.611,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "154.54.45.114",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "CA",
+          "city": "Montr\u00e9al",
+          "rtt": 116.034,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "154.54.10.178",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "CA",
+          "city": "Montr\u00e9al",
+          "rtt": 145.247,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "141.136.108.170",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 126.937,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "46.33.68.198",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "SE",
+          "city": "Stockholm",
+          "rtt": 134.025,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "80.77.167.158",
+          "asn": 28917,
+          "org": "FIORD",
+          "ixp": "",
+          "country": "LV",
+          "city": "Riga",
+          "rtt": 149.023,
+          "change": "as"
+        },
+        {
+          "ttl": 17,
+          "ip": "80.77.167.221",
+          "asn": 28917,
+          "org": "FIORD",
+          "ixp": "",
+          "country": "PL",
+          "city": "Kiev",
+          "rtt": 144.953,
+          "change": "country"
+        },
+        {
+          "ttl": 18,
+          "ip": "62.140.255.59",
+          "asn": 28917,
+          "org": "FIORD",
+          "ixp": "",
+          "country": "UA",
+          "city": "Kiev",
+          "rtt": 162.548,
+          "change": "country"
+        },
+        {
+          "ttl": 19,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 143.969,
+          "change": "as"
+        },
+        {
+          "ttl": 20,
+          "ip": "89.37.104.101",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 145.058,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "86.106.213.18",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 142.194,
+          "change": ""
+        },
+        {
+          "ttl": 22,
+          "ip": "93.116.226.64",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 142.194,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        1299,
+        174,
+        3257,
+        28917,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "AT",
+        "DE",
+        "FR",
+        "GB",
+        "US",
+        "CA",
+        "SE",
+        "LV",
+        "PL",
+        "UA",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (55.6%, AS8926 \u2192 sof02)",
+      "id": "ndt-tjrvf_1772246065_000000000030CAC9",
+      "date": "2026-04-13",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof02",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 1299,
+      "reached_dst": true,
+      "ndt_rtt_ms": 210.892,
+      "ndt_throughput_mbps": 0.41088136589288754,
+      "ndt_loss_rate": 0.5560406272273699,
+      "distance_km": 690.9481612695869,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "209.170.79.37",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "209.170.79.1",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 21.617,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 30.24,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 28.242,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 28.132,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 26.72,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "89.37.104.99",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 31.435,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "92.115.113.207",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 31.435,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        1299,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (1,583 ms, AS31252 \u2192 beg01)",
+      "id": "ndt-pkgsk_1772193697_00000000003DAA65",
+      "date": "2026-04-28",
+      "src_asn": 31252,
+      "src_asn_name": "StarNet Solutii SRL",
+      "dst_site": "beg01",
+      "dst_city": "Belgrade",
+      "dst_country": "RS",
+      "dst_asn": 13004,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1583.009,
+      "ndt_throughput_mbps": 0.01784911113440229,
+      "ndt_loss_rate": 0.01829552879678895,
+      "distance_km": 1000.7407344823221,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "188.120.127.24",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "188.120.127.1",
+          "asn": 13004,
+          "org": "Serbian Open eXchange",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 4.021,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "185.1.27.6",
+          "asn": 54994,
+          "org": "meteversecloud",
+          "ixp": "SOX_Serbia",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 30.746,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "37.233.0.70",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.846,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "37.233.0.69",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 29.356,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "37.233.1.120",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 31.967,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "37.233.0.95",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 31.898,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "178.168.7.182",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "B\u0103l\u021bi",
+          "rtt": 31.898,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        13004,
+        54994,
+        31252
+      ],
+      "country_path": [
+        "RS",
+        "MD"
+      ],
+      "ixps": [
+        "SOX_Serbia"
+      ]
+    },
+    {
+      "reason": "Highest throughput (848 Mbps, AS8926 \u2192 sof01)",
+      "id": "ndt-546g6_1772306003_00000000002D8B2D",
+      "date": "2026-04-12",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 16.963,
+      "ndt_throughput_mbps": 848.1947852992311,
+      "ndt_loss_rate": 0.025631872653057646,
+      "distance_km": 665.4178929971198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.139",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 9.213,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 16.016,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 15.18,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 16.289,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 29.513,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "89.37.104.101",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 38.53,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "86.106.213.18",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 38.231,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "188.237.200.64",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 38.231,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (14.5 ms, AS8926 \u2192 sof01)",
+      "id": "ndt-q4279_1772306003_00000000004A54CE",
+      "date": "2026-04-30",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 14.547,
+      "ndt_throughput_mbps": 190.15969403351556,
+      "ndt_loss_rate": 0.13360570875860633,
+      "distance_km": 665.4178929971198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.139",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 8.681,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 15.719,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 14.557,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 36.17,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.247",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 16.85,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "212.0.199.15",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.798,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "86.106.213.16",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 29.229,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "109.185.175.74",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 29.229,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (17,836 km, AS31252 \u2192 sof01)",
+      "id": "ndt-q4279_1777648119_0000000000156B8E",
+      "date": "2026-05-28",
+      "src_asn": 31252,
+      "src_asn_name": "StarNet Solutii SRL",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 403.693,
+      "ndt_throughput_mbps": 0.19224711299748704,
+      "ndt_loss_rate": 0.22956461551772203,
+      "distance_km": 17828.05458343877,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.139",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 112.263,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.149.130.46",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 112.415,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "208.116.218.115",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 122.211,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.103.180.51",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 122.317,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "94.103.180.20",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 122.288,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "94.103.180.20",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 122.288,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "94.103.180.19",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 122.224,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "94.103.180.19",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 122.224,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "94.103.180.75",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 122.243,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "94.103.180.54",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 122.291,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "94.103.180.54",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 122.291,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "94.103.180.55",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 122.206,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "94.103.180.55",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 122.206,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "94.103.180.32",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 122.254,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "94.103.180.32",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 122.254,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "94.103.180.44",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "HU",
+          "city": "Passau",
+          "rtt": 122.251,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "94.103.180.44",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "HU",
+          "city": "Passau",
+          "rtt": 122.251,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "94.103.180.79",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 122.208,
+          "change": "country"
+        },
+        {
+          "ttl": 14,
+          "ip": "94.103.180.77",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 122.333,
+          "change": "country"
+        },
+        {
+          "ttl": 15,
+          "ip": "5.183.211.179",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 150.708,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "37.233.0.202",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 150.72,
+          "change": "as"
+        },
+        {
+          "ttl": 17,
+          "ip": "37.233.0.203",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 154.64,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "95.65.98.1",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 398.895,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "95.65.99.98",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Cahul",
+          "rtt": 398.895,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        5405,
+        31252
+      ],
+      "country_path": [
+        "BG",
+        "US",
+        "GB",
+        "DE",
+        "AT",
+        "HU",
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (42.7%, AS8926 \u2192 sof02)",
+      "id": "ndt-bvxsc_1772209505_00000000004833E7",
+      "date": "2026-05-02",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof02",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 1299,
+      "reached_dst": true,
+      "ndt_rtt_ms": 38.578,
+      "ndt_throughput_mbps": 1.5374431112949938,
+      "ndt_loss_rate": 0.42711904900270553,
+      "distance_km": 665.4178929971198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "209.170.79.11",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "209.170.79.1",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 19.701,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 29.244,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.877,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 29.167,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 26.053,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "89.37.104.67",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.393,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "93.116.237.110",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.393,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        1299,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (2,325 ms, AS31252 \u2192 sof01)",
+      "id": "ndt-q2sdb_1777584709_00000000000C0758",
+      "date": "2026-05-15",
+      "src_asn": 31252,
+      "src_asn_name": "StarNet Solutii SRL",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": false,
+      "ndt_rtt_ms": 2325.483,
+      "ndt_throughput_mbps": 0.01452488814276529,
+      "ndt_loss_rate": 0.022689994532531437,
+      "distance_km": 720.0918072046868,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.152",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 8.69,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 15.602,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 36.856,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.99",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 42.503,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        174
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (860 Mbps, AS8926 \u2192 sof01)",
+      "id": "ndt-wc4n4_1777682613_00000000000FD333",
+      "date": "2026-05-21",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 15.639,
+      "ndt_throughput_mbps": 859.5906230838696,
+      "ndt_loss_rate": 0.043047384148880534,
+      "distance_km": 665.4178929971198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.165",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 8.508,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 15.563,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 15.669,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 20.798,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 16.995,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "89.37.104.101",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 46.465,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "86.106.213.18",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.302,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "188.237.200.64",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.302,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (14.5 ms, AS8926 \u2192 sof01)",
+      "id": "ndt-q2sdb_1777584709_000000000003C51D",
+      "date": "2026-05-04",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 14.526,
+      "ndt_throughput_mbps": 145.6126674353198,
+      "ndt_loss_rate": 0.15771997567735108,
+      "distance_km": 653.2690097107919,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.152",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 15.61,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 36.043,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.038,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.247",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 37.326,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "212.0.199.15",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 36.194,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "86.106.213.16",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 40.705,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "109.185.175.74",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 40.705,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (16,690 km, AS31252 \u2192 sof01)",
+      "id": "ndt-q2sdb_1777584709_00000000001CC930",
+      "date": "2026-06-02",
+      "src_asn": 31252,
+      "src_asn_name": "StarNet Solutii SRL",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 151.72,
+      "ndt_throughput_mbps": 59.39951264311908,
+      "ndt_loss_rate": 0.13877948291662012,
+      "distance_km": 16609.625205666358,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.152",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 112.244,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.149.130.46",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 112.459,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "208.116.218.115",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 119.897,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.103.180.51",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 119.838,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "94.103.180.20",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 119.779,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "94.103.180.20",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 119.779,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "94.103.180.19",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 119.812,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "94.103.180.19",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 119.812,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "94.103.180.75",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 119.838,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "94.103.180.66",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 119.758,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "94.103.180.66",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 119.758,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "94.103.180.30",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 119.776,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "94.103.180.30",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 119.776,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "94.103.180.77",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 119.889,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "5.183.211.179",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 148.702,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "37.233.0.21",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 159.902,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "37.233.0.20",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 150.471,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "87.248.168.253",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 152.16,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "87.248.168.109",
+          "asn": 31252,
+          "org": "StarNet Moldova",
+          "ixp": "",
+          "country": "MD",
+          "city": "B\u0103l\u021bi",
+          "rtt": 152.16,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        5405,
+        31252
+      ],
+      "country_path": [
+        "BG",
+        "US",
+        "GB",
+        "DE",
+        "AT",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (40.0%, AS31252 \u2192 sof01)",
+      "id": "ndt-q4279_1777648119_00000000001D4DE1",
+      "date": "2026-06-02",
+      "src_asn": 31252,
+      "src_asn_name": "StarNet Solutii SRL",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": false,
+      "ndt_rtt_ms": 152.099,
+      "ndt_throughput_mbps": 11.653225906261216,
+      "ndt_loss_rate": 0.39975248073068903,
+      "distance_km": 16467.618359878157,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.139",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 112.232,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.149.130.46",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 112.489,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "208.116.218.115",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 119.825,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.103.180.51",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 119.852,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "94.103.180.20",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 119.869,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "94.103.180.20",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 119.869,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "94.103.180.19",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 119.89,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "94.103.180.19",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 119.89,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "94.103.180.75",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 119.848,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "94.103.180.66",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 119.812,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "94.103.180.66",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 119.812,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "94.103.180.30",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 119.852,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "94.103.180.30",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "AT",
+          "city": "Vienna",
+          "rtt": 119.852,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "94.103.180.77",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 120.037,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "5.183.211.179",
+          "asn": 5405,
+          "org": "Inter.link",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 152.128,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        5405
+      ],
+      "country_path": [
+        "BG",
+        "US",
+        "GB",
+        "DE",
+        "AT",
+        "RO"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (646 ms, AS48480 \u2192 sof02)",
+      "id": "ndt-mklf2_1777675387_000000000027012B",
+      "date": "2026-06-11",
+      "src_asn": 48480,
+      "src_asn_name": "S.C. AltNet C.C. S.R.L.",
+      "dst_site": "sof02",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 1299,
+      "reached_dst": true,
+      "ndt_rtt_ms": 646.068,
+      "ndt_throughput_mbps": 0.02565125201114543,
+      "ndt_loss_rate": 0.012897843942505134,
+      "distance_km": 674.7445099941169,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "209.170.79.37",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "209.170.79.1",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 21.098,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 26.624,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 29.885,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.10",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 29.343,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "193.107.99.155",
+          "asn": 48480,
+          "org": "AltNet",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 29.343,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        1299,
+        174,
+        48480
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (855 Mbps, AS8926 \u2192 sof01)",
+      "id": "ndt-q4279_1777648119_0000000000222E60",
+      "date": "2026-06-05",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 15.631,
+      "ndt_throughput_mbps": 854.9363067380423,
+      "ndt_loss_rate": 0.0329329218930118,
+      "distance_km": 665.4178929971198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.139",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 8.415,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 15.713,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 14.578,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 15.835,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.229",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 37.916,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "89.37.104.101",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 37.858,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "86.106.213.18",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.814,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "188.237.200.64",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 27.814,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (14.9 ms, AS8926 \u2192 sof01)",
+      "id": "ndt-wc4n4_1777682613_0000000000222FA6",
+      "date": "2026-06-08",
+      "src_asn": 8926,
+      "src_asn_name": "Moldtelecom SA",
+      "dst_site": "sof01",
+      "dst_city": "Sofia",
+      "dst_country": "BG",
+      "dst_asn": 3257,
+      "reached_dst": true,
+      "ndt_rtt_ms": 14.924,
+      "ndt_throughput_mbps": 92.68118830335071,
+      "ndt_loss_rate": 0.002537527507932539,
+      "distance_km": 665.4178929971198,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "212.221.42.165",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "212.221.42.129",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "BG",
+          "city": "Sofia",
+          "rtt": 8.97,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "130.117.48.182",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "RO",
+          "city": "Bucharest",
+          "rtt": 15.868,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "154.54.56.61",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 32.578,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.14.58.18",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 32.814,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "212.0.200.247",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 36.903,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "212.0.199.131",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 37.099,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "188.237.77.87",
+          "asn": 8926,
+          "org": "Moldtelecom",
+          "ixp": "",
+          "country": "MD",
+          "city": "Chi\u0219in\u0103u",
+          "rtt": 37.099,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        3257,
+        174,
+        8926
+      ],
+      "country_path": [
+        "BG",
+        "RO",
+        "MD"
+      ],
+      "ixps": []
+    }
+  ]
+}

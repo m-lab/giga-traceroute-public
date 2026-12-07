@@ -1,0 +1,2388 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (20,087 km, AS206283 \u2192 jnb01)",
+      "id": "ndt-jjdg8_1769738261_000000000001C4E6",
+      "date": "2026-02-06",
+      "src_asn": 206283,
+      "src_asn_name": "STAR SATELLITE COMMUNICATIONS COMPANY PJSC",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 192.89,
+      "ndt_throughput_mbps": 9.674108336167926,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 20087.362291425816,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.994,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.727,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mtunzini",
+          "rtt": 171.638,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.1.208",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 171.957,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "149.11.39.1",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 172.026,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.39.185",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 172.013,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "130.117.14.102",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 171.927,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "62.115.120.226",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 179.04,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "80.91.252.43",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "SE",
+          "city": "Malm\u00f6",
+          "rtt": 181.9,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "62.115.123.76",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt am Main",
+          "rtt": 184.936,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "62.115.132.209",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt am Main",
+          "rtt": 182.67,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        174,
+        1299
+      ],
+      "country_path": [
+        "ZA",
+        "NL",
+        "SE",
+        "DE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (54.9%, AS328471 \u2192 cpt01)",
+      "id": "ndt-r8rmf_1770449657_00000000000012F0",
+      "date": "2026-02-08",
+      "src_asn": 328471,
+      "src_asn_name": "",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 15.0,
+      "ndt_throughput_mbps": 0.05787049383747271,
+      "ndt_loss_rate": 0.5491590251556907,
+      "distance_km": 695.7508474422591,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.88",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 3.521,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.20",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.608,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.109",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.728,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.223.22.67",
+          "asn": 328471,
+          "org": "HERO TELECOMS",
+          "ixp": "CINX",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.943,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        328471
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "CINX"
+      ]
+    },
+    {
+      "reason": "Highest RTT (3,879 ms, AS37457 \u2192 jnb01)",
+      "id": "ndt-jjdg8_1770360208_000000000003C319",
+      "date": "2026-02-11",
+      "src_asn": 37457,
+      "src_asn_name": "Telkom SA Ltd.",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 3878.708,
+      "ndt_throughput_mbps": 0.02201402642694436,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 523.2807617218233,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 13.24,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.729,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.552,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.241",
+          "asn": 37457,
+          "org": "Telkom Internet",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.955,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "105.187.249.106",
+          "asn": 37457,
+          "org": "Telkom Internet",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Durban",
+          "rtt": 9.386,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37457
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest throughput (914 Mbps, AS37130 \u2192 jnb01)",
+      "id": "ndt-jjdg8_1770360208_000000000001A22C",
+      "date": "2026-02-07",
+      "src_asn": 37130,
+      "src_asn_name": "SITA Pty LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 16.39,
+      "ndt_throughput_mbps": 914.3994553225773,
+      "ndt_loss_rate": 4.600727922402197e-05,
+      "distance_km": 2142.8172289573286,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.87,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 23.446,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.565,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.91",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 18.334,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.8 ms, AS29975 \u2192 cpt01)",
+      "id": "ndt-zqd6g_1770383178_0000000000154B04",
+      "date": "2026-02-26",
+      "src_asn": 29975,
+      "src_asn_name": "Vodacom",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 0.781,
+      "ndt_throughput_mbps": 146.20106311195647,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 52.697465987244534,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.75",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.573,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.20",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.589,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.113",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 5.216,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "196.223.22.73",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "CINX",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.626,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        36994
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "CINX"
+      ]
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (19,111 km, AS206283 \u2192 jnb01)",
+      "id": "ndt-7f9vl_1772271970_000000000023A410",
+      "date": "2026-03-31",
+      "src_asn": 206283,
+      "src_asn_name": "STAR SATELLITE COMMUNICATIONS COMPANY PJSC",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 203.496,
+      "ndt_throughput_mbps": 6.805801110802645,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 19110.594220369523,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 14.156,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.1.160",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Ulundi",
+          "rtt": 173.066,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.208",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "NL",
+          "city": "Haarlem",
+          "rtt": 173.614,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "149.11.39.1",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 173.966,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "130.117.1.9",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "NL",
+          "city": "Haarlem",
+          "rtt": 173.645,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "130.117.14.10",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "NL",
+          "city": "Haarlem",
+          "rtt": 173.594,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "62.115.138.250",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "NL",
+          "city": "Utrecht",
+          "rtt": 173.983,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "62.115.136.229",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 230.488,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        174,
+        1299
+      ],
+      "country_path": [
+        "ZA",
+        "NL"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (61.2%, AS37611 \u2192 jnb01)",
+      "id": "ndt-7f9vl_1772271970_00000000001F6D96",
+      "date": "2026-03-25",
+      "src_asn": 37611,
+      "src_asn_name": "Afrihost (Pty) Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 42.165,
+      "ndt_throughput_mbps": 0.04854881400999482,
+      "ndt_loss_rate": 0.6116897010982293,
+      "distance_km": 24.88245843547698,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.761,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 18.101,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.694,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,804 ms, AS37457 \u2192 cpt01)",
+      "id": "ndt-swlq7_1772289570_000000000018FE42",
+      "date": "2026-03-24",
+      "src_asn": 37457,
+      "src_asn_name": "Telkom SA Ltd.",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 3804.0,
+      "ndt_throughput_mbps": 0.021111741631272007,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 51.59283644720447,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.88",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.604,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.389,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.85",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.611,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.70.45",
+          "asn": 37457,
+          "org": "Telkom Internet",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.67,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        37457
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest throughput (936 Mbps, AS37611 \u2192 cpt01)",
+      "id": "ndt-5l74c_1772242962_000000000013EE04",
+      "date": "2026-03-18",
+      "src_asn": 37611,
+      "src_asn_name": "Afrihost (Pty) Ltd",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3.555,
+      "ndt_throughput_mbps": 936.4223655306937,
+      "ndt_loss_rate": 0.05633189954322302,
+      "distance_km": 50.83483056977714,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.101",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.533,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.571,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.91",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.489,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.8 ms, AS29975 \u2192 cpt01)",
+      "id": "ndt-zqd6g_1772278463_0000000000157B5E",
+      "date": "2026-03-19",
+      "src_asn": 29975,
+      "src_asn_name": "Vodacom",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 0.785,
+      "ndt_throughput_mbps": 102.73253826344398,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 51.69198963285519,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.75",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 13.208,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.20",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 6.065,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.113",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.318,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "196.223.22.73",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "CINX",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.44,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        36994
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "CINX"
+      ]
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (19,111 km, AS206283 \u2192 jnb01)",
+      "id": "ndt-7sk94_1772349563_000000000027093C",
+      "date": "2026-04-07",
+      "src_asn": 206283,
+      "src_asn_name": "STAR SATELLITE COMMUNICATIONS COMPANY PJSC",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 203.546,
+      "ndt_throughput_mbps": 1.7769005399128397,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 19110.594220369523,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 11.516,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.1.160",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Ulundi",
+          "rtt": 173.281,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.208",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "NL",
+          "city": "Haarlem",
+          "rtt": 173.648,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "149.11.39.1",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 174.335,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "154.54.39.185",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "NL",
+          "city": "Haarlem",
+          "rtt": 173.575,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "130.117.14.102",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "NL",
+          "city": "Haarlem",
+          "rtt": 173.563,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "62.115.142.212",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "NL",
+          "city": "Utrecht",
+          "rtt": 173.917,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "62.115.136.229",
+          "asn": 1299,
+          "org": "Arelion (Twelve99)",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 230.624,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        174,
+        1299
+      ],
+      "country_path": [
+        "ZA",
+        "NL"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (58.9%, AS12091 \u2192 mpm02)",
+      "id": "ndt-74vlv_1772324723_00000000003CC3E6",
+      "date": "2026-04-29",
+      "src_asn": 12091,
+      "src_asn_name": "MTN SA",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 57.9,
+      "ndt_throughput_mbps": 0.04243979262196931,
+      "ndt_loss_rate": 0.5887502360150363,
+      "distance_km": 978.5775846348997,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.203",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.089,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 10.421,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.62",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 34.197,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        16637
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,665 ms, AS37457 \u2192 cpt01)",
+      "id": "ndt-swlq7_1772289570_0000000000365982",
+      "date": "2026-04-22",
+      "src_asn": 37457,
+      "src_asn_name": "Telkom SA Ltd.",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4665.0,
+      "ndt_throughput_mbps": 0.018881622361544614,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 52.42990171261296,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.88",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 7.916,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.574,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.83",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.597,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.70.45",
+          "asn": 37457,
+          "org": "Telkom Internet",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.518,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        37457
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest throughput (671 Mbps, AS29975 \u2192 cpt01)",
+      "id": "ndt-zqd6g_1772278463_0000000000277C58",
+      "date": "2026-04-11",
+      "src_asn": 29975,
+      "src_asn_name": "Vodacom",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 1.496,
+      "ndt_throughput_mbps": 671.0583912453071,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 51.94454770804411,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.75",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.829,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.20",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.531,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.113",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.334,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (1.0 ms, AS29975 \u2192 cpt01)",
+      "id": "ndt-5l74c_1772242962_000000000027842D",
+      "date": "2026-04-10",
+      "src_asn": 29975,
+      "src_asn_name": "Vodacom",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 0.982,
+      "ndt_throughput_mbps": 42.13020613862024,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 52.262976302998084,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.101",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.827,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.20",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.683,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.113",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.794,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "196.223.22.73",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "CINX",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 2.017,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        36994
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "CINX"
+      ]
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (9,525 km, AS5713 \u2192 cpt01)",
+      "id": "ndt-cq5ww_1777626386_000000000011D80C",
+      "date": "2026-05-18",
+      "src_asn": 5713,
+      "src_asn_name": "Telkom SA Ltd.",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 488.002,
+      "ndt_throughput_mbps": 0.15375996754437932,
+      "ndt_loss_rate": 0.04634745242480049,
+      "distance_km": 9525.074220436063,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.88",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 2.844,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.334,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.49",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 2.466,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.10.140.181",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "MU",
+          "city": "Port Louis",
+          "rtt": 51.174,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.25.110.89",
+          "asn": 5713,
+          "org": "Telkom SA",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 53.11,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.25.36.70",
+          "asn": 5713,
+          "org": "Telkom SA",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 61.572,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "196.25.36.69",
+          "asn": 5713,
+          "org": "Telkom SA",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 114.773,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        5713
+      ],
+      "country_path": [
+        "ZA",
+        "MU",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (65.0%, AS12091 \u2192 mpm02)",
+      "id": "ndt-xdgvc_1777570697_00000000001B2CE8",
+      "date": "2026-05-26",
+      "src_asn": 12091,
+      "src_asn_name": "MTN SA",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 27.0,
+      "ndt_throughput_mbps": 0.0734745248151017,
+      "ndt_loss_rate": 0.6502964977230286,
+      "distance_km": 619.9627581372567,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.216",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 3.708,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 2.532,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,136 ms, AS37611 \u2192 cpt01)",
+      "id": "ndt-ck6xt_1777671141_00000000000C8C16",
+      "date": "2026-05-13",
+      "src_asn": 37611,
+      "src_asn_name": "Afrihost (Pty) Ltd",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3135.811,
+      "ndt_throughput_mbps": 0.030868815742294588,
+      "ndt_loss_rate": 0.006371911573472042,
+      "distance_km": 50.962406067791946,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.75",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.572,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.485,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.49",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.496,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (856 Mbps, AS37130 \u2192 jnb01)",
+      "id": "ndt-jdtst_1777709969_000000000015C9C5",
+      "date": "2026-05-22",
+      "src_asn": 37130,
+      "src_asn_name": "SITA Pty LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 16.376,
+      "ndt_throughput_mbps": 855.6802918779696,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 2180.1402733292234,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.862,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 26.59,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.362,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.83",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.945,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.8 ms, AS29975 \u2192 cpt01)",
+      "id": "ndt-ck6xt_1777671141_0000000000147F25",
+      "date": "2026-05-28",
+      "src_asn": 29975,
+      "src_asn_name": "Vodacom",
+      "dst_site": "cpt01",
+      "dst_city": "Cape Town",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 0.85,
+      "ndt_throughput_mbps": 52.500891978626925,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 52.697465987244534,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "154.114.19.75",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "154.114.19.65",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 8.539,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.64.20",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 0.421,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.64.109",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.192,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "196.223.22.73",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "CINX",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 1.304,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        36994
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "CINX"
+      ]
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (3,009 km, AS329045 \u2192 jnb02)",
+      "id": "ndt-virtual-2l2bs_1777770962_00000000002723AF",
+      "date": "2026-06-03",
+      "src_asn": 329045,
+      "src_asn_name": "",
+      "dst_site": "jnb02",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 149.492,
+      "ndt_throughput_mbps": 1.1479639989915786,
+      "ndt_loss_rate": 0.03662520728510677,
+      "distance_km": 3008.8175599038227,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.40.0.85",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "64.233.174.119",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 64746.509,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "64.233.174.119",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 61395.918,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "64.233.174.119",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 31.904,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "197.157.77.179",
+          "asn": 37271,
+          "org": "Workonline Communications",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 31.378,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "41.78.188.19",
+          "asn": 37271,
+          "org": "Workonline Communications",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Durban",
+          "rtt": 31.446,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "102.215.248.22",
+          "asn": 329045,
+          "org": "Ilitha Infrastructure (Pty) Ltd",
+          "ixp": "",
+          "country": "ZA",
+          "city": "East London",
+          "rtt": 31.446,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        15169,
+        37271,
+        329045
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (56.4%, AS16637 \u2192 jnb01)",
+      "id": "ndt-rzbbn_1777647476_000000000044A980",
+      "date": "2026-06-24",
+      "src_asn": 16637,
+      "src_asn_name": "MTN SA",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 95.274,
+      "ndt_throughput_mbps": 0.9119483906389404,
+      "ndt_loss_rate": 0.5643404004711425,
+      "distance_km": 75.06911643891007,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.79,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.101,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.267,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.62",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 3.293,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (763 ms, AS329089 \u2192 jnb01)",
+      "id": "ndt-jdtst_1777709969_00000000002D3067",
+      "date": "2026-06-10",
+      "src_asn": 329089,
+      "src_asn_name": "",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 762.57,
+      "ndt_throughput_mbps": 0.6292581066411347,
+      "ndt_loss_rate": 0.004882061406214655,
+      "distance_km": 1825.1811192341997,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.901,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.921,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 2.893,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.203",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 3.26,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.4.92.104",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 3.544,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "196.30.195.205",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 755.452,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "102.215.114.183",
+          "asn": 329089,
+          "org": "Boost Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Port Elizabeth",
+          "rtt": 755.452,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        2018,
+        16637,
+        329089
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest throughput (913 Mbps, AS37130 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1777747939_00000000002D2E78",
+      "date": "2026-06-10",
+      "src_asn": 37130,
+      "src_asn_name": "SITA Pty LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 16.395,
+      "ndt_throughput_mbps": 912.6015997427414,
+      "ndt_loss_rate": 0.00016872255343203417,
+      "distance_km": 2180.1402733292234,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.334,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 16.453,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 18.489,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.49",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 19.051,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (9.4 ms, AS12091 \u2192 jnb01)",
+      "id": "ndt-g6zth_1777747939_000000000039EE75",
+      "date": "2026-06-25",
+      "src_asn": 12091,
+      "src_asn_name": "MTN SA",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 9.446,
+      "ndt_throughput_mbps": 161.98427770474578,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 523.5445483271247,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.013,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.724,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 3.244,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.62",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.679,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.4.92.252",
+          "asn": 16637,
+          "org": "MTN South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Durban",
+          "rtt": 10.221,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        16637
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ]
+}

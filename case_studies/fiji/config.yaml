@@ -1,0 +1,209 @@
+# Fiji GIGA School Traceroute Analysis
+# ====================================
+
+country_code: "FJ"
+country_name: "Fiji"
+
+school_ip_lists:
+  - label: "all"
+    source: "bigquery"
+    iso3_code: "FJI"
+
+data_periods:
+  - label: "January 2025"
+    parquet: "output/cache/giga_FJ_january2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-01-01"
+    date_end: "2025-01-31"
+
+  - label: "February 2025"
+    parquet: "output/cache/giga_FJ_february2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-02-01"
+    date_end: "2025-02-28"
+
+  - label: "March 2025"
+    parquet: "output/cache/giga_FJ_march2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-03-01"
+    date_end: "2025-03-31"
+
+  - label: "April 2025"
+    parquet: "output/cache/giga_FJ_april2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-04-01"
+    date_end: "2025-04-30"
+
+  - label: "May 2025"
+    parquet: "output/cache/giga_FJ_may2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-05-01"
+    date_end: "2025-05-31"
+
+  - label: "June 2025"
+    parquet: "output/cache/giga_FJ_june2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-06-01"
+    date_end: "2025-06-30"
+
+  - label: "July 2025"
+    parquet: "output/cache/giga_FJ_july2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-07-01"
+    date_end: "2025-07-31"
+
+  - label: "August 2025"
+    parquet: "output/cache/giga_FJ_august2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-08-01"
+    date_end: "2025-08-31"
+
+  - label: "September 2025"
+    parquet: "output/cache/giga_FJ_september2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-09-01"
+    date_end: "2025-09-30"
+
+  - label: "October 2025"
+    parquet: "output/cache/giga_FJ_october2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-10-01"
+    date_end: "2025-10-31"
+
+  - label: "November 2025"
+    parquet: "output/cache/giga_FJ_2025-11.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-11-01"
+    date_end: "2025-11-30"
+
+  - label: "December 2025"
+    parquet: "output/cache/giga_FJ_december2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-12-01"
+    date_end: "2025-12-31"
+
+  - label: "January 2026"
+    parquet: "output/cache/giga_FJ_january2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-01-01"
+    date_end: "2026-01-31"
+
+  - label: "February 2026"
+    parquet: "output/cache/giga_FJ_february2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-02-01"
+    date_end: "2026-02-28"
+  - label: "March 2026"
+    parquet: "output/cache/giga_FJ_march2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-03-01"
+    date_end: "2026-03-31"
+  - label: "April 2026"
+    parquet: "output/cache/giga_FJ_april2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-04-01"
+    date_end: "2026-04-30"
+  - label: "May 2026"
+    parquet: "output/cache/giga_FJ_may2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-05-01"
+    date_end: "2026-05-31"
+  - label: "June 2026"
+    parquet: "output/cache/giga_FJ_june2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-06-01"
+    date_end: "2026-06-30"
+
+  - label: "July 2026"
+    parquet: "output/cache/giga_FJ_july2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-07-01"
+    date_end: "2026-07-31"
+
+  - label: "August 2026"
+    parquet: "output/cache/giga_FJ_august2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-08-01"
+    date_end: "2026-08-31"
+
+  - label: "September 2026"
+    parquet: "output/cache/giga_FJ_september2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-09-01"
+    date_end: "2026-09-30"
+
+  - label: "October 2026"
+    parquet: "output/cache/giga_FJ_october2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-10-01"
+    date_end: "2026-10-31"
+
+  - label: "November 2026"
+    parquet: "output/cache/giga_FJ_november2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-11-01"
+    date_end: "2026-11-30"
+servers:
+  local: []
+  international:
+    - site: "akl01"
+      city: "Auckland"
+    - site: "wlg02"
+      city: "Wellington"
+
+server_hosting_asns: [396982, 15169, 38022]
+
+map_viewport:
+  center_lat: -25
+  center_lon: 175
+  lat_range: [-50, 0]
+  lon_range: [150, 180]
+
+representative_paths:
+  - label: "Digicel Pacific -> Auckland"
+    dst_site: "akl01"
+    src_asn: 45355
+  - label: "Telecom Fiji -> Auckland"
+    dst_site: "akl01"
+    src_asn: 4638
+  - label: "Starlink -> Auckland"
+    dst_site: "akl01"
+    src_asn: 14593
+  - label: "Vodafone Fiji -> Auckland"
+    dst_site: "akl01"
+    src_asn: 38442
+
+asn_colors:
+  45355: "#4285F4"   # Digicel Pacific
+  4638: "#0F9D58"    # Telecom Fiji
+  14593: "#212121"   # Starlink
+  38442: "#FF6D01"   # Vodafone Fiji
+  38022: "#009688"   # New Zealand server ASN
+  15169: "#9E9E9E"   # Google
+  396982: "#9E9E9E"  # Google/M-Lab
+
+output_dir: "output/plots"
+results_dir: "output/results/fiji"

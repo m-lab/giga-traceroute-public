@@ -1,0 +1,4431 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (9,923 km, AS40945 \u2192 bog05)",
+      "id": "ndt-n7hwt_1770432325_0000000000164150",
+      "date": "2026-02-26",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 152.639,
+      "ndt_throughput_mbps": 10.140798014819397,
+      "ndt_loss_rate": 0.3786022092169888,
+      "distance_km": 9866.357698236632,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.88",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 62.121,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 113.541,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 63.716,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 63.716,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.29.67",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 66.999,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.29.67",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 66.999,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "64.125.23.49",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Orlando",
+          "rtt": 68.132,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "64.125.23.49",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Orlando",
+          "rtt": 68.132,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.23.50",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Orlando",
+          "rtt": 66.569,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.23.50",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Orlando",
+          "rtt": 66.569,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "64.125.22.140",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Tampa",
+          "rtt": 70.508,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "64.125.27.114",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Tampa",
+          "rtt": 75.353,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "64.125.27.114",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Tampa",
+          "rtt": 75.353,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.21.151",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Tallahassee",
+          "rtt": 97.012,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.21.151",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Tallahassee",
+          "rtt": 97.012,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "64.125.27.191",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New Orleans",
+          "rtt": 117.605,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "64.125.27.191",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New Orleans",
+          "rtt": 117.605,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "64.125.27.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 113.502,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 112.01,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 112.01,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 114.324,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 114.324,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 111.607,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 111.607,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 112.604,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 112.604,
+          "change": ""
+        },
+        {
+          "ttl": 22,
+          "ip": "64.125.36.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 112.633,
+          "change": ""
+        },
+        {
+          "ttl": 23,
+          "ip": "66.249.144.174",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 140.052,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        6762,
+        6461,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (184 ms, AS11139 \u2192 bog05)",
+      "id": "ndt-n7hwt_1770432325_0000000000163AC8",
+      "date": "2026-02-26",
+      "src_asn": 11139,
+      "src_asn_name": "Cable & Wireless Dominica",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": true,
+      "ndt_rtt_ms": 183.622,
+      "ndt_throughput_mbps": 59.770726479851454,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 5328.1933902854,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.88",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 62.01,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.221",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 84.455,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "89.221.41.93",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 185.523,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "190.242.166.53",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "CW",
+          "city": "Willemstad",
+          "rtt": 112.284,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "69.57.241.15",
+          "asn": 11139,
+          "org": "CWDOM",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 167.533,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "199.189.115.84",
+          "asn": 11139,
+          "org": "CWDOM",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 167.533,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        6762,
+        23520,
+        11139
+      ],
+      "country_path": [
+        "CO",
+        "US",
+        "CW",
+        "DM"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (202 Mbps, AS40945 \u2192 bog05)",
+      "id": "ndt-m5tfz_1770596280_00000000000D5A6A",
+      "date": "2026-02-24",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 110.434,
+      "ndt_throughput_mbps": 201.9273718538286,
+      "ndt_loss_rate": 0.003377316288675928,
+      "distance_km": 7792.969742841387,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.101",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 61.396,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 62.599,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "208.184.12.76",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 94.324,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "208.184.12.76",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 94.324,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 95.099,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 95.099,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 94.438,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 94.438,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 93.635,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 93.635,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 94.358,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 94.358,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.23.38",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Newark",
+          "rtt": 94.45,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "64.125.36.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 97.4,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "66.249.144.174",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 118.267,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        6762,
+        6461,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (101.3 ms, AS11139 \u2192 bog02)",
+      "id": "ndt-49kps_1770452801_0000000000105C7A",
+      "date": "2026-02-25",
+      "src_asn": 11139,
+      "src_asn_name": "Cable & Wireless Dominica",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": true,
+      "ndt_rtt_ms": 101.344,
+      "ndt_throughput_mbps": 65.04442372916799,
+      "ndt_loss_rate": 0.10380324959859515,
+      "distance_km": 5378.068559840484,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 52.789,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Medell\u00edn",
+          "rtt": 52.706,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "213.140.43.234",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 54.838,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.168.85",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 55.237,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "38.88.57.26",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 110.388,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "190.242.166.53",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "CW",
+          "city": "Willemstad",
+          "rtt": 109.968,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "69.57.241.15",
+          "asn": 11139,
+          "org": "CWDOM",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 100.708,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "199.189.115.187",
+          "asn": 11139,
+          "org": "CWDOM",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 100.708,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        174,
+        23520,
+        11139
+      ],
+      "country_path": [
+        "CO",
+        "US",
+        "CW",
+        "DM"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Typical path for AS40945 (SAT TELECOMMUNICATIONS LTD)",
+      "id": "ndt-c2l98_1770516964_000000000012507A",
+      "date": "2026-02-21",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": true,
+      "ndt_rtt_ms": 114.44,
+      "ndt_throughput_mbps": 51.14170457286088,
+      "ndt_loss_rate": 0.2109729007205618,
+      "distance_km": 4779.071486381451,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.229",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogot\u00e1",
+          "rtt": 56.491,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Medell\u00edn",
+          "rtt": 56.146,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.119.188",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 56.93,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 58.309,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.133.226",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 4648.737,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "89.149.133.226",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 123.399,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "199.127.196.146",
+          "asn": 40945,
+          "org": "Digicel Dominica",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 120.378,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        12956,
+        3257,
+        40945
+      ],
+      "country_path": [
+        "CO",
+        "US",
+        "DM"
+      ],
+      "ixps": []
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (9,668 km, AS40945 \u2192 bog05)",
+      "id": "ndt-5h57l_1770596280_000000000014419B",
+      "date": "2026-03-01",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 149.62,
+      "ndt_throughput_mbps": 134.26557047279834,
+      "ndt_loss_rate": 0.0001129901996032114,
+      "distance_km": 9667.594689547976,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.101",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 66.342,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 61.033,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 116.581,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 61.31,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.29.67",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 69.514,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "64.125.23.49",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Orlando",
+          "rtt": 65.95,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.23.50",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Orlando",
+          "rtt": 69.913,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "64.125.22.140",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Tampa",
+          "rtt": 69.787,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "64.125.27.114",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Tampa",
+          "rtt": 87.665,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.21.151",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Tallahassee",
+          "rtt": 108.409,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "64.125.27.191",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Metairie",
+          "rtt": 127.982,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "64.125.27.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 115.041,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 116.43,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 127.41,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "64.125.36.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 122.891,
+          "change": ""
+        },
+        {
+          "ttl": 22,
+          "ip": "66.249.144.174",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 161.827,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        6762,
+        6461,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (37.9%, AS40945 \u2192 bog05)",
+      "id": "ndt-n7hwt_1770432325_0000000000164150",
+      "date": "2026-03-01",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 152.639,
+      "ndt_throughput_mbps": 10.140798014819397,
+      "ndt_loss_rate": 0.3786022092169888,
+      "distance_km": 9667.594689547976,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.88",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 62.121,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 113.541,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 63.716,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.29.67",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 66.999,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "64.125.23.49",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Orlando",
+          "rtt": 68.132,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.23.50",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Orlando",
+          "rtt": 66.569,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "64.125.22.140",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Tampa",
+          "rtt": 70.508,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "64.125.27.114",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Tampa",
+          "rtt": 75.353,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.21.151",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Tallahassee",
+          "rtt": 97.012,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "64.125.27.191",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Metairie",
+          "rtt": 117.605,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "64.125.27.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 113.502,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 112.01,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 114.324,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 111.607,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 21,
+          "ip": "64.125.31.89",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Houston",
+          "rtt": 112.604,
+          "change": ""
+        },
+        {
+          "ttl": 22,
+          "ip": "64.125.36.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 112.633,
+          "change": ""
+        },
+        {
+          "ttl": 23,
+          "ip": "66.249.144.174",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 140.052,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        6762,
+        6461,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (258 ms, AS40945 \u2192 bog05)",
+      "id": "ndt-5hh8w_1772325929_000000000010FF09",
+      "date": "2026-03-16",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 258.479,
+      "ndt_throughput_mbps": 0.2832345498883254,
+      "ndt_loss_rate": 0.1531395456366943,
+      "distance_km": 7751.835644506662,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.75",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 60.942,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.115",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 99.482,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 96.923,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 96.051,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 93.983,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 92.873,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 91.941,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.31.147",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 97.475,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "64.125.36.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 95.208,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "66.249.144.174",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 117.857,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        6762,
+        6461,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (195 Mbps, AS40945 \u2192 bog02)",
+      "id": "ndt-c2l98_1770516964_0000000000116C34",
+      "date": "2026-03-01",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": true,
+      "ndt_rtt_ms": 114.67,
+      "ndt_throughput_mbps": 195.1289959966908,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 4779.071486381451,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.229",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 56.15,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Medell\u00edn",
+          "rtt": 56.145,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.119.188",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 56.023,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 56.666,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.133.226",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 5320.442,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "89.149.133.226",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 122.472,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "199.127.196.146",
+          "asn": 40945,
+          "org": "Digicel Dominica",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 120.51,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        12956,
+        3257,
+        40945
+      ],
+      "country_path": [
+        "CO",
+        "US",
+        "DM"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (102.3 ms, AS11139 \u2192 bog02)",
+      "id": "ndt-nnxxv_1770452801_0000000000190B82",
+      "date": "2026-03-01",
+      "src_asn": 11139,
+      "src_asn_name": "Cable & Wireless Dominica",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": true,
+      "ndt_rtt_ms": 102.276,
+      "ndt_throughput_mbps": 33.81388595084525,
+      "ndt_loss_rate": 0.11582320105020133,
+      "distance_km": 6182.848169408348,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 54.877,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.31",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 53.653,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "213.140.43.234",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 54.053,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "213.140.43.234",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 54.873,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.168.85",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 54.541,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "38.88.57.26",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 55.622,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "69.79.100.5",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 89.281,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "69.79.100.51",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "CO",
+          "city": "C\u00facuta",
+          "rtt": 110.726,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "190.242.166.53",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "CW",
+          "city": "Willemstad",
+          "rtt": 110.534,
+          "change": "country"
+        },
+        {
+          "ttl": 12,
+          "ip": "69.57.241.15",
+          "asn": 11139,
+          "org": "CWDOM",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 103.452,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "199.189.115.187",
+          "asn": 11139,
+          "org": "CWDOM",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 103.452,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        174,
+        23520,
+        11139
+      ],
+      "country_path": [
+        "CO",
+        "US",
+        "CO",
+        "CW",
+        "DM"
+      ],
+      "ixps": []
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (19,441 km, AS40945 \u2192 bog05)",
+      "id": "ndt-n7hwt_1772214376_0000000000351A0A",
+      "date": "2026-04-18",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 142.258,
+      "ndt_throughput_mbps": 128.82112426761987,
+      "ndt_loss_rate": 0.0030904166470095995,
+      "distance_km": 19425.69788507482,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.88",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 62.635,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 95.865,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 95.81,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 95.81,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 98.622,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Denver",
+          "rtt": 98.622,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Denver",
+          "rtt": 95.837,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 95.837,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 95.751,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Denver",
+          "rtt": 95.751,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 98.449,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Denver",
+          "rtt": 98.449,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "64.125.36.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 135.453,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        6762,
+        6461
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (39.1%, AS40945 \u2192 bog02)",
+      "id": "ndt-9nsjh_1772239887_000000000047E57C",
+      "date": "2026-04-28",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 151.037,
+      "ndt_throughput_mbps": 2.7595890445082913,
+      "ndt_loss_rate": 0.39087776510302236,
+      "distance_km": 7320.94792555061,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.203",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 52.949,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.31",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 52.923,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.119.188",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 54.332,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 95.635,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 85.009,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 89.396,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "66.249.144.210",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 146.816,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        12956,
+        3257,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (789 ms, AS40945 \u2192 bog02)",
+      "id": "ndt-nnxxv_1772218595_00000000002F046C",
+      "date": "2026-04-07",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 789.193,
+      "ndt_throughput_mbps": 0.11401874541543645,
+      "ndt_loss_rate": 0.05587141477295731,
+      "distance_km": 7320.94792555061,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 53.993,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 53.198,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.119.188",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 96.278,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 92.043,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 86.09,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 87.926,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "66.249.144.210",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 137.472,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        12956,
+        3257,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (203 Mbps, AS40945 \u2192 bog05)",
+      "id": "ndt-5hh8w_1772325929_00000000001F3654",
+      "date": "2026-04-02",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 110.51,
+      "ndt_throughput_mbps": 202.67748383614332,
+      "ndt_loss_rate": 0.0027637344008542308,
+      "distance_km": 13386.833641800175,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.75",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 63.019,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 60.157,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 94.197,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 94.115,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 94.115,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 92.255,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Denver",
+          "rtt": 92.255,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Jacksonville",
+          "rtt": 94.386,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 94.386,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Jacksonville",
+          "rtt": 97.006,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Atlanta",
+          "rtt": 97.006,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "64.125.36.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 92.449,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "66.249.144.174",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 117.593,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        6762,
+        6461,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (98.6 ms, AS11139 \u2192 bog02)",
+      "id": "ndt-mwnp6_1772239887_00000000002C9842",
+      "date": "2026-04-06",
+      "src_asn": 11139,
+      "src_asn_name": "Cable & Wireless Dominica",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": true,
+      "ndt_rtt_ms": 98.607,
+      "ndt_throughput_mbps": 112.79951228716183,
+      "ndt_loss_rate": 0.1459677245425936,
+      "distance_km": 5286.45712417478,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.203",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 51.065,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "213.140.49.38",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 53.574,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.10.161",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 50.942,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.168.85",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 51.601,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "38.88.57.26",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 109.963,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "190.242.166.53",
+          "asn": 23520,
+          "org": "LIBERTY-NETWORKS",
+          "ixp": "",
+          "country": "CW",
+          "city": "Willemstad",
+          "rtt": 97.614,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "208.169.81.73",
+          "asn": 11139,
+          "org": "CWDOM",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 109.453,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "208.169.81.34",
+          "asn": 11139,
+          "org": "CWDOM",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 100.004,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "69.80.37.80",
+          "asn": 11139,
+          "org": "CWDOM",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 100.004,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        12956,
+        174,
+        23520,
+        11139
+      ],
+      "country_path": [
+        "CO",
+        "US",
+        "CW",
+        "DM"
+      ],
+      "ixps": []
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (7,321 km, AS40945 \u2192 bog02)",
+      "id": "ndt-xspkz_1777508876_00000000000DC426",
+      "date": "2026-05-15",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 1154.308,
+      "ndt_throughput_mbps": 0.030006228543919516,
+      "ndt_loss_rate": 0.24083333333333334,
+      "distance_km": 7320.94792555061,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 55.1,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 54.774,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "5.53.7.117",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 53.004,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.118.184",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 63.335,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 101.363,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 85.921,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 87.47,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "66.249.144.210",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 158.498,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        12956,
+        3257,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (38.6%, AS40945 \u2192 bog02)",
+      "id": "ndt-xspkz_1777508876_000000000000F78F",
+      "date": "2026-05-07",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 147.722,
+      "ndt_throughput_mbps": 5.1071458744755365,
+      "ndt_loss_rate": 0.38575239100418934,
+      "distance_km": 7320.94792555061,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 53.854,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 53.736,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "5.53.7.117",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 56.498,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.118.184",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 56.972,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 92.425,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 86.021,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 90.857,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "66.249.144.210",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 159.085,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        12956,
+        3257,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (229 Mbps, AS40945 \u2192 bog05)",
+      "id": "ndt-p6zsf_1777571324_0000000000047FBF",
+      "date": "2026-05-07",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": true,
+      "ndt_rtt_ms": 97.825,
+      "ndt_throughput_mbps": 228.85314577494174,
+      "ndt_loss_rate": 0.0005574501818518085,
+      "distance_km": 4729.528103800211,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.88",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 63.05,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.115",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 77.303,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.193",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 67.699,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "173.205.38.170",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 143.605,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "199.127.196.6",
+          "asn": 40945,
+          "org": "Digicel Dominica",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 121.546,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        6762,
+        3257,
+        40945
+      ],
+      "country_path": [
+        "CO",
+        "US",
+        "DM"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (94.5 ms, AS40945 \u2192 bog05)",
+      "id": "ndt-h5qv7_1777702745_000000000006825C",
+      "date": "2026-05-14",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": true,
+      "ndt_rtt_ms": 94.493,
+      "ndt_throughput_mbps": 60.43625533861989,
+      "ndt_loss_rate": 0.013605602668518879,
+      "distance_km": 4729.528103800211,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.75",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 72.741,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 61.067,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.193",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 63.362,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "173.205.38.170",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 101.844,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "199.127.196.146",
+          "asn": 40945,
+          "org": "Digicel Dominica",
+          "ixp": "",
+          "country": "DM",
+          "city": "Roseau",
+          "rtt": 98.234,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        6762,
+        3257,
+        40945
+      ],
+      "country_path": [
+        "CO",
+        "US",
+        "DM"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Typical path for AS40945 (SAT TELECOMMUNICATIONS LTD)",
+      "id": "ndt-p6zsf_1772214376_0000000000463978",
+      "date": "2026-05-01",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 137.711,
+      "ndt_throughput_mbps": 6.469549079395043,
+      "ndt_loss_rate": 0.349316417079502,
+      "distance_km": 7309.968946220362,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.88",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 65.832,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 61.395,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "89.221.41.193",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 86.21,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 87.238,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 87.231,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "66.249.144.210",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 117.221,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        6762,
+        3257,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (19,323 km, AS40945 \u2192 bog05)",
+      "id": "ndt-xplrx_1777571324_00000000003BAA92",
+      "date": "2026-06-24",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 147.008,
+      "ndt_throughput_mbps": 13.101976028869833,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 11620.105416105538,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.88",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 60.974,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 57.847,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "208.184.12.76",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 86.468,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "208.184.12.76",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 86.468,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 89.016,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 89.016,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 89.292,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 89.292,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 87.016,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 87.016,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 88.75,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 88.75,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 92.234,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 92.234,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "64.125.36.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 139.707,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        6762,
+        6461
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (50.4%, AS40945 \u2192 bog02)",
+      "id": "ndt-mvkz5_1777507531_000000000034416B",
+      "date": "2026-06-16",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 150.7,
+      "ndt_throughput_mbps": 0.07105673362548161,
+      "ndt_loss_rate": 0.5041035353535354,
+      "distance_km": 7320.94792555061,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.229",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 56.504,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "84.16.15.34",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 56.343,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.119.188",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 54.668,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 85.008,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 91.82,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 90.097,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "66.249.144.210",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 139.233,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        12956,
+        3257,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (396 ms, AS40945 \u2192 bog02)",
+      "id": "ndt-xspkz_1777508876_0000000000282C0E",
+      "date": "2026-06-07",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog02",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 12956,
+      "reached_dst": false,
+      "ndt_rtt_ms": 396.24,
+      "ndt_throughput_mbps": 0.235878303820083,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 7320.94792555061,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "190.98.179.216",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "190.98.179.193",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 56.244,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "84.16.15.31",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 56.264,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "94.142.97.39",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 56.37,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "94.142.118.184",
+          "asn": 12956,
+          "org": "Telxius Cable",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 56.187,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "208.116.240.149",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 99.843,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "89.149.129.194",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 86.563,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "173.205.38.246",
+          "asn": 3257,
+          "org": "GTT Communications (AS3257)",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 91.275,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "66.249.144.210",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 148.181,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        12956,
+        3257,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (204 Mbps, AS40945 \u2192 bog05)",
+      "id": "ndt-wtx8k_1777702745_0000000000394256",
+      "date": "2026-06-21",
+      "src_asn": 40945,
+      "src_asn_name": "SAT TELECOMMUNICATIONS LTD",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 110.677,
+      "ndt_throughput_mbps": 203.89392130000292,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 13406.969625424863,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.75",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 63.71,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.115",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 58.325,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "208.184.12.76",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 91.49,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "208.184.12.76",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 91.49,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 91.787,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "64.125.25.48",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 91.787,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Denver",
+          "rtt": 91.622,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "64.125.26.112",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Denver",
+          "rtt": 91.622,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Jacksonville",
+          "rtt": 92.018,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Jacksonville",
+          "rtt": 92.018,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Jacksonville",
+          "rtt": 93.82,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "64.125.31.212",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "Jacksonville",
+          "rtt": 93.82,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "64.125.23.38",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 84.6,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "64.125.36.166",
+          "asn": 6461,
+          "org": "Zayo",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 94.919,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "66.249.144.174",
+          "asn": 33576,
+          "org": "Digicel Group",
+          "ixp": "",
+          "country": "US",
+          "city": "New York",
+          "rtt": 120.457,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        6762,
+        6461,
+        33576
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (92.1 ms, AS11139 \u2192 bog05)",
+      "id": "ndt-6prqv_1777594606_00000000003DE269",
+      "date": "2026-06-26",
+      "src_asn": 11139,
+      "src_asn_name": "Cable & Wireless Dominica",
+      "dst_site": "bog05",
+      "dst_city": "Bogota",
+      "dst_country": "CO",
+      "dst_asn": 6762,
+      "reached_dst": false,
+      "ndt_rtt_ms": 92.127,
+      "ndt_throughput_mbps": 48.133133960503145,
+      "ndt_loss_rate": 0.18416182763267677,
+      "distance_km": 4729.256666403462,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "162.213.97.101",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "162.213.97.65",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "CO",
+          "city": "Bogota",
+          "rtt": 57.861,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "89.221.41.1",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "US",
+          "city": "Miami",
+          "rtt": 67.302,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        6762
+      ],
+      "country_path": [
+        "CO",
+        "US"
+      ],
+      "ixps": []
+    }
+  ]
+}

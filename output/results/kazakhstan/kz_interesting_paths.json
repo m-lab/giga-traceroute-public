@@ -1,0 +1,3437 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (36,204 km, AS14593 \u2192 uln10076)",
+      "id": "ubuntu_1759196851_0000000000078331",
+      "date": "2026-02-24",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": false,
+      "ndt_rtt_ms": 472.516,
+      "ndt_throughput_mbps": 0.04198119438201051,
+      "ndt_loss_rate": 0.06290741669325797,
+      "distance_km": 36204.46087527659,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.403,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "202.5.197.8",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 2.379,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.128.14.17",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 2.086,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.128.14.26",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 1.862,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "180.149.97.29",
+          "asn": 45204,
+          "org": "Gemnet",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.597,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "180.149.92.61",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.748,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "180.149.97.178",
+          "asn": 45204,
+          "org": "Gemnet",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 61.836,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "101.203.107.237",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 62.737,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "210.173.176.137",
+          "asn": 12389,
+          "org": "Rostelecom",
+          "ixp": "JPNAP_Tokyo:_Peering",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 132.01,
+          "change": "ixp"
+        },
+        {
+          "ttl": 14,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "212.124.13.83",
+          "asn": 12389,
+          "org": "Rostelecom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 166.564,
+          "change": "country"
+        },
+        {
+          "ttl": 16,
+          "ip": "92.47.151.107",
+          "asn": 50482,
+          "org": "JSC Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Boralday",
+          "rtt": 194.817,
+          "change": "as"
+        },
+        {
+          "ttl": 17,
+          "ip": "95.59.172.42",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 191.475,
+          "change": "as"
+        },
+        {
+          "ttl": 18,
+          "ip": "95.59.170.135",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 191.314,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "92.46.49.254",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 192.638,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "74.245.144.150",
+          "asn": 6389,
+          "org": "AT&T Enterprises, LLC",
+          "ixp": "",
+          "country": "US",
+          "city": "Los Angeles",
+          "rtt": 200.512,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        10076,
+        45204,
+        12389,
+        50482,
+        9198,
+        6389
+      ],
+      "country_path": [
+        "MN",
+        "JP",
+        "RU",
+        "KZ",
+        "US"
+      ],
+      "ixps": [
+        "JPNAP_Tokyo:_Peering"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (60.3%, AS9198 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_00000000001BACED",
+      "date": "2026-02-23",
+      "src_asn": 9198,
+      "src_asn_name": "JSC Kazakhtelecom",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 92.827,
+      "ndt_throughput_mbps": 0.6932207860722764,
+      "ndt_loss_rate": 0.603322755273474,
+      "distance_km": 6761.005577587767,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "178.88.70.217",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 50.787,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "82.200.159.198",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 99.694,
+          "change": "country"
+        },
+        {
+          "ttl": 4,
+          "ip": "95.59.172.111",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 97.707,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        9198
+      ],
+      "country_path": [
+        "DE",
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (4,160 ms, AS29355 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_00000000001CC755",
+      "date": "2026-02-26",
+      "src_asn": 29355,
+      "src_asn_name": "Kcell JSC",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4159.629,
+      "ndt_throughput_mbps": 0.020438127283449813,
+      "ndt_loss_rate": 0.016949914576027337,
+      "distance_km": 9035.134165525573,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "178.88.70.217",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 30.033,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "82.200.159.196",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 75.5,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "2.135.240.104",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Petropavlovsk",
+          "rtt": 69.829,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "89.218.218.46",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Oral",
+          "rtt": 75.869,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "2.78.36.105",
+          "asn": 29355,
+          "org": "KCell JSC",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 72.029,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        9198,
+        29355
+      ],
+      "country_path": [
+        "DE",
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (316 Mbps, AS202527 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_00000000001ACBFA",
+      "date": "2026-02-13",
+      "src_asn": 202527,
+      "src_asn_name": "AOREL TECHNOLOGY INVESTMENTS LLC",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 37.012,
+      "ndt_throughput_mbps": 315.5808078020499,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 0.0017816887450633296,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "37.29.21.174",
+          "asn": 31133,
+          "org": "MegaFon",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 41.189,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "77.245.111.94",
+          "asn": 35104,
+          "org": "Kaztranscom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Oral",
+          "rtt": 40.609,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        31133,
+        35104
+      ],
+      "country_path": [
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (35.7 ms, AS202527 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_00000000001AF886",
+      "date": "2026-02-17",
+      "src_asn": 202527,
+      "src_asn_name": "AOREL TECHNOLOGY INVESTMENTS LLC",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 35.731,
+      "ndt_throughput_mbps": 292.7198222576159,
+      "ndt_loss_rate": 0.06160628795096063,
+      "distance_km": 2115.15064270294,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "74.125.244.135",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "RU",
+          "city": "Saint Petersburg",
+          "rtt": 4.739,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "194.186.100.88",
+          "asn": 3216,
+          "org": "VimpelCom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Saint Petersburg",
+          "rtt": 4.828,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "79.104.236.51",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 34.138,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "195.239.239.77",
+          "asn": 3216,
+          "org": "VimpelCom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Volgograd",
+          "rtt": 38.766,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "77.245.111.94",
+          "asn": 35104,
+          "org": "Kaztranscom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Oral",
+          "rtt": 34.995,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        15169,
+        3216,
+        35104
+      ],
+      "country_path": [
+        "RU",
+        "KZ"
+      ],
+      "ixps": []
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (24,710 km, AS9198 \u2192 del04)",
+      "id": "ndt-wrjns_1770479185_000000000035FB97",
+      "date": "2026-03-01",
+      "src_asn": 9198,
+      "src_asn_name": "JSC Kazakhtelecom",
+      "dst_site": "del04",
+      "dst_city": "New Delhi",
+      "dst_country": "IN",
+      "dst_asn": 55836,
+      "reached_dst": true,
+      "ndt_rtt_ms": 211.71,
+      "ndt_throughput_mbps": 11.800272143261285,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 24709.512917172753,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "49.45.151.101",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "New Delhi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "49.45.151.65",
+          "asn": 55836,
+          "org": "Reliance Jio Infocomm NLD Network",
+          "ixp": "",
+          "country": "IN",
+          "city": "Delhi",
+          "rtt": 314.395,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "103.198.140.174",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "IN",
+          "city": "Mumbai",
+          "rtt": 134.064,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "103.198.140.213",
+          "asn": 64049,
+          "org": "Reliance Jio Infocomm Singapore",
+          "ixp": "",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 153.647,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "193.239.119.66",
+          "asn": 20485,
+          "org": "TransTelecom",
+          "ixp": "NL-ix",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 183.315,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "217.150.58.46",
+          "asn": 20485,
+          "org": "TransTelecom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 217.296,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "217.150.58.45",
+          "asn": 20485,
+          "org": "TransTelecom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Barnaul",
+          "rtt": 214.657,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "92.47.151.97",
+          "asn": 50482,
+          "org": "JSC Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Boralday",
+          "rtt": 213.181,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "95.59.170.53",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Astana",
+          "rtt": 212.173,
+          "change": "as"
+        },
+        {
+          "ttl": 11,
+          "ip": "178.89.7.149",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Qaraghandy",
+          "rtt": 218.718,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "178.89.7.150",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Qaraghandy",
+          "rtt": 256.135,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "95.59.170.52",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Qaraghandy",
+          "rtt": 252.351,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "95.59.172.8",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Astana",
+          "rtt": 244.284,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "178.89.104.57",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Shymkent",
+          "rtt": 255.545,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "92.47.28.190",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Turkistan",
+          "rtt": 255.545,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        55836,
+        64049,
+        20485,
+        50482,
+        9198
+      ],
+      "country_path": [
+        "IN",
+        "SG",
+        "DE",
+        "RU",
+        "KZ"
+      ],
+      "ixps": [
+        "NL-ix"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (54.4%, AS206026 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_0000000000283453",
+      "date": "2026-03-31",
+      "src_asn": 206026,
+      "src_asn_name": "Kar-Tel LLC",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 83.989,
+      "ndt_throughput_mbps": 0.13460650704004534,
+      "ndt_loss_rate": 0.5442445156519595,
+      "distance_km": 2490.9269103802953,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "172.253.75.60",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 16.726,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "89.38.167.218",
+          "asn": 35168,
+          "org": "TNS-Plus Core",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 61.282,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "85.29.131.105",
+          "asn": 21299,
+          "org": "Beeline Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 66.435,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "5.34.19.1",
+          "asn": 197556,
+          "org": "Kar-Tel LLC",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 62.03,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "5.34.19.5",
+          "asn": 197556,
+          "org": "Kar-Tel LLC",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Balyqshy",
+          "rtt": 61.5,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        15169,
+        35168,
+        21299,
+        197556
+      ],
+      "country_path": [
+        "RU",
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,771 ms, AS29355 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_00000000001E2E22",
+      "date": "2026-03-01",
+      "src_asn": 29355,
+      "src_asn_name": "Kcell JSC",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 3770.638,
+      "ndt_throughput_mbps": 0.01048482726823033,
+      "ndt_loss_rate": 0.028572511273636744,
+      "distance_km": 5894.606921515525,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "82.200.159.198",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 77.305,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "89.218.41.158",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 73.578,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "89.218.218.50",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Oral",
+          "rtt": 74.177,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "2.78.36.103",
+          "asn": 29355,
+          "org": "KCell JSC",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 73.952,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        9198,
+        29355
+      ],
+      "country_path": [
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (266 Mbps, AS21299 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_00000000001F193A",
+      "date": "2026-03-01",
+      "src_asn": 21299,
+      "src_asn_name": "Kar-Tel LLC",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 62.69,
+      "ndt_throughput_mbps": 265.76099512998604,
+      "ndt_loss_rate": 0.014274084329628742,
+      "distance_km": 2536.078535554017,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "192.178.241.180",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 20.596,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "89.38.167.218",
+          "asn": 35168,
+          "org": "TNS-Plus Core",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 61.378,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "85.29.165.246",
+          "asn": 21299,
+          "org": "Beeline Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Oostanay",
+          "rtt": 65.771,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        15169,
+        35168,
+        21299
+      ],
+      "country_path": [
+        "RU",
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (58.8 ms, AS206026 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_0000000000228ABE",
+      "date": "2026-03-21",
+      "src_asn": 206026,
+      "src_asn_name": "Kar-Tel LLC",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 58.756,
+      "ndt_throughput_mbps": 16.65091450221901,
+      "ndt_loss_rate": 0.00020104817973940368,
+      "distance_km": 2490.9269103802953,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "192.178.241.250",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 18.322,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "89.38.167.218",
+          "asn": 35168,
+          "org": "TNS-Plus Core",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 58.682,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "85.29.131.105",
+          "asn": 21299,
+          "org": "Beeline Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 64.007,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "5.34.19.1",
+          "asn": 197556,
+          "org": "Kar-Tel LLC",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 59.623,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "5.34.19.5",
+          "asn": 197556,
+          "org": "Kar-Tel LLC",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Balyqshy",
+          "rtt": 59.503,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        15169,
+        35168,
+        21299,
+        197556
+      ],
+      "country_path": [
+        "RU",
+        "KZ"
+      ],
+      "ixps": []
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (41,757 km, AS41798 \u2192 lhe152605)",
+      "id": "m-lab_1768830652_00000000005B1404",
+      "date": "2026-04-28",
+      "src_asn": 41798,
+      "src_asn_name": "JSC Transtelecom",
+      "dst_site": "lhe152605",
+      "dst_city": "Lahore",
+      "dst_country": "PK",
+      "dst_asn": 152605,
+      "reached_dst": true,
+      "ndt_rtt_ms": 305.486,
+      "ndt_throughput_mbps": 3.4115421888888044,
+      "ndt_loss_rate": 0.18976281515115306,
+      "distance_km": 41756.971326221836,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "157.10.7.248",
+          "asn": 152605,
+          "org": "Z COM NETWORKS",
+          "ixp": "",
+          "country": "PK",
+          "city": "Lahore",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "110.93.205.184",
+          "asn": 38193,
+          "org": "Trans World Associates",
+          "ixp": "",
+          "country": "PK",
+          "city": "Lahore",
+          "rtt": 1.028,
+          "change": "as"
+        },
+        {
+          "ttl": 3,
+          "ip": "110.93.254.66",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 19.276,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "110.93.252.246",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 18.366,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "27.111.228.81",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "Equinix_Singapore",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 104.34,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "184.105.222.9",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 234.614,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "184.104.193.42",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "US",
+          "city": "San Jose",
+          "rtt": 247.97,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "184.105.80.178",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 245.586,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "188.254.19.166",
+          "asn": 12389,
+          "org": "Rostelecom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Krasnodar",
+          "rtt": 239.367,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "141.101.186.218",
+          "asn": 60299,
+          "org": "Mezhdugorodnyaya Mezhdunarodnaya Telefonnaya Stanciya Ltd.",
+          "ixp": "",
+          "country": "RU",
+          "city": "Pugachev",
+          "rtt": 250.799,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "91.185.5.185",
+          "asn": 41798,
+          "org": "Transtelecom Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 269.891,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "91.185.5.186",
+          "asn": 41798,
+          "org": "Transtelecom Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 270.193,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 19,
+          "ip": "45.140.24.102",
+          "asn": 41798,
+          "org": "Transtelecom Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 271.108,
+          "change": ""
+        },
+        {
+          "ttl": 20,
+          "ip": "45.140.24.102",
+          "asn": 41798,
+          "org": "Transtelecom Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 271.108,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        152605,
+        38193,
+        6939,
+        12389,
+        60299,
+        41798
+      ],
+      "country_path": [
+        "PK",
+        "SG",
+        "FR",
+        "US",
+        "DE",
+        "RU",
+        "KZ"
+      ],
+      "ixps": [
+        "Equinix_Singapore"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (54.4%, AS206026 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_0000000000283453",
+      "date": "2026-04-07",
+      "src_asn": 206026,
+      "src_asn_name": "Kar-Tel LLC",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 83.989,
+      "ndt_throughput_mbps": 0.13460650704004534,
+      "ndt_loss_rate": 0.5442445156519595,
+      "distance_km": 2490.9269103802953,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "172.253.75.60",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 16.726,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "89.38.167.218",
+          "asn": 35168,
+          "org": "TNS-Plus Core",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 61.282,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "85.29.131.105",
+          "asn": 21299,
+          "org": "Beeline Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 66.435,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "5.34.19.1",
+          "asn": 197556,
+          "org": "Kar-Tel LLC",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 62.03,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "5.34.19.5",
+          "asn": 197556,
+          "org": "Kar-Tel LLC",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Balyqshy",
+          "rtt": 61.5,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        15169,
+        35168,
+        21299,
+        197556
+      ],
+      "country_path": [
+        "RU",
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (4,073 ms, AS14593 \u2192 lhe152605)",
+      "id": "m-lab_1768830652_0000000000524420",
+      "date": "2026-04-28",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "lhe152605",
+      "dst_city": "Lahore",
+      "dst_country": "PK",
+      "dst_asn": 152605,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4072.783,
+      "ndt_throughput_mbps": 0.010745163203986802,
+      "ndt_loss_rate": 0.07717416647237119,
+      "distance_km": 11639.748698104891,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "157.10.7.248",
+          "asn": 152605,
+          "org": "Z COM NETWORKS",
+          "ixp": "",
+          "country": "PK",
+          "city": "Lahore",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "110.93.205.184",
+          "asn": 38193,
+          "org": "Trans World Associates",
+          "ixp": "",
+          "country": "PK",
+          "city": "Lahore",
+          "rtt": 0.657,
+          "change": "as"
+        },
+        {
+          "ttl": 3,
+          "ip": "110.93.252.48",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 16.015,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "110.93.252.224",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 16.237,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "110.93.255.209",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 126.157,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "110.93.255.196",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 136.207,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "81.211.81.125",
+          "asn": 3216,
+          "org": "VimpelCom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 209.273,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "92.47.151.105",
+          "asn": 50482,
+          "org": "JSC Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Boralday",
+          "rtt": 240.353,
+          "change": "as"
+        },
+        {
+          "ttl": 11,
+          "ip": "95.59.172.10",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 279.306,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "92.47.145.108",
+          "asn": 50482,
+          "org": "JSC Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 233.059,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "92.46.49.254",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 232.971,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        152605,
+        38193,
+        3216,
+        50482,
+        9198,
+        50482,
+        9198
+      ],
+      "country_path": [
+        "PK",
+        "RU",
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (214 Mbps, AS21299 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_00000000002FC6E4",
+      "date": "2026-04-30",
+      "src_asn": 21299,
+      "src_asn_name": "Kar-Tel LLC",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 62.554,
+      "ndt_throughput_mbps": 213.9810754624254,
+      "ndt_loss_rate": 0.11115770420763756,
+      "distance_km": 2242.024811851009,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "192.178.241.180",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 16.109,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "85.29.165.246",
+          "asn": 21299,
+          "org": "Beeline Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Oostanay",
+          "rtt": 60.575,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        15169,
+        21299
+      ],
+      "country_path": [
+        "RU",
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (40.9 ms, AS35104 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_000000000027EFBC",
+      "date": "2026-04-02",
+      "src_asn": 35104,
+      "src_asn_name": "JSC Kaztranscom",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 40.906,
+      "ndt_throughput_mbps": 27.097136456602087,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 2546.021610407915,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        }
+      ],
+      "as_path": [],
+      "country_path": [],
+      "ixps": []
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (42,649 km, AS41798 \u2192 lhe152605)",
+      "id": "m-lab_1768830652_000000000076F866",
+      "date": "2026-05-16",
+      "src_asn": 41798,
+      "src_asn_name": "JSC Transtelecom",
+      "dst_site": "lhe152605",
+      "dst_city": "Lahore",
+      "dst_country": "PK",
+      "dst_asn": 152605,
+      "reached_dst": true,
+      "ndt_rtt_ms": 286.425,
+      "ndt_throughput_mbps": 8.774747406021433,
+      "ndt_loss_rate": 0.03268388378948989,
+      "distance_km": 24734.93456515625,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "157.10.7.248",
+          "asn": 152605,
+          "org": "Z COM NETWORKS",
+          "ixp": "",
+          "country": "PK",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "110.93.205.184",
+          "asn": 38193,
+          "org": "Trans World Associates",
+          "ixp": "",
+          "country": "PK",
+          "city": "Lahore",
+          "rtt": 0.907,
+          "change": "as"
+        },
+        {
+          "ttl": 3,
+          "ip": "110.93.252.200",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 19.438,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "110.93.252.246",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 19.703,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "27.111.228.81",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "Equinix_Singapore",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 108.909,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "184.105.222.9",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 237.095,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "184.104.193.42",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 248.782,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "184.104.206.219",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 193.87,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "185.140.148.153",
+          "asn": 12389,
+          "org": "Rostelecom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 243.28,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "188.254.19.166",
+          "asn": 12389,
+          "org": "Rostelecom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Krasnodar",
+          "rtt": 248.89,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "141.101.186.218",
+          "asn": 60299,
+          "org": "Mezhdugorodnyaya Mezhdunarodnaya Telefonnaya Stanciya Ltd.",
+          "ixp": "",
+          "country": "RU",
+          "city": "Pugachev",
+          "rtt": 271.733,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "91.185.5.185",
+          "asn": 41798,
+          "org": "Transtelecom Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 281.282,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "91.185.5.186",
+          "asn": 41798,
+          "org": "Transtelecom Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 278.454,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        152605,
+        38193,
+        6939,
+        12389,
+        60299,
+        41798
+      ],
+      "country_path": [
+        "PK",
+        "SG",
+        "FR",
+        "DE",
+        "RU",
+        "KZ"
+      ],
+      "ixps": [
+        "Equinix_Singapore"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (53.6%, AS206026 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_0000000000330323",
+      "date": "2026-05-18",
+      "src_asn": 206026,
+      "src_asn_name": "Kar-Tel LLC",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 82.926,
+      "ndt_throughput_mbps": 0.06680780631353958,
+      "ndt_loss_rate": 0.5362210004023066,
+      "distance_km": 2490.9269103802953,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "172.253.75.60",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 19.401,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "89.38.167.218",
+          "asn": 35168,
+          "org": "TNS-Plus Core",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 63.393,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "85.29.131.105",
+          "asn": 21299,
+          "org": "Beeline Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 68.843,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "5.34.19.1",
+          "asn": 197556,
+          "org": "Kar-Tel LLC",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Balyqshy",
+          "rtt": 64.691,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "5.34.19.7",
+          "asn": 197556,
+          "org": "Kar-Tel LLC",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Balyqshy",
+          "rtt": 63.841,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        15169,
+        35168,
+        21299,
+        197556
+      ],
+      "country_path": [
+        "RU",
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (4,945 ms, AS41798 \u2192 lhe152605)",
+      "id": "m-lab_1768830652_00000000007D67DE",
+      "date": "2026-05-20",
+      "src_asn": 41798,
+      "src_asn_name": "JSC Transtelecom",
+      "dst_site": "lhe152605",
+      "dst_city": "Lahore",
+      "dst_country": "PK",
+      "dst_asn": 152605,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4944.65,
+      "ndt_throughput_mbps": 0.013920783210231364,
+      "ndt_loss_rate": 0.036988110964332896,
+      "distance_km": 23021.324501666953,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "157.10.7.248",
+          "asn": 152605,
+          "org": "Z COM NETWORKS",
+          "ixp": "",
+          "country": "PK",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "110.93.205.184",
+          "asn": 38193,
+          "org": "Trans World Associates",
+          "ixp": "",
+          "country": "PK",
+          "city": "Lahore",
+          "rtt": 0.655,
+          "change": "as"
+        },
+        {
+          "ttl": 3,
+          "ip": "110.93.254.66",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 16.352,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "110.93.252.246",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 16.368,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "27.111.228.81",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "Equinix_Singapore",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 102.17,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "184.105.222.9",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 229.514,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "184.104.193.42",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 242.108,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "184.104.206.219",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 201.241,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "185.140.148.155",
+          "asn": 12389,
+          "org": "Rostelecom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 223.291,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "188.254.19.166",
+          "asn": 12389,
+          "org": "Rostelecom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Krasnodar",
+          "rtt": 236.428,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "141.101.186.218",
+          "asn": 60299,
+          "org": "Mezhdugorodnyaya Mezhdunarodnaya Telefonnaya Stanciya Ltd.",
+          "ixp": "",
+          "country": "RU",
+          "city": "Pugachev",
+          "rtt": 237.029,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "94.141.242.129",
+          "asn": 41798,
+          "org": "Transtelecom Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Astana",
+          "rtt": 252.4,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "94.141.239.13",
+          "asn": 41798,
+          "org": "Transtelecom Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Astana",
+          "rtt": 271.562,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "94.141.239.13",
+          "asn": 41798,
+          "org": "Transtelecom Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Astana",
+          "rtt": 271.562,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        152605,
+        38193,
+        6939,
+        12389,
+        60299,
+        41798
+      ],
+      "country_path": [
+        "PK",
+        "SG",
+        "FR",
+        "DE",
+        "RU",
+        "KZ"
+      ],
+      "ixps": [
+        "Equinix_Singapore"
+      ]
+    },
+    {
+      "reason": "Highest throughput (283 Mbps, AS21299 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_00000000003322EB",
+      "date": "2026-05-20",
+      "src_asn": 21299,
+      "src_asn_name": "Kar-Tel LLC",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 61.96,
+      "ndt_throughput_mbps": 283.49530203060357,
+      "ndt_loss_rate": 0.011602133123641596,
+      "distance_km": 2242.024811851009,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "192.178.241.180",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 19.168,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "85.29.165.246",
+          "asn": 21299,
+          "org": "Beeline Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Oostanay",
+          "rtt": 66.186,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        15169,
+        21299
+      ],
+      "country_path": [
+        "RU",
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (48.8 ms, AS48503 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_0000000000352557",
+      "date": "2026-05-23",
+      "src_asn": 48503,
+      "src_asn_name": "Tele2 Sverige AB",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 48.805,
+      "ndt_throughput_mbps": 1.904520833841383,
+      "ndt_loss_rate": 0.0016782244385440204,
+      "distance_km": 1673.6486555241927,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "74.125.244.135",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "RU",
+          "city": "St. Petersburg",
+          "rtt": 3.846,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "194.186.100.88",
+          "asn": 3216,
+          "org": "VimpelCom",
+          "ixp": "",
+          "country": "RU",
+          "city": "St. Petersburg",
+          "rtt": 4.523,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "79.104.225.201",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 12.192,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "87.229.248.90",
+          "asn": 3216,
+          "org": "VimpelCom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 38.864,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "77.245.111.114",
+          "asn": 35104,
+          "org": "Kaztranscom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Oral",
+          "rtt": 45.085,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "93.157.183.1",
+          "asn": 48503,
+          "org": "Tele2 Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Oral",
+          "rtt": 42.999,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "93.157.183.2",
+          "asn": 48503,
+          "org": "Tele2 Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Oral",
+          "rtt": 45.644,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        15169,
+        3216,
+        35104,
+        48503
+      ],
+      "country_path": [
+        "RU",
+        "KZ"
+      ],
+      "ixps": []
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (41,927 km, AS14593 \u2192 lhe152605)",
+      "id": "m-lab_1768830652_00000000009EEE0E",
+      "date": "2026-06-10",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "lhe152605",
+      "dst_city": "Lahore",
+      "dst_country": "PK",
+      "dst_asn": 152605,
+      "reached_dst": true,
+      "ndt_rtt_ms": 325.324,
+      "ndt_throughput_mbps": 18.049860663432057,
+      "ndt_loss_rate": 0.08042136519013655,
+      "distance_km": 24353.82485322162,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "157.10.7.248",
+          "asn": 152605,
+          "org": "Z COM NETWORKS",
+          "ixp": "",
+          "country": "PK",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "110.93.205.184",
+          "asn": 38193,
+          "org": "Trans World Associates",
+          "ixp": "",
+          "country": "PK",
+          "city": "Lahore",
+          "rtt": 0.97,
+          "change": "as"
+        },
+        {
+          "ttl": 3,
+          "ip": "110.93.252.102",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 18.396,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "110.93.252.246",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 19.472,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "27.111.228.81",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "Equinix_Singapore",
+          "country": "SG",
+          "city": "Singapore",
+          "rtt": 101.28,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "184.105.222.9",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 233.116,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "184.104.193.5",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 245.486,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "72.52.92.156",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 247.886,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "184.104.193.18",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 249.751,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "184.104.206.219",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 192.711,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "185.140.148.153",
+          "asn": 12389,
+          "org": "Rostelecom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 241.008,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "188.254.19.166",
+          "asn": 12389,
+          "org": "Rostelecom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Krasnodar",
+          "rtt": 252.463,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "141.101.186.218",
+          "asn": 60299,
+          "org": "Mezhdugorodnyaya Mezhdunarodnaya Telefonnaya Stanciya Ltd.",
+          "ixp": "",
+          "country": "RU",
+          "city": "Balakovo",
+          "rtt": 253.345,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "91.246.94.168",
+          "asn": 41798,
+          "org": "Transtelecom Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Astana",
+          "rtt": 276.992,
+          "change": "as"
+        },
+        {
+          "ttl": 15,
+          "ip": "91.246.94.169",
+          "asn": 41798,
+          "org": "Transtelecom Kazakhstan",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Astana",
+          "rtt": 286.036,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 17,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 18,
+          "ip": "150.228.220.170",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 353.935,
+          "change": "as"
+        },
+        {
+          "ttl": 19,
+          "ip": "150.228.220.170",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 353.935,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        152605,
+        38193,
+        6939,
+        12389,
+        60299,
+        41798,
+        14593
+      ],
+      "country_path": [
+        "PK",
+        "SG",
+        "FR",
+        "DE",
+        "RU",
+        "KZ"
+      ],
+      "ixps": [
+        "Equinix_Singapore"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (49.2%, AS9198 \u2192 uln10076)",
+      "id": "ubuntu_1759196860_0000000000193405",
+      "date": "2026-06-07",
+      "src_asn": 9198,
+      "src_asn_name": "JSC Kazakhtelecom",
+      "dst_site": "uln10076",
+      "dst_city": "M\u00f6r\u00f6n",
+      "dst_country": "MN",
+      "dst_asn": 10076,
+      "reached_dst": true,
+      "ndt_rtt_ms": 225.937,
+      "ndt_throughput_mbps": 14.22707057619193,
+      "ndt_loss_rate": 0.4920266166950066,
+      "distance_km": 11654.756226045985,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "202.5.192.28",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "202.5.197.1",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.178,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "202.5.197.8",
+          "asn": 10076,
+          "org": "Erdemnet MNREN",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 3.346,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "10.128.14.17",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 2.569,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "10.128.14.26",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 3.013,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "180.149.97.29",
+          "asn": 45204,
+          "org": "Gemnet",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 1.707,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "180.149.92.61",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "MN",
+          "city": "Ulaanbaatar",
+          "rtt": 2.308,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "180.149.97.178",
+          "asn": 45204,
+          "org": "Gemnet",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 61.491,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "101.203.107.237",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 63.661,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "210.173.176.137",
+          "asn": 12389,
+          "org": "Rostelecom",
+          "ixp": "JPNAP_Tokyo:_Peering",
+          "country": "JP",
+          "city": "Tokyo",
+          "rtt": 126.575,
+          "change": "ixp"
+        },
+        {
+          "ttl": 14,
+          "ip": "172.29.34.137",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 129.641,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "188.254.34.50",
+          "asn": 12389,
+          "org": "Rostelecom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Omsk",
+          "rtt": 179.016,
+          "change": "country"
+        },
+        {
+          "ttl": 16,
+          "ip": "92.47.151.99",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Astana",
+          "rtt": 224.877,
+          "change": "as"
+        },
+        {
+          "ttl": 17,
+          "ip": "92.47.150.22",
+          "asn": 50482,
+          "org": "JSC Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Astana",
+          "rtt": 213.31,
+          "change": "as"
+        },
+        {
+          "ttl": 18,
+          "ip": "82.200.243.189",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 225.225,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        10076,
+        45204,
+        12389,
+        9198,
+        50482,
+        9198
+      ],
+      "country_path": [
+        "MN",
+        "JP",
+        "RU",
+        "KZ"
+      ],
+      "ixps": [
+        "JPNAP_Tokyo:_Peering"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,274 ms, AS14593 \u2192 lhe152605)",
+      "id": "m-lab_1768830652_0000000000A66B0D",
+      "date": "2026-06-11",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "lhe152605",
+      "dst_city": "Lahore",
+      "dst_country": "PK",
+      "dst_asn": 152605,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4273.943,
+      "ndt_throughput_mbps": 0.021479401840459975,
+      "ndt_loss_rate": 0.02328498627989024,
+      "distance_km": 8557.126787315521,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "157.10.7.248",
+          "asn": 152605,
+          "org": "Z COM NETWORKS",
+          "ixp": "",
+          "country": "PK",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "110.93.205.184",
+          "asn": 38193,
+          "org": "Trans World Associates",
+          "ixp": "",
+          "country": "PK",
+          "city": "Lahore",
+          "rtt": 0.98,
+          "change": "as"
+        },
+        {
+          "ttl": 3,
+          "ip": "110.93.252.50",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 19.19,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "110.93.252.136",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 20.471,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "110.93.253.125",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 125.003,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "110.93.255.196",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "PK",
+          "city": "Karachi",
+          "rtt": 146.964,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "81.211.81.125",
+          "asn": 3216,
+          "org": "VimpelCom",
+          "ixp": "",
+          "country": "RU",
+          "city": "Moscow",
+          "rtt": 208.911,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "92.47.151.105",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Shymkent",
+          "rtt": 239.716,
+          "change": "as"
+        },
+        {
+          "ttl": 11,
+          "ip": "95.59.172.10",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 239.014,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "92.47.145.108",
+          "asn": 50482,
+          "org": "JSC Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 234.054,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "92.46.49.254",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 236.584,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        152605,
+        38193,
+        3216,
+        9198,
+        50482,
+        9198
+      ],
+      "country_path": [
+        "PK",
+        "RU",
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (234 Mbps, AS9198 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_00000000003ABD56",
+      "date": "2026-06-13",
+      "src_asn": 9198,
+      "src_asn_name": "JSC Kazakhtelecom",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 87.618,
+      "ndt_throughput_mbps": 234.22745159842594,
+      "ndt_loss_rate": 0.0023773425916347713,
+      "distance_km": 1738.707356949398,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "89.218.6.73",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 16.821,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "92.47.151.207",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Boralday",
+          "rtt": 88.661,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "95.59.172.13",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 87.166,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "82.200.243.43",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Aqtobe",
+          "rtt": 91.788,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        9198
+      ],
+      "country_path": [
+        "KZ"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (50.3 ms, AS9198 \u2192 hel396982)",
+      "id": "mlab1-hel03_1760049687_00000000003CEA5E",
+      "date": "2026-06-18",
+      "src_asn": 9198,
+      "src_asn_name": "JSC Kazakhtelecom",
+      "dst_site": "hel396982",
+      "dst_city": "Lappeenranta",
+      "dst_country": "FI",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 50.335,
+      "ndt_throughput_mbps": 49.22625403600797,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 6630.025588717017,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.166.0.5",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "89.218.6.73",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 15.888,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "92.47.151.207",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Boralday",
+          "rtt": 54.693,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "95.59.170.53",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Astana",
+          "rtt": 51.168,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "178.89.7.149",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Qaraghandy",
+          "rtt": 55.029,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "178.89.7.150",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Qaraghandy",
+          "rtt": 53.856,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "95.59.170.52",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Astana",
+          "rtt": 83.528,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "95.59.172.13",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Almaty",
+          "rtt": 82.58,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "92.47.151.126",
+          "asn": 9198,
+          "org": "Kazakhtelecom",
+          "ixp": "",
+          "country": "KZ",
+          "city": "Oral",
+          "rtt": 81.492,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        9198
+      ],
+      "country_path": [
+        "KZ"
+      ],
+      "ixps": []
+    }
+  ]
+}

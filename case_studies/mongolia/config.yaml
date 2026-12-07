@@ -1,0 +1,240 @@
+# Mongolia GIGA School Traceroute Analysis
+# ==========================================
+
+country_code: "MN"
+country_name: "Mongolia"
+
+# School IP lists — one per time period.
+# Use different lists for periods when the giga-meter flag wasn't set.
+school_ip_lists:
+  - label: "all"
+    source: "bigquery"
+    iso3_code: "MNG"
+
+# Data periods to analyze.
+# Each maps to a HERMES-enriched parquet file.
+# Paths are relative to the repo root (not this config file).
+data_periods:
+  - label: "January 2025"
+    parquet: "output/cache/giga_MN_january2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-01-01"
+    date_end: "2025-01-31"
+
+  - label: "February 2025"
+    parquet: "output/cache/giga_MN_february2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-02-01"
+    date_end: "2025-02-28"
+
+  - label: "March 2025"
+    parquet: "output/cache/giga_MN_march2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-03-01"
+    date_end: "2025-03-31"
+
+  - label: "April 2025"
+    parquet: "output/cache/giga_MN_april2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-04-01"
+    date_end: "2025-04-30"
+
+  - label: "May 2025"
+    parquet: "output/cache/giga_MN_may2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-05-01"
+    date_end: "2025-05-31"
+
+  - label: "June 2025"
+    parquet: "output/cache/giga_MN_june2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-06-01"
+    date_end: "2025-06-30"
+
+  - label: "July 2025"
+    parquet: "output/cache/giga_MN_july2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-07-01"
+    date_end: "2025-07-31"
+
+  - label: "August 2025"
+    parquet: "output/cache/giga_MN_august2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-08-01"
+    date_end: "2025-08-31"
+
+  - label: "September 2025"
+    parquet: "output/cache/giga_MN_september2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-09-01"
+    date_end: "2025-09-30"
+
+  - label: "October 2025"
+    parquet: "output/cache/giga_MN_october2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-10-01"
+    date_end: "2025-10-31"
+
+  - label: "November 2025"
+    parquet: "output/cache/giga_MN_november2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-11-01"
+    date_end: "2025-11-30"
+
+  - label: "December 2025"
+    parquet: "output/cache/giga_MN_december2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-12-01"
+    date_end: "2025-12-31"
+
+  - label: "January 2026"
+    parquet: "output/cache/giga_MN_january2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-01-01"
+    date_end: "2026-01-31"
+
+  - label: "February 2026"
+    parquet: "output/cache/giga_MN_february2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-02-01"
+    date_end: "2026-02-28"
+
+  - label: "March 2026"
+    parquet: "output/cache/giga_MN_march2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-03-01"
+    date_end: "2026-03-31"
+
+  - label: "April 2026"
+    parquet: "output/cache/giga_MN_april2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-04-01"
+    date_end: "2026-04-30"
+
+  - label: "May 2026"
+    parquet: "output/cache/giga_MN_may2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-05-01"
+    date_end: "2026-05-31"
+
+# Server metadata (for plot labels and representative path selection).
+# Local vs international is determined automatically from the data by
+# comparing dst_country to country_code — you don't need to classify them.
+# This section just provides city names for display.
+  - label: "June 2026"
+    parquet: "output/cache/giga_MN_june2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-06-01"
+    date_end: "2026-06-30"
+
+  - label: "July 2026"
+    parquet: "output/cache/giga_MN_july2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-07-01"
+    date_end: "2026-07-31"
+
+  - label: "August 2026"
+    parquet: "output/cache/giga_MN_august2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-08-01"
+    date_end: "2026-08-31"
+
+  - label: "September 2026"
+    parquet: "output/cache/giga_MN_september2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-09-01"
+    date_end: "2026-09-30"
+
+  - label: "October 2026"
+    parquet: "output/cache/giga_MN_october2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-10-01"
+    date_end: "2026-10-31"
+
+  - label: "November 2026"
+    parquet: "output/cache/giga_MN_november2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-11-01"
+    date_end: "2026-11-30"
+servers:
+  local:
+    - site: "uln10076"
+      city: "Ulaanbaatar"
+  international:
+    - site: "icn02"
+      city: "Seoul"
+    - site: "lhe152605"
+      city: "Lahore"
+
+# ASNs belonging to M-Lab / Google server infrastructure.
+# Excluded from transit analysis (they are the destination, not transit).
+server_hosting_asns: [396982, 15169]
+
+# Map viewport for geographic path visualizations.
+map_viewport:
+  center_lat: 40
+  center_lon: 90
+  lat_range: [10, 65]
+  lon_range: [25, 150]
+
+# Representative paths for per-path map visualizations.
+# Each entry selects a median-length traceroute matching the filter.
+representative_paths:
+  - label: "Domestic: Univision → UB"
+    dst_site: "uln10076"
+    src_asn: 17882
+  - label: "Domestic: Starlink → Tokyo → UB"
+    dst_site: "uln10076"
+    src_asn: 14593
+  - label: "International: Univision → HK → Seoul"
+    dst_site: "icn02"
+    src_asn: 17882
+  - label: "International: Mongolia Telecom → JP → Seoul"
+    dst_site: "icn02"
+    src_asn: 9934
+  - label: "International: ERDEMNET → HK → Seoul"
+    dst_site: "icn02"
+    src_asn: 10076
+  - label: "International: ERDEMNET → Lahore"
+    dst_site: "lhe152605"
+    src_asn: 10076
+
+# Optional ASN color overrides for plots.
+asn_colors:
+  15169: "#4285F4"    # Google
+  396982: "#4285F4"   # Google M-Lab
+  45204: "#FF6D01"    # Gemnet
+  17882: "#0F9D58"    # Univision
+  10076: "#AB47BC"    # ERDEMNET
+  9934: "#F4511E"     # Mongolia Telecom
+  9484: "#00ACC1"     # Mobinet
+  55805: "#E91E63"    # MobiCom
+  14593: "#212121"    # Starlink
+  2914: "#FFC107"     # NTT
+  10099: "#795548"    # ChinaNet HK
+
+output_dir: "output/plots"
+results_dir: "output/results/mongolia"

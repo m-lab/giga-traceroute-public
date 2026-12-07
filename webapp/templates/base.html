@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}GIGA Traceroute Studies{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Libre+Franklin:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="{{ static_url('app.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="{{ index_href }}">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">GIGA<span class="brand-dim"> Traceroute Studies</span></span>
+    </a>
+    <div class="topbar-logos">
+      <a href="https://www.measurementlab.net/" target="_blank" rel="noopener" aria-label="M-Lab">
+        <img class="org-logo" src="{{ static_url('img/mlab-logo.svg') }}" alt="M-Lab">
+      </a>
+      <a href="https://giga.global/" target="_blank" rel="noopener" aria-label="GIGA">
+        <img class="org-logo" src="{{ static_url('img/giga-logo.svg') }}" alt="GIGA">
+      </a>
+    </div>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer class="site-foot">
+    <span>GIGA Traceroute Studies</span>
+    <span class="foot-dim">M-Lab measurements · school connectivity research</span>
+    <a class="foot-feedback" href="https://github.com/m-lab/GIGA-traceroute/issues"
+       target="_blank" rel="noopener">Send feedback ↗</a>
+  </footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

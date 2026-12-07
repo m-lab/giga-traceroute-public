@@ -1,0 +1,259 @@
+Reading light columns from cache/giga_MN_may2026.parquet ...
+  163,201 measurements
+
+Selected 9 interesting measurements; loading hop detail...
+
+
+########## Longest geographic path (26999 km, AS17882 -> icn02) ##########
+==============================================================================================================
+  Measurement ID : ndt-virtual-8qd66_1777532835_0000000000342220
+  Date           : 2026-05-30
+  Client IP      : 2405:5700:304:12ed:a93c:ba75:7fc5:83e5
+  Source ASN     : AS17882 (The first E-commerce and TriplePlay Service ISP in Mongolia.)
+  Source City    : N/A
+  Destination    : icn02 (Seoul)
+  NDT RTT        : 103.16 ms
+  NDT Throughput : 13.430675749473028 Mbps
+  NDT Loss Rate  : 0.13622955753346397
+  Fwd Distance   : 26998.510779370863 km
+==============================================================================================================
+
+TTL  IP Address            rDNS                                     ASN  Organization               IXP              Country  City                        RTT(ms)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  2600:1901:8180:af78:                                       AS396982  Google Cloud                                     KR  Seoul                           0.0
+  2  ::ffff:108.170.235.1                                                                                                                                    51.0
+  3  2001:4860:1:1::4d1                                         AS15169  Google LLC                                       US  Dallas                        105.3 <-- AS change
+  4  2401:d600:0:2fff::44                                       AS45204  Gemnet                                           HK  Hong Kong                      99.6 <-- AS change
+  5  2401:d600:0:10c::2                                         AS45204  Gemnet                                           MN  Ulan Bator                    107.1 <-- country change
+  6  2401:d600:0:1fff::3                                        AS45204  Gemnet                                           MN  Ulan Bator                    100.5
+  7  2405:5700:ffff:ffff:                                       AS17882  Univision Mongolia                               MN  Ulan Bator                    105.5 <-- AS change
+  8  2405:5700:ffff:ffff:                                       AS17882  Univision Mongolia                               MN  Ulan Bator                    101.5
+  9  2405:5700:ffff:ffff:                                       AS17882  Univision Mongolia                               MN  Ulan Bator                    103.0
+
+  AS path      : AS396982 -> AS15169 -> AS45204 -> AS17882
+  Country path : KR -> US -> HK -> MN
+  IXPs crossed : none
+
+
+########## Highest packet loss (0.655, AS17882 -> uln10076) ##########
+==============================================================================================================
+  Measurement ID : ubuntu_1759196851_0000000000166117
+  Date           : 2026-05-18
+  Client IP      : 66.181.179.110
+  Source ASN     : AS17882 (The first E-commerce and TriplePlay Service ISP in Mongolia.)
+  Source City    : N/A
+  Destination    : uln10076 (Mörön)
+  NDT RTT        : 3.0 ms
+  NDT Throughput : 0.06883707594191878 Mbps
+  NDT Loss Rate  : 0.6554125342899346
+  Fwd Distance   : 11.472306508562472 km
+==============================================================================================================
+
+TTL  IP Address            rDNS                                     ASN  Organization               IXP              Country  City                        RTT(ms)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  202.5.192.28                                               AS10076  Erdemnet MNREN                                   MN                                  0.0
+  2  202.5.197.1                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      4.1
+  3  202.5.197.8                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      2.2
+  4  10.128.14.17                                                                                                                                             1.9
+  5  10.128.14.5                                                                                                                                              1.1
+  6  10.128.14.102                                                                                                                                            1.4
+
+  AS path      : AS10076
+  Country path : MN
+  IXPs crossed : none
+
+
+########## Highest RTT (2444 ms, AS17882 -> uln10076) ##########
+==============================================================================================================
+  Measurement ID : ubuntu_1759196851_0000000000134398
+  Date           : 2026-05-01
+  Client IP      : 66.181.161.216
+  Source ASN     : AS17882 (The first E-commerce and TriplePlay Service ISP in Mongolia.)
+  Source City    : N/A
+  Destination    : uln10076 (Mörön)
+  NDT RTT        : 2443.517 ms
+  NDT Throughput : 0.1437967237223743 Mbps
+  NDT Loss Rate  : 0.0779896013864818
+  Fwd Distance   : 11.472306508562472 km
+==============================================================================================================
+
+TTL  IP Address            rDNS                                     ASN  Organization               IXP              Country  City                        RTT(ms)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  202.5.192.28                                               AS10076  Erdemnet MNREN                                   MN                                  0.0
+  2  202.5.197.1                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      1.4
+  3  202.5.197.8                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      3.0
+  4  10.128.14.17                                                                                                                                             2.0
+
+  AS path      : AS10076
+  Country path : MN
+  IXPs crossed : none
+
+
+########## Lowest RTT (0.0 ms, AS17882 -> icn02) ##########
+==============================================================================================================
+  Measurement ID : ndt-virtual-8qd66_1777532835_00000000002805F4
+  Date           : 2026-05-25
+  Client IP      : 66.181.160.72
+  Source ASN     : AS17882 (The first E-commerce and TriplePlay Service ISP in Mongolia.)
+  Source City    : N/A
+  Destination    : icn02 (Seoul)
+  NDT RTT        : 0.0 ms
+  NDT Throughput : 0.0 Mbps
+  NDT Loss Rate  : 0.0
+  Fwd Distance   : 0.21281315855134067 km
+==============================================================================================================
+
+TTL  IP Address            rDNS                                     ASN  Organization               IXP              Country  City                        RTT(ms)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  10.29.0.5                                                                                                                                                0.0
+  2  64.233.174.23                                              AS15169  Google LLC                                                                          48.5
+  3  180.149.95.73                                              AS45204  Gemnet                                                                              98.0 <-- AS change
+  4  180.149.97.185                                             AS45204  Gemnet                                           MN  Ulan Bator                    109.7
+  5  180.149.92.62                                                                                                                                           98.7
+
+  AS path      : AS15169 -> AS45204
+  Country path : MN
+  IXPs crossed : none
+
+
+########## Highest throughput (846 Mbps, AS17882 -> uln10076) ##########
+==============================================================================================================
+  Measurement ID : ubuntu_1759196851_000000000013DD49
+  Date           : 2026-05-01
+  Client IP      : 202.70.41.57
+  Source ASN     : AS17882 (The first E-commerce and TriplePlay Service ISP in Mongolia.)
+  Source City    : N/A
+  Destination    : uln10076 (Mörön)
+  NDT RTT        : 1.672 ms
+  NDT Throughput : 846.2253240957131 Mbps
+  NDT Loss Rate  : 0.0012578423747058576
+  Fwd Distance   : 11.472306508562472 km
+==============================================================================================================
+
+TTL  IP Address            rDNS                                     ASN  Organization               IXP              Country  City                        RTT(ms)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  202.5.192.28                                               AS10076  Erdemnet MNREN                                   MN                                  0.0
+  2  202.5.197.1                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      2.3
+  3  202.5.197.8                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                     27.5
+  4  10.128.14.1                                                                                                                                             18.6
+  5  202.70.41.57                                               AS17882  Univision Mongolia                               MN  Ulan Bator                     20.0 <-- AS change
+  6  202.70.41.57                                               AS17882  Univision Mongolia                               MN  Ulan Bator                     20.0
+
+  AS path      : AS10076 -> AS17882
+  Country path : MN
+  IXPs crossed : none
+
+
+########## Typical path for AS17882 (The first E-commerce and Tripl) ##########
+==============================================================================================================
+  Measurement ID : ubuntu_1759196851_000000000013588F
+  Date           : 2026-05-01
+  Client IP      : 202.70.36.221
+  Source ASN     : AS17882 (The first E-commerce and TriplePlay Service ISP in Mongolia.)
+  Source City    : N/A
+  Destination    : uln10076 (Mörön)
+  NDT RTT        : 16.296 ms
+  NDT Throughput : 93.57901868669214 Mbps
+  NDT Loss Rate  : 0.030206874236260173
+  Fwd Distance   : 11.472306508562472 km
+==============================================================================================================
+
+TTL  IP Address            rDNS                                     ASN  Organization               IXP              Country  City                        RTT(ms)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  202.5.192.28                                               AS10076  Erdemnet MNREN                                   MN                                  0.0
+  2  202.5.197.1                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      1.6
+  3  202.5.197.8                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      2.0
+  4  10.128.14.1                                                                                                                                              2.0
+  5  202.70.36.221                                              AS17882  Univision Mongolia                               MN  Ulan Bator                     16.1 <-- AS change
+  6  202.70.36.221                                              AS17882  Univision Mongolia                               MN  Ulan Bator                     16.1
+
+  AS path      : AS10076 -> AS17882
+  Country path : MN
+  IXPs crossed : none
+
+
+########## Typical path for AS9484 (Mobinet ISP, MobiCom Corporati) ##########
+==============================================================================================================
+  Measurement ID : ubuntu_1759196851_0000000000163DF3
+  Date           : 2026-05-17
+  Client IP      : 202.21.99.86
+  Source ASN     : AS9484 (Mobinet ISP, MobiCom Corporation)
+  Source City    : N/A
+  Destination    : uln10076 (Mörön)
+  NDT RTT        : 9.09 ms
+  NDT Throughput : 16.189647654293957 Mbps
+  NDT Loss Rate  : 0.0036461604560795655
+  Fwd Distance   : 11.472306508562472 km
+==============================================================================================================
+
+TTL  IP Address            rDNS                                     ASN  Organization               IXP              Country  City                        RTT(ms)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  202.5.192.28                                               AS10076  Erdemnet MNREN                                   MN                                  0.0
+  2  202.5.197.1                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      1.2
+  3  202.5.197.198                                              AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      1.1
+  4  202.131.252.202                                             AS9484  Mobinet                                                                              0.7 <-- AS change
+
+  AS path      : AS10076 -> AS9484
+  Country path : MN
+  IXPs crossed : none
+
+
+########## Typical path for AS14593 (Space Exploration Technologies) ##########
+==============================================================================================================
+  Measurement ID : ubuntu_1759196851_000000000014C4F7
+  Date           : 2026-05-07
+  Client IP      : 150.228.177.1
+  Source ASN     : AS14593 (Space Exploration Technologies Corporation)
+  Source City    : N/A
+  Destination    : uln10076 (Mörön)
+  NDT RTT        : 108.415 ms
+  NDT Throughput : 11.108096739528229 Mbps
+  NDT Loss Rate  : 0.006095323027932691
+  Fwd Distance   : 6030.020494881044 km
+==============================================================================================================
+
+TTL  IP Address            rDNS                                     ASN  Organization               IXP              Country  City                        RTT(ms)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  202.5.192.28                                               AS10076  Erdemnet MNREN                                   MN                                  0.0
+  2  202.5.197.1                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      1.2
+  3  202.5.197.8                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      1.7
+  4  10.128.14.17                                                                                                                                             1.9
+  5  10.128.14.26                                                                                                                                             1.7
+  6  180.149.97.29                                              AS45204  Gemnet                                           MN  Ulan Bator                      1.4 <-- AS change
+  7  180.149.92.77                                                                                                        MN  Ulan Bator                      1.6
+  8  180.149.97.178                                             AS45204  Gemnet                                           JP  Tokyo                          62.3 <-- country change
+  9  210.171.225.189                                            AS14593  SpaceX Starlink            JPIX_TOKYO            JP  Tokyo                          62.9 <-- IXP
+ 10  206.224.70.179                                             AS14593  SpaceX Starlink                                  JP  Tokyo                          62.8
+ 11  206.224.70.195                                             AS14593  SpaceX Starlink                                  JP  Tokyo                          62.9
+
+  AS path      : AS10076 -> AS45204 -> AS14593
+  Country path : MN -> JP
+  IXPs crossed : JPIX_TOKYO
+
+
+########## Typical path for AS9934 (Mongolia Telecom) ##########
+==============================================================================================================
+  Measurement ID : ubuntu_1759196851_000000000013E1C6
+  Date           : 2026-05-04
+  Client IP      : 202.179.28.10
+  Source ASN     : AS9934 (Mongolia Telecom)
+  Source City    : N/A
+  Destination    : uln10076 (Mörön)
+  NDT RTT        : 14.695 ms
+  NDT Throughput : 61.082645487577174 Mbps
+  NDT Loss Rate  : 0.003257435372915597
+  Fwd Distance   : 11.472306508562472 km
+==============================================================================================================
+
+TTL  IP Address            rDNS                                     ASN  Organization               IXP              Country  City                        RTT(ms)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  202.5.192.28                                               AS10076  Erdemnet MNREN                                   MN                                  0.0
+  2  202.5.197.1                                                AS10076  Erdemnet MNREN                                   MN  Ulan Bator                      1.9
+  3  103.17.109.226                                             AS56301  National Data Center                             MN  Ulan Bator                      1.7 <-- AS change
+  4  103.17.109.147                                             AS56301  National Data Center                             MN  Ulan Bator                      0.9
+  5  202.179.0.34                                                AS9934  Mongolia Telecom                                 MN  Ulan Bator                      1.5 <-- AS change
+
+  AS path      : AS10076 -> AS56301 -> AS9934
+  Country path : MN
+  IXPs crossed : none
+

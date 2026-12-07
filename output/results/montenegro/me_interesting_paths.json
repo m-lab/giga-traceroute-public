@@ -1,0 +1,2211 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (1,644 km, AS43940 \u2192 tgd01)",
+      "id": "ndt-t226w_1768390980_00000000001A8D6D",
+      "date": "2026-02-07",
+      "src_asn": 43940,
+      "src_asn_name": "Drustvo za telekomunikacije \"MTEL\" DOO",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 14.136,
+      "ndt_throughput_mbps": 282.69161465440504,
+      "ndt_loss_rate": 0.015359273704386438,
+      "distance_km": 1643.8143551860026,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.02,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.525,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 8.632,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.240.145",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Osijek",
+          "rtt": 10.709,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.144.49",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.501,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "195.29.110.146",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 15.49,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.249.122",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 16.477,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "212.200.7.68",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 11.705,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "212.200.250.222",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Novi Beograd",
+          "rtt": 12.781,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "213.133.1.194",
+          "asn": 43940,
+          "org": "Drustvo za telekomunikacije \"MTEL\" DOO",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 13.998,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "109.72.98.129",
+          "asn": 43940,
+          "org": "Drustvo za telekomunikacije \"MTEL\" DOO",
+          "ixp": "",
+          "country": "ME",
+          "city": "Nik\u0161i\u0107",
+          "rtt": 15.46,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "109.72.98.177",
+          "asn": 43940,
+          "org": "Drustvo za telekomunikacije \"MTEL\" DOO",
+          "ixp": "",
+          "country": "ME",
+          "city": "Nik\u0161i\u0107",
+          "rtt": 15.46,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585,
+        5391,
+        8400,
+        43940
+      ],
+      "country_path": [
+        "ME",
+        "HR",
+        "RS",
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (56.1%, AS8585 \u2192 tgd01)",
+      "id": "ndt-4wcdv_1770485671_000000000013688E",
+      "date": "2026-02-24",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 28.733,
+      "ndt_throughput_mbps": 0.04988714223625074,
+      "ndt_loss_rate": 0.5612919963678817,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 2.479,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.157",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.571,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,884 ms, AS43940 \u2192 tgd01)",
+      "id": "ndt-xnrbq_1770320792_0000000000050617",
+      "date": "2026-02-14",
+      "src_asn": 43940,
+      "src_asn_name": "Drustvo za telekomunikacije \"MTEL\" DOO",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3884.005,
+      "ndt_throughput_mbps": 0.1058661942393057,
+      "ndt_loss_rate": 0.226497052435619,
+      "distance_km": 1115.0656201673453,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.11",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.074,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.265,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 5.706,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.129.25",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.381,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.3.145",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.487,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "195.29.110.118",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 15.336,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.249.122",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 16.385,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "212.200.7.68",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 11.653,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        8585,
+        5391,
+        8400
+      ],
+      "country_path": [
+        "ME",
+        "HR",
+        "RS"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (1,103 Mbps, AS8585 \u2192 tgd01)",
+      "id": "ndt-t226w_1770485671_00000000000CBD1B",
+      "date": "2026-02-17",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4.018,
+      "ndt_throughput_mbps": 1102.674366625707,
+      "ndt_loss_rate": 0.040342319854777486,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 2.571,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.157",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.593,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.4 ms, AS8585 \u2192 tgd01)",
+      "id": "ndt-t226w_1770485671_00000000000F6F74",
+      "date": "2026-02-27",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 0.371,
+      "ndt_throughput_mbps": 331.3292624890563,
+      "ndt_loss_rate": 0.0756447689593699,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.215,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (2,748 km, AS43940 \u2192 tgd01)",
+      "id": "ndt-jdfdv_1772202946_0000000000213388",
+      "date": "2026-03-30",
+      "src_asn": 43940,
+      "src_asn_name": "Drustvo za telekomunikacije \"MTEL\" DOO",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 29.06,
+      "ndt_throughput_mbps": 92.57320530253331,
+      "ndt_loss_rate": 0.008429580080146411,
+      "distance_km": 2748.258411268982,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.029,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.348,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Dubrovnik",
+          "rtt": 6.45,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.144.157",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Osijek",
+          "rtt": 10.508,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.144.49",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.697,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "195.29.224.10",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.933,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "184.104.205.21",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 27.665,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "184.104.189.130",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 29.482,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "195.219.220.130",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 47.038,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "80.231.65.19",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 33.078,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "212.200.5.69",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 32.794,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "212.200.5.70",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 32.429,
+          "change": "country"
+        },
+        {
+          "ttl": 15,
+          "ip": "212.200.162.214",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 27.815,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585,
+        5391,
+        6939,
+        6453,
+        8400
+      ],
+      "country_path": [
+        "ME",
+        "HR",
+        "DE",
+        "RS"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (56.1%, AS8585 \u2192 tgd01)",
+      "id": "ndt-4wcdv_1770485671_000000000013688E",
+      "date": "2026-03-02",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 28.733,
+      "ndt_throughput_mbps": 0.04988714223625074,
+      "ndt_loss_rate": 0.5612919963678817,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 2.479,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.157",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.571,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,773 ms, AS43940 \u2192 tgd01)",
+      "id": "ndt-4wcdv_1772149871_0000000000172614",
+      "date": "2026-03-22",
+      "src_asn": 43940,
+      "src_asn_name": "Drustvo za telekomunikacije \"MTEL\" DOO",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 3773.038,
+      "ndt_throughput_mbps": 0.2461686711265126,
+      "ndt_loss_rate": 0.1652144392893516,
+      "distance_km": 1117.3421984881002,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.956,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.623,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 6.637,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.225.105",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 11.048,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.224.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.601,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "195.29.144.198",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 15.618,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.249.122",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 17.432,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "212.200.6.182",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 16.978,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "212.200.7.78",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 12.146,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "212.200.162.214",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 11.972,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585,
+        5391,
+        8400
+      ],
+      "country_path": [
+        "ME",
+        "HR",
+        "RS"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (1,087 Mbps, AS8585 \u2192 tgd01)",
+      "id": "ndt-9kt7m_1772286721_0000000000105773",
+      "date": "2026-03-16",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 3.467,
+      "ndt_throughput_mbps": 1087.088191387449,
+      "ndt_loss_rate": 0.001172927012971113,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.11",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 2.438,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.157",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.577,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.4 ms, AS8585 \u2192 tgd01)",
+      "id": "ndt-jdfdv_1772202946_000000000004BA36",
+      "date": "2026-03-04",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 0.361,
+      "ndt_throughput_mbps": 322.4551293645014,
+      "ndt_loss_rate": 0.07765947617918648,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.221,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (2,748 km, AS43940 \u2192 tgd01)",
+      "id": "ndt-jdfdv_1772202946_0000000000213388",
+      "date": "2026-04-02",
+      "src_asn": 43940,
+      "src_asn_name": "Drustvo za telekomunikacije \"MTEL\" DOO",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 29.06,
+      "ndt_throughput_mbps": 92.57320530253331,
+      "ndt_loss_rate": 0.008429580080146411,
+      "distance_km": 2748.258411268982,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.029,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.348,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Dubrovnik",
+          "rtt": 6.45,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.144.157",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Osijek",
+          "rtt": 10.508,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.144.49",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.697,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "195.29.224.10",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.933,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "184.104.205.21",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 27.665,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "184.104.189.130",
+          "asn": 6939,
+          "org": "Hurricane Electric",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 29.482,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "195.219.220.130",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 47.038,
+          "change": "as"
+        },
+        {
+          "ttl": 12,
+          "ip": "80.231.65.19",
+          "asn": 6453,
+          "org": "TATA Communications Ltd",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 33.078,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "212.200.5.69",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "DE",
+          "city": "Frankfurt",
+          "rtt": 32.794,
+          "change": "as"
+        },
+        {
+          "ttl": 14,
+          "ip": "212.200.5.70",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 32.429,
+          "change": "country"
+        },
+        {
+          "ttl": 15,
+          "ip": "212.200.162.214",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 27.815,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585,
+        5391,
+        6939,
+        6453,
+        8400
+      ],
+      "country_path": [
+        "ME",
+        "HR",
+        "DE",
+        "RS"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (58.3%, AS8585 \u2192 tgd01)",
+      "id": "ndt-8xn8k_1772202946_000000000049792C",
+      "date": "2026-04-30",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1.896,
+      "ndt_throughput_mbps": 0.061902677018666044,
+      "ndt_loss_rate": 0.5827429728053279,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.221,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,592 ms, AS8585 \u2192 tgd01)",
+      "id": "ndt-x4gd8_1777422920_000000000002E29E",
+      "date": "2026-04-30",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 3591.824,
+      "ndt_throughput_mbps": 0.012763798820961363,
+      "ndt_loss_rate": 0.05494197454728934,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 2.321,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (1,101 Mbps, AS8585 \u2192 tgd01)",
+      "id": "ndt-9kt7m_1772286721_00000000003C7989",
+      "date": "2026-04-19",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 3.919,
+      "ndt_throughput_mbps": 1100.9748633293761,
+      "ndt_loss_rate": 0.04280504109813241,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.11",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 2.505,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.157",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.589,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.4 ms, AS8585 \u2192 tgd01)",
+      "id": "ndt-jdfdv_1772202946_00000000003AA197",
+      "date": "2026-04-17",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 0.375,
+      "ndt_throughput_mbps": 301.8300871487689,
+      "ndt_loss_rate": 0.09944800250187676,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.225,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (15,461 km, AS43940 \u2192 tgd01)",
+      "id": "ndt-2rz66_1777643235_000000000005D6C7",
+      "date": "2026-05-08",
+      "src_asn": 43940,
+      "src_asn_name": "Drustvo za telekomunikacije \"MTEL\" DOO",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 133.621,
+      "ndt_throughput_mbps": 35.05700753180215,
+      "ndt_loss_rate": 0.1790585847468697,
+      "distance_km": 15460.714375867034,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.11",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.013,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.071,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Dubrovnik",
+          "rtt": 6.502,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.240.137",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.684,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.224.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.451,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "195.29.240.162",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 19.491,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "80.156.163.76",
+          "asn": 3320,
+          "org": "Deutsche Telekom",
+          "ixp": "",
+          "country": "DE",
+          "city": "Essen",
+          "rtt": 126.635,
+          "change": "as"
+        },
+        {
+          "ttl": 9,
+          "ip": "62.154.14.78",
+          "asn": 3320,
+          "org": "Deutsche Telekom",
+          "ixp": "",
+          "country": "US",
+          "city": "Alexandria",
+          "rtt": 126.18,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        8585,
+        5391,
+        3320
+      ],
+      "country_path": [
+        "ME",
+        "HR",
+        "DE",
+        "US"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (60.1%, AS43940 \u2192 tgd01)",
+      "id": "ndt-x4gd8_1777422920_00000000000EEECD",
+      "date": "2026-05-19",
+      "src_asn": 43940,
+      "src_asn_name": "Drustvo za telekomunikacije \"MTEL\" DOO",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 29.454,
+      "ndt_throughput_mbps": 0.05531456716513501,
+      "ndt_loss_rate": 0.6006081881805783,
+      "distance_km": 1294.5335858985973,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.953,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 15.066,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Dubrovnik",
+          "rtt": 8.903,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.144.85",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Osijek",
+          "rtt": 10.653,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.224.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 15.353,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "195.29.3.46",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 15.333,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.249.122",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 27.758,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "212.200.7.68",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 11.57,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        8585,
+        5391,
+        8400
+      ],
+      "country_path": [
+        "ME",
+        "HR",
+        "RS"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,992 ms, AS8585 \u2192 tgd01)",
+      "id": "ndt-2rz66_1777643235_0000000000048CD7",
+      "date": "2026-05-06",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 3992.039,
+      "ndt_throughput_mbps": 0.17456532734283142,
+      "ndt_loss_rate": 0.1605872906629961,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.11",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.224,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "195.66.169.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.417,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "31.204.251.63",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.417,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (946 Mbps, AS8585 \u2192 tgd01)",
+      "id": "ndt-8xn8k_1777547010_00000000000FFE9C",
+      "date": "2026-05-20",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1.59,
+      "ndt_throughput_mbps": 946.2604656929898,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.202,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.4 ms, AS8585 \u2192 tgd01)",
+      "id": "ndt-8xn8k_1777547010_00000000001C906B",
+      "date": "2026-05-28",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 0.38,
+      "ndt_throughput_mbps": 152.85007624329978,
+      "ndt_loss_rate": 0.12511828301414724,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.22,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (2,271 km, AS198961 \u2192 tgd01)",
+      "id": "ndt-x4gd8_1777422920_000000000025BEBB",
+      "date": "2026-06-01",
+      "src_asn": 198961,
+      "src_asn_name": "Orion Telekom Tim d.o.o.Beograd",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": false,
+      "ndt_rtt_ms": 36.962,
+      "ndt_throughput_mbps": 15.531916806948473,
+      "ndt_loss_rate": 0.011564200838629838,
+      "distance_km": 2271.379007426611,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.098,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.133",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 5.194,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "195.29.249.69",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Dubrovnik",
+          "rtt": 6.314,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.29.224.165",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 10.131,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "195.29.3.145",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 9.927,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "195.29.110.146",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 14.882,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "195.29.249.122",
+          "asn": 5391,
+          "org": "Croatian Telecom",
+          "ixp": "",
+          "country": "HR",
+          "city": "Zagreb",
+          "rtt": 16.792,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "212.200.7.68",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "RS",
+          "city": "Belgrade",
+          "rtt": 11.318,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "212.200.250.222",
+          "asn": 8400,
+          "org": "TSSRB - Telekom Srbija",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 11.534,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "213.133.31.26",
+          "asn": 43940,
+          "org": "Drustvo za telekomunikacije \"MTEL\" DOO",
+          "ixp": "",
+          "country": "HU",
+          "city": "Budapest",
+          "rtt": 11.631,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        8585,
+        5391,
+        8400,
+        43940
+      ],
+      "country_path": [
+        "ME",
+        "HR",
+        "RS",
+        "ME",
+        "HU"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (57.0%, AS15397 \u2192 tgd01)",
+      "id": "ndt-xgw66_1781008609_00000000000869BC",
+      "date": "2026-06-23",
+      "src_asn": 15397,
+      "src_asn_name": "Telenor d.o.o. Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 6.171,
+      "ndt_throughput_mbps": 2.225229800062482,
+      "ndt_loss_rate": 0.5702624605265527,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.11",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.843,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "185.1.44.40",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.985,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "79.143.96.91",
+          "asn": 15397,
+          "org": "One Crna Gora DOO",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.035,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        8585,
+        15397
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (1,868 ms, AS8585 \u2192 tgd01)",
+      "id": "ndt-x4gd8_1777422920_00000000001F37D1",
+      "date": "2026-06-01",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1868.157,
+      "ndt_throughput_mbps": 0.06954727508278662,
+      "ndt_loss_rate": 0.008921856840090244,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.211,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (946 Mbps, AS8585 \u2192 tgd01)",
+      "id": "ndt-ktvtc_1781008606_000000000011541D",
+      "date": "2026-06-26",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1.724,
+      "ndt_throughput_mbps": 945.9264839057545,
+      "ndt_loss_rate": 2.958263660025873e-05,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.37",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 2.487,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "213.149.124.157",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 1.506,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (0.4 ms, AS8585 \u2192 tgd01)",
+      "id": "ndt-bnjhd_1781008614_00000000000ACC9F",
+      "date": "2026-06-23",
+      "src_asn": 8585,
+      "src_asn_name": "Crnogorski Telekom a.d.Podgorica",
+      "dst_site": "tgd01",
+      "dst_city": "Podgorica",
+      "dst_country": "ME",
+      "dst_asn": 8585,
+      "reached_dst": true,
+      "ndt_rtt_ms": 0.369,
+      "ndt_throughput_mbps": 41.46791451273364,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 9.164471160243952,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "213.149.127.24",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "213.149.127.1",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 0.219,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "195.66.169.113",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 7.696,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "109.228.72.18",
+          "asn": 8585,
+          "org": "Crnogorski Telekom a.d.Podgorica",
+          "ixp": "",
+          "country": "ME",
+          "city": "Podgorica",
+          "rtt": 7.696,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        8585
+      ],
+      "country_path": [
+        "ME"
+      ],
+      "ixps": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+pandas
+numpy
+pyarrow
+plotly
+pyvis
+networkx
+pyyaml
+geopy
+scikit-learn
+google-cloud-bigquery
+google-cloud-bigquery-storage
+db-dtypes

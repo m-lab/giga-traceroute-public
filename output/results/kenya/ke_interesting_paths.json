@@ -1,0 +1,2742 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (7,590 km, AS36926 \u2192 tnr01)",
+      "id": "ndt-68c4g_1768506422_00000000000A036D",
+      "date": "2026-02-01",
+      "src_asn": 36926,
+      "src_asn_name": "Airtel Networks Kenya Limited",
+      "dst_site": "tnr01",
+      "dst_city": "Antananarivo",
+      "dst_country": "MG",
+      "dst_asn": 37054,
+      "reached_dst": true,
+      "ndt_rtt_ms": 140.146,
+      "ndt_throughput_mbps": 15.585735578447228,
+      "ndt_loss_rate": 6.894890865998293e-05,
+      "distance_km": 7590.471764567295,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "41.188.12.88",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "41.188.12.65",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 0.428,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.16.31.30",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Ivato",
+          "rtt": 0.705,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "102.16.31.29",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Ivato",
+          "rtt": 48.441,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.9.112",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 62.742,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.60.8.188",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 82.888,
+          "change": "ixp"
+        },
+        {
+          "ttl": 7,
+          "ip": "105.16.29.1",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 82.376,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "105.16.29.1",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 82.376,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "105.24.184.54",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 153.795,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "154.79.253.22",
+          "asn": 36926,
+          "org": "Airtel Networks Kenya",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 151.536,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37054,
+        37100,
+        36926
+      ],
+      "country_path": [
+        "MG",
+        "ZA",
+        "KE"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (54.0%, AS329535 \u2192 nbo01)",
+      "id": "ndt-r2hdc_1770383854_00000000000B72D1",
+      "date": "2026-02-22",
+      "src_asn": 329535,
+      "src_asn_name": "",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1016.0,
+      "ndt_throughput_mbps": 0.08380765085188056,
+      "ndt_loss_rate": 0.5395401009534493,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.88",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.804,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.204.171.60",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.999,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "102.68.78.167",
+          "asn": 328490,
+          "org": "Unwired Communications",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.99,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "102.205.237.250",
+          "asn": 329535,
+          "org": "ONSITE AFRICA LTD",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.048,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "102.205.237.246",
+          "asn": 329535,
+          "org": "ONSITE AFRICA LTD",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 2.079,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "102.205.237.68",
+          "asn": 329535,
+          "org": "ONSITE AFRICA LTD",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 2.079,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        36914,
+        328490,
+        329535
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (2,907 ms, AS14593 \u2192 nbo01)",
+      "id": "ndt-r2hdc_1770383854_00000000000A602C",
+      "date": "2026-02-20",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 2907.316,
+      "ndt_throughput_mbps": 0.23057513721613818,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.88",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.797,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.204.171.60",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.332,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.148",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.68,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.224.70.239",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.446,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        36914,
+        14593
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Highest throughput (345 Mbps, AS12455 \u2192 nbo01)",
+      "id": "ndt-dgg4h_1768298290_00000000000F4A21",
+      "date": "2026-02-01",
+      "src_asn": 12455,
+      "src_asn_name": "Kenyan Post & Telecommunications Company / Telkom Kenya Ltd",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 5.127,
+      "ndt_throughput_mbps": 345.4534071449288,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.101",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.961,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.204.171.60",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.765,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.14",
+          "asn": 12455,
+          "org": "Telkom Kenya",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 2.938,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "10.10.240.2",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 1.604,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        36914,
+        12455
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (1.8 ms, AS329452 \u2192 nbo01)",
+      "id": "ndt-r2hdc_1768367052_00000000001C2769",
+      "date": "2026-02-12",
+      "src_asn": 329452,
+      "src_asn_name": "",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1.815,
+      "ndt_throughput_mbps": 11.199876186677436,
+      "ndt_loss_rate": 0.2003699054207868,
+      "distance_km": 39.10512260008799,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.88",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.601,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.173.25",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.878,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.42",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.047,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "105.16.19.10",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.91,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.16.19.10",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.91,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.21.45.2",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.66,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "10.255.255.2",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 1.589,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "102.208.164.130",
+          "asn": 329452,
+          "org": "Alwen Networks Co. Limited",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.589,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        36914,
+        37100,
+        329452
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (939 km, AS37061 \u2192 nbo01)",
+      "id": "ndt-cvz85_1772296007_000000000018922F",
+      "date": "2026-03-20",
+      "src_asn": 37061,
+      "src_asn_name": "Safaricom Limited",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 287.344,
+      "ndt_throughput_mbps": 0.9147957280074774,
+      "ndt_loss_rate": 0.09425458640448701,
+      "distance_km": 900.6392049160311,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.88",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 49.115,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.168.82",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.802,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.204.176.121",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.921,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "197.136.172.218",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 2.218,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "196.201.222.116",
+          "asn": 33771,
+          "org": "Safaricom AS33771",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 9.257,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "197.248.195.84",
+          "asn": 37061,
+          "org": "Safaricom AS37061",
+          "ixp": "",
+          "country": "KE",
+          "city": "Mombasa",
+          "rtt": 9.428,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "197.248.195.85",
+          "asn": 37061,
+          "org": "Safaricom AS37061",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 9.428,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        36914,
+        33771,
+        37061
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (59.8%, AS14593 \u2192 nbo01)",
+      "id": "ndt-cvz85_1772296007_000000000009632E",
+      "date": "2026-03-13",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 21.291,
+      "ndt_throughput_mbps": 0.14066039792244497,
+      "ndt_loss_rate": 0.5981868724587172,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.88",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.818,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.204.171.60",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.373,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.148",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.801,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "206.224.70.237",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.473,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        36914,
+        14593
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Highest RTT (3,949 ms, AS36926 \u2192 nbo01)",
+      "id": "ndt-xvmtx_1772241621_000000000007E33C",
+      "date": "2026-03-08",
+      "src_asn": 36926,
+      "src_asn_name": "Airtel Networks Kenya Limited",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 3948.855,
+      "ndt_throughput_mbps": 0.2586549320456404,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.75",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.832,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.204.171.60",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.106,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.223.21.26",
+          "asn": 36926,
+          "org": "Airtel Networks Kenya",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.347,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        36914,
+        36926
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Highest throughput (862 Mbps, AS12455 \u2192 nbo01)",
+      "id": "ndt-cvz85_1772296007_0000000000149C78",
+      "date": "2026-03-23",
+      "src_asn": 12455,
+      "src_asn_name": "Kenyan Post & Telecommunications Company / Telkom Kenya Ltd",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 6.572,
+      "ndt_throughput_mbps": 862.3589141389123,
+      "ndt_loss_rate": 0.08504143027215749,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.88",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 10.061,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.204.171.60",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.897,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.14",
+          "asn": 12455,
+          "org": "Telkom Kenya",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 2.981,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.223.21.14",
+          "asn": 12455,
+          "org": "Telkom Kenya",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.694,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        36914,
+        12455
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (1.0 ms, AS33771 \u2192 nbo01)",
+      "id": "ndt-hwr22_1772190040_000000000006CED2",
+      "date": "2026-03-06",
+      "src_asn": 33771,
+      "src_asn_name": "Safaricom Limited",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": false,
+      "ndt_rtt_ms": 1.0,
+      "ndt_throughput_mbps": 30.64810672166188,
+      "ndt_loss_rate": 0.0007093673453288646,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.101",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 3.133,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.168.82",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 7.69,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.204.176.121",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.36,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        36914
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": []
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (13,856 km, AS12455 \u2192 nbo01)",
+      "id": "ndt-xvmtx_1772241621_000000000039C3C7",
+      "date": "2026-04-20",
+      "src_asn": 12455,
+      "src_asn_name": "Kenyan Post & Telecommunications Company / Telkom Kenya Ltd",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": false,
+      "ndt_rtt_ms": 142.349,
+      "ndt_throughput_mbps": 44.61359445108447,
+      "ndt_loss_rate": 0.005374296661855165,
+      "distance_km": 13856.438709192676,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.75",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.926,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.172.82",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 137.492,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "197.136.176.57",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "NL",
+          "city": "Amsterdam",
+          "rtt": 142.509,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.32.210.56",
+          "asn": 36944,
+          "org": "UbuntuNet",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 142.606,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "195.22.209.152",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 161.049,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "149.3.183.83",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 142.736,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "195.22.209.213",
+          "asn": 6762,
+          "org": "Telecom Italia Sparkle",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 172.536,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "193.251.250.40",
+          "asn": 5511,
+          "org": "Orange",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 135.037,
+          "change": "as"
+        },
+        {
+          "ttl": 11,
+          "ip": "10.10.240.13",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 144.858,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "10.10.240.13",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 134.8,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        36914,
+        36944,
+        6762,
+        5511
+      ],
+      "country_path": [
+        "KE",
+        "NL",
+        "GB",
+        "FR"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (49.4%, AS329656 \u2192 nbo01)",
+      "id": "ndt-hwr22_1772190040_00000000002BC512",
+      "date": "2026-04-07",
+      "src_asn": 329656,
+      "src_asn_name": "",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 9.262,
+      "ndt_throughput_mbps": 0.11591556421186223,
+      "ndt_loss_rate": 0.49380656839927595,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.101",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.777,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.204.171.60",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.153,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.105",
+          "asn": 328490,
+          "org": "Unwired Communications",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.999,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "102.68.79.193",
+          "asn": 328490,
+          "org": "Unwired Communications",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 4.061,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "102.204.14.6",
+          "asn": 329656,
+          "org": "Skysurf Limited",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 4.061,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        36914,
+        328490,
+        329656
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Highest RTT (2,699 ms, AS328331 \u2192 nbo01)",
+      "id": "ndt-zdj74_1777545404_000000000000A0D8",
+      "date": "2026-04-30",
+      "src_asn": 328331,
+      "src_asn_name": "POA INTERNET KENYA LIMITED",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 2698.854,
+      "ndt_throughput_mbps": 0.019408925400747706,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.101",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.397,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.168.18",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.49,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.228",
+          "asn": 328331,
+          "org": "POA INTERNET KENYA",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.526,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        36914,
+        328331
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Highest throughput (671 Mbps, AS33771 \u2192 nbo01)",
+      "id": "ndt-cvz85_1772296007_00000000002624DB",
+      "date": "2026-04-02",
+      "src_asn": 33771,
+      "src_asn_name": "Safaricom Limited",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4.886,
+      "ndt_throughput_mbps": 670.8666249049346,
+      "ndt_loss_rate": 2.101057788048682e-05,
+      "distance_km": 51.95709813075007,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.88",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 4.471,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.168.82",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.555,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.204.176.121",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.415,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "197.136.172.222",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 2.547,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "192.168.196.217",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 3.11,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "192.168.215.25",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 18.97,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        36914
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (1.9 ms, AS329452 \u2192 nbo01)",
+      "id": "ndt-hwr22_1772190040_00000000002C5C3D",
+      "date": "2026-04-06",
+      "src_asn": 329452,
+      "src_asn_name": "",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1.892,
+      "ndt_throughput_mbps": 19.515516767384934,
+      "ndt_loss_rate": 0.11189666171118072,
+      "distance_km": 39.10512260008799,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.101",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.718,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.137.248.168",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.946,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.42",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.081,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "105.16.18.10",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.932,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.16.18.10",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.932,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.21.45.2",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.729,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "10.255.255.2",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 2.331,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "102.208.164.165",
+          "asn": 329452,
+          "org": "Alwen Networks Co. Limited",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 2.331,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        36914,
+        37100,
+        329452
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (52 km, AS14593 \u2192 nbo01)",
+      "id": "ndt-zdj74_1777545404_00000000000BCC32",
+      "date": "2026-05-09",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 33.0,
+      "ndt_throughput_mbps": 0.16877832566188367,
+      "ndt_loss_rate": 0.6297035589909115,
+      "distance_km": 51.95709813075007,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.101",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.22,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.204.173.81",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.644,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.175.227.112",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.93,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "41.60.137.90",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.369,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "41.84.139.15",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.067,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "197.155.93.58",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.397,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "206.224.70.249",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.108,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        36914,
+        30844,
+        14593
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (4,587 ms, AS328331 \u2192 nbo01)",
+      "id": "ndt-hpvtv_1777632562_0000000000072A8B",
+      "date": "2026-05-09",
+      "src_asn": 328331,
+      "src_asn_name": "POA INTERNET KENYA LIMITED",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4586.911,
+      "ndt_throughput_mbps": 0.3281595357164907,
+      "ndt_loss_rate": 0.14596793491265853,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.88",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.387,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.137.248.168",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.487,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.228",
+          "asn": 328331,
+          "org": "POA INTERNET KENYA",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.525,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        36914,
+        328331
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Highest throughput (767 Mbps, AS12455 \u2192 nbo01)",
+      "id": "ndt-hpvtv_1777632562_0000000000185256",
+      "date": "2026-05-24",
+      "src_asn": 12455,
+      "src_asn_name": "Kenyan Post & Telecommunications Company / Telkom Kenya Ltd",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 6.0,
+      "ndt_throughput_mbps": 766.6911398515361,
+      "ndt_loss_rate": 0.02128235431773595,
+      "distance_km": 26.51460670780652,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.88",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.861,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.168.18",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.978,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.223.21.14",
+          "asn": 12455,
+          "org": "Telkom Kenya",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.873,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        36914,
+        12455
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (1.4 ms, AS33771 \u2192 nbo01)",
+      "id": "ndt-wpxfr_1777603448_0000000000020A35",
+      "date": "2026-05-09",
+      "src_asn": 33771,
+      "src_asn_name": "Safaricom Limited",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": false,
+      "ndt_rtt_ms": 1.438,
+      "ndt_throughput_mbps": 23.660345050530363,
+      "ndt_loss_rate": 0.000508646136118076,
+      "distance_km": 51.95709813075007,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.75",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.54,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.168.82",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.559,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.204.176.121",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.049,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        36914
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Typical path for AS12455 (Kenyan Post & Telecommunications Company)",
+      "id": "ndt-zdj74_1777545404_00000000001A00E7",
+      "date": "2026-05-21",
+      "src_asn": 12455,
+      "src_asn_name": "Kenyan Post & Telecommunications Company / Telkom Kenya Ltd",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 5.914,
+      "ndt_throughput_mbps": 561.4009365176058,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 26.51460670780652,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.101",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.415,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.173.25",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.013,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.14",
+          "asn": 12455,
+          "org": "Telkom Kenya",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 1.862,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.223.21.14",
+          "asn": 12455,
+          "org": "Telkom Kenya",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.678,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        36914,
+        12455
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (30,792 km, AS327972 \u2192 tnr01)",
+      "id": "ndt-tr5lz_1777609395_00000000002EA301",
+      "date": "2026-06-26",
+      "src_asn": 327972,
+      "src_asn_name": "Mawingu Networks Ltd",
+      "dst_site": "tnr01",
+      "dst_city": "Antananarivo",
+      "dst_country": "MG",
+      "dst_asn": 37054,
+      "reached_dst": false,
+      "ndt_rtt_ms": 384.295,
+      "ndt_throughput_mbps": 2.8307174053658004,
+      "ndt_loss_rate": 0.24360255644803133,
+      "distance_km": 30791.817586459452,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "41.188.12.88",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "41.188.12.65",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 0.413,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.188.12.65",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 1.007,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "102.16.99.37",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 25.044,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "102.16.86.112",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 17.17,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "41.188.60.236",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "US",
+          "city": "Antananarivo",
+          "rtt": 202.678,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.126.82.122",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 234.76,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.188.60.215",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 199.33,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "102.16.86.4",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 192.47,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "102.16.86.4",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 221.368,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "154.54.75.6",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 193.603,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "149.14.227.58",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 1255.679,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "41.78.188.129",
+          "asn": 37271,
+          "org": "Workonline Communications",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 40180.019,
+          "change": "as"
+        },
+        {
+          "ttl": 15,
+          "ip": "41.78.188.129",
+          "asn": 37271,
+          "org": "Workonline Communications",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 351.15,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "41.78.188.31",
+          "asn": 37271,
+          "org": "Workonline Communications",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 362.33,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        37054,
+        174,
+        37271
+      ],
+      "country_path": [
+        "MG",
+        "US",
+        "FR",
+        "GB",
+        "FR",
+        "KE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (46.8%, AS327972 \u2192 tnr01)",
+      "id": "ndt-tblvg_1777510044_00000000002EB117",
+      "date": "2026-06-26",
+      "src_asn": 327972,
+      "src_asn_name": "Mawingu Networks Ltd",
+      "dst_site": "tnr01",
+      "dst_city": "Antananarivo",
+      "dst_country": "MG",
+      "dst_asn": 37054,
+      "reached_dst": false,
+      "ndt_rtt_ms": 882.795,
+      "ndt_throughput_mbps": 0.2044905433896062,
+      "ndt_loss_rate": 0.46774882528833833,
+      "distance_km": 30745.057568386477,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "41.188.12.75",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "41.188.12.65",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 0.412,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.16.99.38",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 0.491,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "102.16.99.37",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 10.729,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "102.16.86.112",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 10.6,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "41.188.60.236",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "US",
+          "city": "Antananarivo",
+          "rtt": 202.174,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.126.82.122",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 238.064,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "41.188.60.215",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 229.348,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "102.16.86.4",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 196.026,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "102.16.86.4",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 224.134,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "154.54.75.10",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 223.762,
+          "change": "as"
+        },
+        {
+          "ttl": 13,
+          "ip": "149.14.227.58",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 26738.024,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "149.14.227.58",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 42039.152,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "149.14.227.58",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 368.008,
+          "change": ""
+        },
+        {
+          "ttl": 16,
+          "ip": "41.78.188.31",
+          "asn": 37271,
+          "org": "Workonline Communications",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 369.315,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37054,
+        174,
+        37271
+      ],
+      "country_path": [
+        "MG",
+        "US",
+        "FR",
+        "GB",
+        "KE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (3,119 ms, AS329656 \u2192 nbo01)",
+      "id": "ndt-wtnrd_1777603448_00000000005056BC",
+      "date": "2026-06-29",
+      "src_asn": 329656,
+      "src_asn_name": "",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 3118.601,
+      "ndt_throughput_mbps": 1.5078140300027418,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.75",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.569,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.204.171.60",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.714,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.199",
+          "asn": 329656,
+          "org": "Skysurf Limited",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 4.234,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "102.204.14.6",
+          "asn": 329656,
+          "org": "Skysurf Limited",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 4.234,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        36914,
+        329656
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Highest throughput (29 Mbps, AS327972 \u2192 tnr01)",
+      "id": "ndt-6cr2q_1777434930_00000000002D713B",
+      "date": "2026-06-26",
+      "src_asn": 327972,
+      "src_asn_name": "Mawingu Networks Ltd",
+      "dst_site": "tnr01",
+      "dst_city": "Antananarivo",
+      "dst_country": "MG",
+      "dst_asn": 37054,
+      "reached_dst": false,
+      "ndt_rtt_ms": 388.326,
+      "ndt_throughput_mbps": 29.138421880925716,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 15937.385593422061,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "41.188.12.101",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "41.188.12.65",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 0.436,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "102.16.99.38",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 0.767,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "102.16.99.37",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 10.525,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "102.16.86.112",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "MG",
+          "city": "Antananarivo",
+          "rtt": 192.012,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "102.16.3.105",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 186.939,
+          "change": "country"
+        },
+        {
+          "ttl": 7,
+          "ip": "102.16.86.1",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "FR",
+          "city": "Paris",
+          "rtt": 222.56,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "41.188.60.194",
+          "asn": 37054,
+          "org": "TELMA",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 229.674,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "154.54.60.241",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 199.557,
+          "change": "as"
+        },
+        {
+          "ttl": 11,
+          "ip": "154.54.75.6",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 232.15,
+          "change": ""
+        },
+        {
+          "ttl": 12,
+          "ip": "149.14.227.58",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 45188.714,
+          "change": ""
+        },
+        {
+          "ttl": 13,
+          "ip": "149.14.227.58",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 43661.985,
+          "change": ""
+        },
+        {
+          "ttl": 14,
+          "ip": "149.14.227.58",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 359.921,
+          "change": ""
+        },
+        {
+          "ttl": 15,
+          "ip": "41.78.188.31",
+          "asn": 37271,
+          "org": "Workonline Communications",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 363.778,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37054,
+        174,
+        37271
+      ],
+      "country_path": [
+        "MG",
+        "FR",
+        "GB",
+        "KE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (4.7 ms, AS329656 \u2192 nbo01)",
+      "id": "ndt-wpxfr_1777603448_0000000000290D2F",
+      "date": "2026-06-04",
+      "src_asn": 329656,
+      "src_asn_name": "",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 4.74,
+      "ndt_throughput_mbps": 1.1291902733749308,
+      "ndt_loss_rate": 0.13395995219677984,
+      "distance_km": 13.138922941058313,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.75",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.385,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.173.25",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.345,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.199",
+          "asn": 329656,
+          "org": "Skysurf Limited",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 4.064,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "102.204.14.6",
+          "asn": 329656,
+          "org": "Skysurf Limited",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 4.064,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        36914,
+        329656
+      ],
+      "country_path": [
+        "KE"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    }
+  ]
+}

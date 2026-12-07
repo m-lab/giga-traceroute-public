@@ -1,0 +1,2333 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (3,483 km, AS14988 \u2192 mpm02)",
+      "id": "ndt-wvxqr_1768267208_000000000016AD3F",
+      "date": "2026-02-05",
+      "src_asn": 14988,
+      "src_asn_name": "Botswana Telecommunications Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": true,
+      "ndt_rtt_ms": 36.993,
+      "ndt_throughput_mbps": 44.30573661979045,
+      "ndt_loss_rate": 0.049698556434324935,
+      "distance_km": 3483.0409576786587,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.203",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.317,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Matsulu",
+          "rtt": 28.753,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.70.232",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "NAPAfrica_IX_Cape_Town",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 28.672,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.236.221",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 39.698,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "168.167.68.90",
+          "asn": 14988,
+          "org": "Botswana Telecommunications Corporation",
+          "ixp": "",
+          "country": "BW",
+          "city": "Palapye",
+          "rtt": 39.698,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        37662,
+        14988
+      ],
+      "country_path": [
+        "MZ",
+        "ZA",
+        "BW"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Cape_Town"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (67.1%, AS36963 \u2192 jnb01)",
+      "id": "ndt-krr75_1770523863_00000000000C8AA3",
+      "date": "2026-02-17",
+      "src_asn": 36963,
+      "src_asn_name": "Orange Botswana (PTY) Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 94.327,
+      "ndt_throughput_mbps": 0.3109487507781941,
+      "ndt_loss_rate": 0.6708338964724962,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.003,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 20.7,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.751,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (4,885 ms, AS37014 \u2192 jnb02)",
+      "id": "ndt-virtual-s5hgp_1768241652_000000000021FC2A",
+      "date": "2026-02-09",
+      "src_asn": 37014,
+      "src_asn_name": "Mascom Wireless Ltd",
+      "dst_site": "jnb02",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4885.072,
+      "ndt_throughput_mbps": 0.07012806177345514,
+      "ndt_loss_rate": 0.4362519201228879,
+      "distance_km": 275.4833116562846,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.40.0.82",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "192.178.73.51",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.688,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "142.251.53.106",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 12.74,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.25.3.108",
+          "asn": 5713,
+          "org": "Telkom SA",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 3.064,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "165.165.188.209",
+          "asn": 5713,
+          "org": "Telkom SA",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.854,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        15169,
+        5713
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (381 Mbps, AS37014 \u2192 jnb01)",
+      "id": "ndt-krr75_1770523863_00000000000FEC65",
+      "date": "2026-02-21",
+      "src_asn": 37014,
+      "src_asn_name": "Mascom Wireless Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 17.105,
+      "ndt_throughput_mbps": 380.832590668876,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.778,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.996,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (7.8 ms, AS14988 \u2192 jnb01)",
+      "id": "ndt-4wwgr_1769738262_000000000002AA1A",
+      "date": "2026-02-06",
+      "src_asn": 14988,
+      "src_asn_name": "Botswana Telecommunications Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 7.772,
+      "ndt_throughput_mbps": 197.29229538930505,
+      "ndt_loss_rate": 0.07022739340218752,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 3.925,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.795,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.215,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.96.113",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "JINX",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 6.51,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "129.205.206.130",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 6.296,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "129.205.206.150",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 6.562,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "129.205.206.150",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 6.755,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37678
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "JINX"
+      ]
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (17,912 km, AS36963 \u2192 jnb02)",
+      "id": "ndt-virtual-pxctj_1772473280_0000000000168BAB",
+      "date": "2026-03-18",
+      "src_asn": 36963,
+      "src_asn_name": "Orange Botswana (PTY) Ltd",
+      "dst_site": "jnb02",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 257.427,
+      "ndt_throughput_mbps": 21.489353187694906,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 17911.52313939137,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.40.0.85",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "172.253.65.5",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.549,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "129.205.206.138",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 172.779,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "129.205.206.14",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 172.257,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        15169,
+        37678
+      ],
+      "country_path": [
+        "ZA",
+        "GB"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (57.3%, AS37678 \u2192 jnb01)",
+      "id": "ndt-7f9vl_1772271970_000000000019979F",
+      "date": "2026-03-18",
+      "src_asn": 37678,
+      "src_asn_name": "BOTSWANA FIBRE NETWORKS (Proprietary) Limited",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 190.26,
+      "ndt_throughput_mbps": 0.19850341872002522,
+      "ndt_loss_rate": 0.5730092508615998,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.909,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.783,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.042,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.29",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 6.048,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "129.205.206.150",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.131,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "129.205.195.10",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.552,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37678
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (4,363 ms, AS36963 \u2192 jnb01)",
+      "id": "ndt-7sk94_1772349563_0000000000098DD6",
+      "date": "2026-03-08",
+      "src_asn": 36963,
+      "src_asn_name": "Orange Botswana (PTY) Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 4363.167,
+      "ndt_throughput_mbps": 0.042469116857208625,
+      "ndt_loss_rate": 0.15746208174134538,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.909,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.793,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.713,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (494 Mbps, AS37678 \u2192 jnb01)",
+      "id": "ndt-7sk94_1772349563_000000000013DDBF",
+      "date": "2026-03-18",
+      "src_asn": 37678,
+      "src_asn_name": "BOTSWANA FIBRE NETWORKS (Proprietary) Limited",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 8.607,
+      "ndt_throughput_mbps": 493.63906312949297,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.827,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.616,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.255,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.29",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.241,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "129.205.206.131",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.752,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37678
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (7.0 ms, AS14988 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_0000000000346DEE",
+      "date": "2026-03-29",
+      "src_asn": 14988,
+      "src_asn_name": "Botswana Telecommunications Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 7.0,
+      "ndt_throughput_mbps": 39.08328956277523,
+      "ndt_loss_rate": 0.08581850815792992,
+      "distance_km": 827.9255327256919,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.989,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.685,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.057,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.96.113",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "JINX",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.049,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "129.205.206.130",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 6.786,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "129.205.206.150",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.248,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "41.191.216.126",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 7.826,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "168.167.252.125",
+          "asn": 14988,
+          "org": "Botswana Telecommunications Corporation",
+          "ixp": "",
+          "country": "BW",
+          "city": "Palapye",
+          "rtt": 7.824,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "168.167.78.1",
+          "asn": 14988,
+          "org": "Botswana Telecommunications Corporation",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 6.78,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "168.167.78.8",
+          "asn": 14988,
+          "org": "Botswana Telecommunications Corporation",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 6.78,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37678,
+        14988
+      ],
+      "country_path": [
+        "ZA",
+        "BW"
+      ],
+      "ixps": [
+        "JINX"
+      ]
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (17,912 km, AS36963 \u2192 jnb02)",
+      "id": "ndt-virtual-pxctj_1772473280_00000000003EBF7E",
+      "date": "2026-04-22",
+      "src_asn": 36963,
+      "src_asn_name": "Orange Botswana (PTY) Ltd",
+      "dst_site": "jnb02",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 250.619,
+      "ndt_throughput_mbps": 35.81829152928726,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 17911.52313939137,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.40.0.85",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "172.253.65.5",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.467,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "129.205.206.138",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 164.223,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "129.205.206.14",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 163.647,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        15169,
+        37678
+      ],
+      "country_path": [
+        "ZA",
+        "GB"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (60.2%, AS36963 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1772349563_00000000004851C4",
+      "date": "2026-04-25",
+      "src_asn": 36963,
+      "src_asn_name": "Orange Botswana (PTY) Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 49.744,
+      "ndt_throughput_mbps": 0.3181071311206047,
+      "ndt_loss_rate": 0.6017527287993283,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 5.511,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 13.425,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.717,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (2,687 ms, AS37014 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1772349563_00000000004BD062",
+      "date": "2026-04-29",
+      "src_asn": 37014,
+      "src_asn_name": "Mascom Wireless Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 2687.46,
+      "ndt_throughput_mbps": 0.029579304235867975,
+      "ndt_loss_rate": 0.00802075019952115,
+      "distance_km": 297.53498628011795,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 1.816,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.814,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.157,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.96.113",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "JINX",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.429,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "129.205.206.152",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 9.227,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        2018,
+        37678
+      ],
+      "country_path": [
+        "ZA",
+        "BW"
+      ],
+      "ixps": [
+        "JINX"
+      ]
+    },
+    {
+      "reason": "Highest throughput (355 Mbps, AS37678 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_0000000000580504",
+      "date": "2026-04-27",
+      "src_asn": 37678,
+      "src_asn_name": "BOTSWANA FIBRE NETWORKS (Proprietary) Limited",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 15.021,
+      "ndt_throughput_mbps": 355.0899946911067,
+      "ndt_loss_rate": 1.9635209413711138e-05,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.822,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.732,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.012,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.29",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.126,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "129.205.206.131",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.351,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37678
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (7.0 ms, AS14988 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_0000000000346DEE",
+      "date": "2026-04-01",
+      "src_asn": 14988,
+      "src_asn_name": "Botswana Telecommunications Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 7.0,
+      "ndt_throughput_mbps": 39.08328956277523,
+      "ndt_loss_rate": 0.08581850815792992,
+      "distance_km": 827.9255327256919,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.989,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.685,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.057,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.96.113",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "JINX",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.049,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "129.205.206.130",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 6.786,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "129.205.206.150",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.248,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "41.191.216.126",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 7.826,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "168.167.252.125",
+          "asn": 14988,
+          "org": "Botswana Telecommunications Corporation",
+          "ixp": "",
+          "country": "BW",
+          "city": "Palapye",
+          "rtt": 7.824,
+          "change": "as"
+        },
+        {
+          "ttl": 10,
+          "ip": "168.167.78.1",
+          "asn": 14988,
+          "org": "Botswana Telecommunications Corporation",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 6.78,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "168.167.78.8",
+          "asn": 14988,
+          "org": "Botswana Telecommunications Corporation",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 6.78,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37678,
+        14988
+      ],
+      "country_path": [
+        "ZA",
+        "BW"
+      ],
+      "ixps": [
+        "JINX"
+      ]
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (17,912 km, AS14988 \u2192 jnb02)",
+      "id": "ndt-virtual-2l2bs_1777770962_00000000000FB77F",
+      "date": "2026-05-19",
+      "src_asn": 14988,
+      "src_asn_name": "Botswana Telecommunications Corporation",
+      "dst_site": "jnb02",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 183.924,
+      "ndt_throughput_mbps": 3.0328082058258707,
+      "ndt_loss_rate": 0.36031767550164184,
+      "distance_km": 17911.604157446352,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.40.0.85",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "172.253.65.5",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 2.252,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "129.205.206.138",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 182.253,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "41.191.216.34",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "GB",
+          "city": "London",
+          "rtt": 182.45,
+          "change": "country"
+        },
+        {
+          "ttl": 5,
+          "ip": "195.66.225.214",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "LINX_LON1",
+          "country": "GB",
+          "city": "London",
+          "rtt": 254.416,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "160.242.81.58",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 176.697,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        15169,
+        37678,
+        33763
+      ],
+      "country_path": [
+        "ZA",
+        "GB",
+        "BW"
+      ],
+      "ixps": [
+        "LINX_LON1"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (55.9%, AS36963 \u2192 jnb01)",
+      "id": "ndt-jdtst_1777709969_00000000001938F4",
+      "date": "2026-05-23",
+      "src_asn": 36963,
+      "src_asn_name": "Orange Botswana (PTY) Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 39.658,
+      "ndt_throughput_mbps": 0.05889198473148482,
+      "ndt_loss_rate": 0.558563499550271,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.007,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 5.477,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.749,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (2,687 ms, AS37014 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1772349563_00000000004BD062",
+      "date": "2026-05-02",
+      "src_asn": 37014,
+      "src_asn_name": "Mascom Wireless Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 2687.46,
+      "ndt_throughput_mbps": 0.029579304235867975,
+      "ndt_loss_rate": 0.00802075019952115,
+      "distance_km": 297.53498628011795,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.816,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.814,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.157,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.96.113",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "JINX",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.429,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "129.205.206.152",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 9.227,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        2018,
+        37678
+      ],
+      "country_path": [
+        "ZA",
+        "BW"
+      ],
+      "ixps": [
+        "JINX"
+      ]
+    },
+    {
+      "reason": "Highest throughput (351 Mbps, AS37014 \u2192 jnb01)",
+      "id": "ndt-zg6np_1777647476_0000000000028216",
+      "date": "2026-05-08",
+      "src_asn": 37014,
+      "src_asn_name": "Mascom Wireless Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 22.275,
+      "ndt_throughput_mbps": 351.1644598303187,
+      "ndt_loss_rate": 0.01791506087833994,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.024,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.472,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.768,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.681,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        37187
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (8.3 ms, AS14988 \u2192 jnb02)",
+      "id": "ndt-virtual-2l2bs_1777770962_00000000000545AB",
+      "date": "2026-05-13",
+      "src_asn": 14988,
+      "src_asn_name": "Botswana Telecommunications Corporation",
+      "dst_site": "jnb02",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 8.285,
+      "ndt_throughput_mbps": 191.44752163690003,
+      "ndt_loss_rate": 0.08858604754115146,
+      "distance_km": 276.15629644291084,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.40.0.85",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "172.253.65.5",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 2.074,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "129.205.206.138",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.205,
+          "change": "as"
+        },
+        {
+          "ttl": 4,
+          "ip": "129.205.206.150",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.993,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "41.191.216.126",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 8.97,
+          "change": "country"
+        },
+        {
+          "ttl": 6,
+          "ip": "168.167.3.104",
+          "asn": 14988,
+          "org": "Botswana Telecommunications Corporation",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 10.284,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        15169,
+        37678,
+        14988
+      ],
+      "country_path": [
+        "ZA",
+        "BW"
+      ],
+      "ixps": []
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (3,490 km, AS14988 \u2192 jnb01)",
+      "id": "ndt-jdtst_1777709969_00000000002B244E",
+      "date": "2026-06-08",
+      "src_asn": 14988,
+      "src_asn_name": "Botswana Telecommunications Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 58.682,
+      "ndt_throughput_mbps": 3.941306836878211,
+      "ndt_loss_rate": 0.042022478641162216,
+      "distance_km": 3489.6679433431955,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.796,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.668,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.641,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.141",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.092,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "197.234.67.236",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 52.751,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "197.234.67.236",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 52.751,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "197.234.66.110",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 52.683,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        2018,
+        33763
+      ],
+      "country_path": [
+        "ZA",
+        "NA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (63.1%, AS36963 \u2192 jnb01)",
+      "id": "ndt-4j97z_1777747939_000000000046C345",
+      "date": "2026-06-29",
+      "src_asn": 36963,
+      "src_asn_name": "Orange Botswana (PTY) Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 20.0,
+      "ndt_throughput_mbps": 0.05491298453802488,
+      "ndt_loss_rate": 0.6314426092634419,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 2.679,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.891,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.775,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (2,057 ms, AS14988 \u2192 jnb02)",
+      "id": "ndt-virtual-2l2bs_1777770962_0000000000314E1A",
+      "date": "2026-06-10",
+      "src_asn": 14988,
+      "src_asn_name": "Botswana Telecommunications Corporation",
+      "dst_site": "jnb02",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 2056.522,
+      "ndt_throughput_mbps": 0.023414027203557758,
+      "ndt_loss_rate": 0.010995520343563733,
+      "distance_km": 843.139776245761,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.40.0.85",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "192.178.73.51",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.283,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "192.178.99.198",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 51.962,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "160.242.81.58",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 30.131,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "160.242.82.202",
+          "asn": 33763,
+          "org": "Paratus Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 41.009,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        15169,
+        33763
+      ],
+      "country_path": [
+        "ZA",
+        "BW",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (350 Mbps, AS37678 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1777747939_0000000000221134",
+      "date": "2026-06-02",
+      "src_asn": 37678,
+      "src_asn_name": "BOTSWANA FIBRE NETWORKS (Proprietary) Limited",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 14.904,
+      "ndt_throughput_mbps": 349.84505128115643,
+      "ndt_loss_rate": 0.0021164332816981444,
+      "distance_km": 296.86200149349173,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.903,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.821,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.051,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.96.113",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "JINX",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.164,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        2018,
+        37678
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "JINX"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (8.0 ms, AS14988 \u2192 jnb01)",
+      "id": "ndt-rzbbn_1777647476_0000000000385A92",
+      "date": "2026-06-18",
+      "src_asn": 14988,
+      "src_asn_name": "Botswana Telecommunications Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 8.0,
+      "ndt_throughput_mbps": 34.18459010357864,
+      "ndt_loss_rate": 0.10790195658770786,
+      "distance_km": 297.53498628011795,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.991,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.823,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.331,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.96.113",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "JINX",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.463,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "129.205.206.130",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.349,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "129.205.206.150",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 7.914,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "41.191.216.126",
+          "asn": 37678,
+          "org": "Botswana Fibre Networks",
+          "ixp": "",
+          "country": "BW",
+          "city": "Gaborone",
+          "rtt": 7.883,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        2018,
+        37678
+      ],
+      "country_path": [
+        "ZA",
+        "BW"
+      ],
+      "ixps": [
+        "JINX"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+# South Africa GIGA School Traceroute Analysis
+# =============================================
+
+country_code: "ZA"
+country_name: "South Africa"
+timezone: "Africa/Johannesburg"  # local time for hour-of-day analysis
+
+school_ip_lists:
+  - label: "all"
+    source: "bigquery"
+    iso3_code: "ZAF"
+
+data_periods:
+  - label: "January 2025"
+    parquet: "output/cache/giga_ZA_january2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-01-01"
+    date_end: "2025-01-31"
+
+  - label: "February 2025"
+    parquet: "output/cache/giga_ZA_february2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-02-01"
+    date_end: "2025-02-28"
+
+  - label: "March 2025"
+    parquet: "output/cache/giga_ZA_march2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-03-01"
+    date_end: "2025-03-31"
+
+  - label: "April 2025"
+    parquet: "output/cache/giga_ZA_april2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-04-01"
+    date_end: "2025-04-30"
+
+  - label: "May 2025"
+    parquet: "output/cache/giga_ZA_may2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-05-01"
+    date_end: "2025-05-31"
+
+  - label: "June 2025"
+    parquet: "output/cache/giga_ZA_june2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-06-01"
+    date_end: "2025-06-30"
+
+  - label: "July 2025"
+    parquet: "output/cache/giga_ZA_july2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-07-01"
+    date_end: "2025-07-31"
+
+  - label: "August 2025"
+    parquet: "output/cache/giga_ZA_august2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-08-01"
+    date_end: "2025-08-31"
+
+  - label: "September 2025"
+    parquet: "output/cache/giga_ZA_september2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-09-01"
+    date_end: "2025-09-30"
+
+  - label: "October 2025"
+    parquet: "output/cache/giga_ZA_october2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-10-01"
+    date_end: "2025-10-31"
+
+  - label: "November 2025"
+    parquet: "output/cache/giga_ZA_november2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-11-01"
+    date_end: "2025-11-30"
+
+  - label: "December 2025"
+    parquet: "output/cache/giga_ZA_december2025.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2025-12-01"
+    date_end: "2025-12-31"
+
+  - label: "January 2026"
+    parquet: "output/cache/giga_ZA_january2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-01-01"
+    date_end: "2026-01-31"
+
+  - label: "February 2026"
+    parquet: "output/cache/giga_ZA_february2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-02-01"
+    date_end: "2026-02-28"
+
+  - label: "March 2026"
+    parquet: "output/cache/giga_ZA_march2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-03-01"
+    date_end: "2026-03-31"
+
+  - label: "April 2026"
+    parquet: "output/cache/giga_ZA_april2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-04-01"
+    date_end: "2026-04-30"
+
+  - label: "May 2026"
+    parquet: "output/cache/giga_ZA_may2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-05-01"
+    date_end: "2026-05-31"
+
+# Server metadata (city names for plot labels).
+# Local vs international is determined automatically from dst_country vs
+# country_code. Fill these in after a first run, once the dst_sites are known.
+  - label: "June 2026"
+    parquet: "output/cache/giga_ZA_june2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-06-01"
+    date_end: "2026-06-30"
+
+  - label: "July 2026"
+    parquet: "output/cache/giga_ZA_july2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-07-01"
+    date_end: "2026-07-31"
+
+  - label: "August 2026"
+    parquet: "output/cache/giga_ZA_august2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-08-01"
+    date_end: "2026-08-31"
+
+  - label: "September 2026"
+    parquet: "output/cache/giga_ZA_september2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-09-01"
+    date_end: "2026-09-30"
+
+  - label: "October 2026"
+    parquet: "output/cache/giga_ZA_october2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-10-01"
+    date_end: "2026-10-31"
+
+  - label: "November 2026"
+    parquet: "output/cache/giga_ZA_november2026.parquet"
+    school_ips: "all"
+    source: "giga_meter"
+    date_start: "2026-11-01"
+    date_end: "2026-11-30"
+servers:
+  local:
+    - site: "cpt01"
+      city: "Cape Town"
+    - site: "jnb01"
+      city: "Johannesburg"
+    - site: "jnb02"
+      city: "Johannesburg"
+  international:
+    - site: "mpm02"
+      city: "Maputo"
+
+server_hosting_asns: [396982, 15169]
+
+map_viewport:
+  center_lat: -28
+  center_lon: 25
+  lat_range: [-40, 40]
+  lon_range: [-25, 60]
+
+representative_paths:
+  - label: "Telkom → Cape Town"
+    dst_site: "cpt01"
+    src_asn: 37457
+  - label: "Vodacom → Cape Town"
+    dst_site: "cpt01"
+    src_asn: 29975
+  - label: "MTN → Johannesburg"
+    dst_site: "jnb01"
+    src_asn: 12091
+  - label: "Telkom → Maputo (intl)"
+    dst_site: "mpm02"
+    src_asn: 37457
+
+asn_colors:
+  37457: "#4285F4"   # Telkom SA
+  5713: "#1A73E8"    # Telkom SA (alt)
+  12091: "#0F9D58"   # MTN SA
+  16637: "#34A853"   # MTN SA (alt)
+  29975: "#EA4335"   # Vodacom
+  36994: "#FBBC04"   # Vodacom (alt)
+  37611: "#FF6D01"   # Afrihost
+  37168: "#AB47BC"   # Cell C
+  37130: "#00ACC1"   # SITA
+  20011: "#795548"   # Internet Solutions
+  15169: "#9E9E9E"   # Google
+
+output_dir: "output/plots"
+results_dir: "output/results/south_africa"

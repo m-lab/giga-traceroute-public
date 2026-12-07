@@ -1,0 +1,3373 @@
+{
+  "november_2025": [
+    {
+      "reason": "Longest geographic path (2,293 km, AS37294 \u2192 mpm02)",
+      "id": "ndt-brt95_1761263206_000000000002C820",
+      "date": "2025-11-01",
+      "src_asn": 37294,
+      "src_asn_name": "TELEKOM NETWORKS MALAWI LTD",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 93.211,
+      "ndt_throughput_mbps": 29.05512276791286,
+      "ndt_loss_rate": 0.05687714196965905,
+      "distance_km": 2292.988445323755,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.203",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 1.859,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 9.677,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.215",
+          "asn": 327996,
+          "org": "Accelerit",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.77,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "41.175.222.250",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 31.92,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.175.159.31",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Pretoria",
+          "rtt": 29.578,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "41.60.128.90",
+          "asn": 37146,
+          "org": "Hai Telecommunications Limited",
+          "ixp": "",
+          "country": "ZM",
+          "city": "Lusaka",
+          "rtt": 29.857,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        327996,
+        30844,
+        37146
+      ],
+      "country_path": [
+        "MZ",
+        "ZA",
+        "ZM"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (14.5%, AS37440 \u2192 mpm02)",
+      "id": "ndt-ndhgm_1761673239_0000000000045815",
+      "date": "2025-11-01",
+      "src_asn": 37440,
+      "src_asn_name": "Airtel Malawi Ltd",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 75.758,
+      "ndt_throughput_mbps": 0.5259332690214323,
+      "ndt_loss_rate": 0.14483004254602677,
+      "distance_km": 1963.3574776813346,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.229",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 1.981,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 9.012,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.248,
+          "change": "ixp"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        37187
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (147 ms, AS14593 \u2192 mpm02)",
+      "id": "ndt-brt95_1761263206_000000000005164B",
+      "date": "2025-11-01",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": true,
+      "ndt_rtt_ms": 147.215,
+      "ndt_throughput_mbps": 0.8400708207402138,
+      "ndt_loss_rate": 0.08640587086465053,
+      "distance_km": 1963.3574776813346,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.203",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.145,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 9.006,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.852,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "102.68.115.227",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.211,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.224.73.57",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.966,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        37187,
+        37662,
+        14593
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest throughput (173 Mbps, AS14593 \u2192 mpm02)",
+      "id": "ndt-t7b72_1761797221_000000000003C128",
+      "date": "2025-11-01",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": true,
+      "ndt_rtt_ms": 39.008,
+      "ndt_throughput_mbps": 173.03194181812074,
+      "ndt_loss_rate": 0.007877503147836562,
+      "distance_km": 1963.3574776813346,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.216",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.171,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 9.21,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.951,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "102.68.115.227",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.126,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.224.73.57",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.105,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        37187,
+        37662,
+        14593
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (35.9 ms, AS14593 \u2192 mpm02)",
+      "id": "ndt-ndhgm_1761673239_0000000000012510",
+      "date": "2025-11-01",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": true,
+      "ndt_rtt_ms": 35.922,
+      "ndt_throughput_mbps": 17.339844509661553,
+      "ndt_loss_rate": 0.03122607959525128,
+      "distance_km": 1963.3574776813346,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.229",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 1.961,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 9.361,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.895,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "102.68.115.227",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.214,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.224.73.59",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.144,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        37187,
+        37662,
+        14593
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (19,081 km, AS37294 \u2192 mpm02)",
+      "id": "ndt-qcctf_1770500153_000000000001E6F1",
+      "date": "2026-02-10",
+      "src_asn": 37294,
+      "src_asn_name": "TELEKOM NETWORKS MALAWI LTD",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 212.329,
+      "ndt_throughput_mbps": 6.458330209860639,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 18937.565965579663,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.229",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.098,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Matsulu",
+          "rtt": 157.116,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "213.242.120.25",
+          "asn": 3356,
+          "org": "Lumen AS3356",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 180.934,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.72.65",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "ES",
+          "city": "Valencia",
+          "rtt": 181.351,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.59.14",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "ES",
+          "city": "Sevilla",
+          "rtt": 181.771,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.37.25",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "ES",
+          "city": "Sevilla",
+          "rtt": 194.613,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "130.117.1.22",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Lisbon",
+          "rtt": 179.534,
+          "change": "country"
+        },
+        {
+          "ttl": 11,
+          "ip": "149.14.104.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "DE",
+          "city": "Munich",
+          "rtt": 197.559,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        3356,
+        174
+      ],
+      "country_path": [
+        "MZ",
+        "ZA",
+        "FR",
+        "ES",
+        "PT",
+        "DE"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (50.1%, AS37294 \u2192 mpm02)",
+      "id": "ndt-qcctf_1770500153_00000000000783A8",
+      "date": "2026-02-14",
+      "src_asn": 37294,
+      "src_asn_name": "TELEKOM NETWORKS MALAWI LTD",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 84.26,
+      "ndt_throughput_mbps": 0.13843099116536356,
+      "ndt_loss_rate": 0.501379138768402,
+      "distance_km": 4675.894044770618,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.229",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.023,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Matsulu",
+          "rtt": 9.741,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.215",
+          "asn": 327996,
+          "org": "Accelerit",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.641,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "77.246.57.123",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 78.165,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "41.175.223.145",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Durban",
+          "rtt": 78.036,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "5.11.12.165",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Durban",
+          "rtt": 87.253,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "77.246.59.227",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "TZ",
+          "city": "Dar es Salaam",
+          "rtt": 77.626,
+          "change": "country"
+        },
+        {
+          "ttl": 10,
+          "ip": "41.175.248.54",
+          "asn": 30844,
+          "org": "Liquid Intelligent Technologies",
+          "ixp": "",
+          "country": "TZ",
+          "city": "Dar es Salaam",
+          "rtt": 75.333,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        327996,
+        30844
+      ],
+      "country_path": [
+        "MZ",
+        "ZA",
+        "TZ"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (805 ms, AS14593 \u2192 mpm02)",
+      "id": "ndt-qcctf_1770500153_00000000000DE9B7",
+      "date": "2026-02-26",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": true,
+      "ndt_rtt_ms": 804.758,
+      "ndt_throughput_mbps": 0.04250761690713607,
+      "ndt_loss_rate": 0.03996823716251985,
+      "distance_km": 1964.3320328377417,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.229",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.053,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 9.035,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.89,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "102.68.115.227",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.306,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "206.224.73.57",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.059,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.73.67",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 37.993,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "216.234.216.62",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "MW",
+          "city": "Lilongwe",
+          "rtt": 37.993,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        37662,
+        14593
+      ],
+      "country_path": [
+        "MZ",
+        "ZA",
+        "MW"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest throughput (251 Mbps, AS14593 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1770332085_00000000001AF4A0",
+      "date": "2026-02-27",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 23.695,
+      "ndt_throughput_mbps": 250.69354591785972,
+      "ndt_loss_rate": 0.00011126197241058716,
+      "distance_km": 1509.4196682974907,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.827,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.671,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.654,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.40",
+          "asn": 327999,
+          "org": "",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.924,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.224.73.45",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.742,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        2018,
+        327999,
+        14593
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (23.1 ms, AS14593 \u2192 jnb01)",
+      "id": "ndt-7f9vl_1770523863_0000000000188547",
+      "date": "2026-02-26",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 23.15,
+      "ndt_throughput_mbps": 243.19721480466993,
+      "ndt_loss_rate": 0.000520634007509771,
+      "distance_km": 1509.4196682974907,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.915,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.626,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.661,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.40",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.92,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.224.73.45",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.788,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        14593
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (28,216 km, AS37294 \u2192 mpm02)",
+      "id": "ndt-6rx6m_1772268816_0000000000194A91",
+      "date": "2026-03-26",
+      "src_asn": 37294,
+      "src_asn_name": "TELEKOM NETWORKS MALAWI LTD",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 289.152,
+      "ndt_throughput_mbps": 0.2659692261718948,
+      "ndt_loss_rate": 0.0912369118477647,
+      "distance_km": 19062.850191339116,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.229",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.162,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 159.237,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "213.242.120.25",
+          "asn": 3356,
+          "org": "Lumen AS3356",
+          "ixp": "",
+          "country": "FR",
+          "city": "Marseille",
+          "rtt": 171.734,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "154.54.39.225",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "ES",
+          "city": "Bilbao",
+          "rtt": 175.732,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "154.54.61.102",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Porto",
+          "rtt": 179.828,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "154.54.61.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "PT",
+          "city": "Lisbon",
+          "rtt": 178.329,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "149.14.104.213",
+          "asn": 174,
+          "org": "Cogent Communications, Inc.",
+          "ixp": "",
+          "country": "NA",
+          "city": "Windhoek",
+          "rtt": 207.067,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        3356,
+        174
+      ],
+      "country_path": [
+        "MZ",
+        "ZA",
+        "FR",
+        "ES",
+        "PT",
+        "NA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (37.6%, AS14593 \u2192 mpm02)",
+      "id": "ndt-5z9h2_1770407153_0000000000137781",
+      "date": "2026-03-03",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": true,
+      "ndt_rtt_ms": 248.783,
+      "ndt_throughput_mbps": 0.034946566076423324,
+      "ndt_loss_rate": 0.3757188498402556,
+      "distance_km": 1964.3320328377417,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.203",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.494,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 9.041,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.851,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "102.68.115.227",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 26.661,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.224.73.59",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.077,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.73.73",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 36.475,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "216.234.216.101",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "MW",
+          "city": "Lilongwe",
+          "rtt": 36.475,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        37187,
+        37662,
+        14593
+      ],
+      "country_path": [
+        "MZ",
+        "ZA",
+        "MW"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (1,099 ms, AS14593 \u2192 mpm02)",
+      "id": "ndt-q8tz5_1772194732_00000000000CC71A",
+      "date": "2026-03-15",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": true,
+      "ndt_rtt_ms": 1099.163,
+      "ndt_throughput_mbps": 0.14013692994208432,
+      "ndt_loss_rate": 0.03978551568913015,
+      "distance_km": 1964.3320328377417,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.216",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.283,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 9.113,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.062,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "102.68.115.227",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.362,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.224.73.53",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.081,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "206.224.73.61",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 36.794,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "216.234.216.62",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "MW",
+          "city": "Lilongwe",
+          "rtt": 36.794,
+          "change": "country"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        37187,
+        37662,
+        14593
+      ],
+      "country_path": [
+        "MZ",
+        "ZA",
+        "MW"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest throughput (251 Mbps, AS14593 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1770332085_00000000001AF4A0",
+      "date": "2026-03-01",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 23.695,
+      "ndt_throughput_mbps": 250.69354591785972,
+      "ndt_loss_rate": 0.00011126197241058716,
+      "distance_km": 1509.4196682974907,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.827,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.671,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.654,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.40",
+          "asn": 327999,
+          "org": "",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.924,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.224.73.45",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.742,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        2018,
+        327999,
+        14593
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (23.1 ms, AS14593 \u2192 jnb01)",
+      "id": "ndt-7f9vl_1770523863_0000000000188547",
+      "date": "2026-03-01",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 23.15,
+      "ndt_throughput_mbps": 243.19721480466993,
+      "ndt_loss_rate": 0.000520634007509771,
+      "distance_km": 1509.4196682974907,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.915,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.626,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.661,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.40",
+          "asn": 327999,
+          "org": "",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.92,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.224.73.45",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.788,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        2018,
+        327999,
+        14593
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (30,939 km, AS14593 \u2192 nbo01)",
+      "id": "ndt-hwr22_1772190040_000000000028966D",
+      "date": "2026-04-02",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 210.567,
+      "ndt_throughput_mbps": 11.917309737865732,
+      "ndt_loss_rate": 0.12544932603631684,
+      "distance_km": 30939.232876014277,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.101",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.728,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.173.25",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.839,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.42",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 52.948,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "105.16.18.1",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 51.26,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.16.18.1",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 51.26,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.25.162.78",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 51.427,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "105.25.162.37",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Mombasa",
+          "rtt": 51.107,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "105.16.8.225",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 51.484,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "105.16.8.225",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 51.484,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "105.16.29.22",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 175.509,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "105.16.29.22",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 175.509,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "105.25.152.6",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 173.857,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "105.25.152.6",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 173.857,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "206.224.73.51",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "US",
+          "city": "Chicago",
+          "rtt": 179.592,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        36914,
+        37100,
+        14593
+      ],
+      "country_path": [
+        "KE",
+        "ZA",
+        "US"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (29.2%, AS14593 \u2192 mpm02)",
+      "id": "ndt-sldj8_1772268816_00000000003A65C4",
+      "date": "2026-04-28",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": true,
+      "ndt_rtt_ms": 81.097,
+      "ndt_throughput_mbps": 0.3023969400764981,
+      "ndt_loss_rate": 0.2916776422827215,
+      "distance_km": 1963.3574776813346,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.229",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.192,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 9.378,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.97,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "102.68.115.227",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.541,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.224.73.53",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.173,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        37187,
+        37662,
+        14593
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (355 ms, AS14593 \u2192 mpm02)",
+      "id": "ndt-q8tz5_1772194732_000000000024785C",
+      "date": "2026-04-03",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": true,
+      "ndt_rtt_ms": 355.079,
+      "ndt_throughput_mbps": 0.27813136187126253,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1963.3574776813346,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.216",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.278,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 11.728,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.995,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "102.68.115.227",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 4658.536,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.224.73.53",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.927,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        37187,
+        37662,
+        14593
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest throughput (250 Mbps, AS14593 \u2192 mpm02)",
+      "id": "ndt-5z9h2_1772324723_000000000033F362",
+      "date": "2026-04-23",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": true,
+      "ndt_rtt_ms": 35.364,
+      "ndt_throughput_mbps": 250.3938597606254,
+      "ndt_loss_rate": 0.019771900059756542,
+      "distance_km": 1963.3574776813346,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.203",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.206,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 9.253,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.072,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "102.68.115.227",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.411,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "206.224.73.53",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 9.195,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994,
+        37187,
+        37662,
+        14593
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (22.9 ms, AS14593 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1772349563_00000000004EC7C2",
+      "date": "2026-04-30",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 22.867,
+      "ndt_throughput_mbps": 233.8813662895084,
+      "ndt_loss_rate": 0.0004469160040757107,
+      "distance_km": 1507.3299143343809,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.782,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 2.228,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.61,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.97.98",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "JINX",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.873,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.224.73.57",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.717,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        14593
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "JINX"
+      ]
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (33,880 km, AS14593 \u2192 nbo01)",
+      "id": "ndt-hpvtv_1777632562_000000000012FC81",
+      "date": "2026-05-17",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 235.67,
+      "ndt_throughput_mbps": 30.918630014144114,
+      "ndt_loss_rate": 0.23543342102882683,
+      "distance_km": 33846.33174242678,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.88",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.403,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.137.248.168",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.699,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.42",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 56.207,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "105.16.19.2",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 51.232,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.16.19.2",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 51.232,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.25.162.82",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 51.386,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "105.25.162.41",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "MU",
+          "city": "Port Louis",
+          "rtt": 51.13,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "105.25.162.34",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "MU",
+          "city": "Port Louis",
+          "rtt": 50.872,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "105.16.29.22",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 182.438,
+          "change": "country"
+        },
+        {
+          "ttl": 9,
+          "ip": "105.16.29.22",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 182.438,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "105.25.152.6",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 182.554,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "105.25.152.6",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 182.554,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "206.224.73.51",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "US",
+          "city": "Chicago",
+          "rtt": 182.593,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        36914,
+        37100,
+        14593
+      ],
+      "country_path": [
+        "KE",
+        "MU",
+        "ZA",
+        "US"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (30.6%, AS14593 \u2192 mpm02)",
+      "id": "ndt-sldj8_1777653684_000000000017A480",
+      "date": "2026-05-29",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 140.0,
+      "ndt_throughput_mbps": 0.1695986283777092,
+      "ndt_loss_rate": 0.30596716059271123,
+      "distance_km": 1446.7973853951817,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.229",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.901,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 2.319,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (815 ms, AS37440 \u2192 mpm02)",
+      "id": "ndt-74vlv_1777680611_0000000000089DC4",
+      "date": "2026-05-10",
+      "src_asn": 37440,
+      "src_asn_name": "Airtel Malawi Ltd",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 814.84,
+      "ndt_throughput_mbps": 0.08443476399889197,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 1283.9573393641724,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.203",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.787,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 2.335,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (260 Mbps, AS14593 \u2192 jnb01)",
+      "id": "ndt-jdtst_1777709969_00000000001F718D",
+      "date": "2026-05-30",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 23.126,
+      "ndt_throughput_mbps": 260.00251796348954,
+      "ndt_loss_rate": 2.235444895793358e-05,
+      "distance_km": 1507.3299143343809,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.973,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.694,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.682,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.97.98",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "JINX",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.937,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.224.73.55",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.772,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        14593
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "JINX"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (23.1 ms, AS14593 \u2192 jnb01)",
+      "id": "ndt-zg6np_1777647476_000000000004DD79",
+      "date": "2026-05-08",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 23.114,
+      "ndt_throughput_mbps": 177.19060070390825,
+      "ndt_loss_rate": 0.004424226605071583,
+      "distance_km": 1507.3299143343809,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 5.092,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.986,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.624,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.97.98",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "JINX",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.69,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.224.73.59",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.729,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        14593
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "JINX"
+      ]
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (30,696 km, AS14593 \u2192 nbo01)",
+      "id": "ndt-f5p2w_1777545404_00000000004315B8",
+      "date": "2026-06-18",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "nbo01",
+      "dst_city": "Nairobi",
+      "dst_country": "KE",
+      "dst_asn": 36914,
+      "reached_dst": true,
+      "ndt_rtt_ms": 208.245,
+      "ndt_throughput_mbps": 27.323650741113685,
+      "ndt_loss_rate": 0.10589242979420622,
+      "distance_km": 5553.833029286985,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.136.0.101",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.136.0.65",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.397,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "197.136.168.18",
+          "asn": 36914,
+          "org": "KENET",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 0.426,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.223.21.42",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "KIXP_-_Nairobi",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 51.22,
+          "change": "ixp"
+        },
+        {
+          "ttl": 5,
+          "ip": "105.16.18.1",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 50.953,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "105.16.18.1",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Nairobi",
+          "rtt": 50.953,
+          "change": ""
+        },
+        {
+          "ttl": 6,
+          "ip": "105.25.162.78",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "KE",
+          "city": "Mombasa",
+          "rtt": 51.218,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "105.16.8.9",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Durban",
+          "rtt": 50.816,
+          "change": "country"
+        },
+        {
+          "ttl": 8,
+          "ip": "105.25.160.81",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 50.932,
+          "change": ""
+        },
+        {
+          "ttl": 8,
+          "ip": "105.25.160.81",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 50.932,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "105.16.28.22",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 176.538,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "105.16.28.22",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 176.538,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "105.25.152.6",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 176.802,
+          "change": ""
+        },
+        {
+          "ttl": 10,
+          "ip": "105.25.152.6",
+          "asn": 37100,
+          "org": "SEACOM",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 176.802,
+          "change": ""
+        },
+        {
+          "ttl": 11,
+          "ip": "206.224.73.51",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 175.206,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        36914,
+        37100,
+        14593
+      ],
+      "country_path": [
+        "KE",
+        "ZA"
+      ],
+      "ixps": [
+        "KIXP_-_Nairobi"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (33.0%, AS14593 \u2192 mpm02)",
+      "id": "ndt-74vlv_1777680611_000000000025A802",
+      "date": "2026-06-02",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 169.878,
+      "ndt_throughput_mbps": 0.08408588429065333,
+      "ndt_loss_rate": 0.330135349032529,
+      "distance_km": 1446.7973853951817,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.203",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.684,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Mbombela",
+          "rtt": 2.134,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (710 ms, AS14593 \u2192 mpm02)",
+      "id": "ndt-2bttm_1777680611_0000000000345B74",
+      "date": "2026-06-19",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 709.514,
+      "ndt_throughput_mbps": 0.10247384005568205,
+      "ndt_loss_rate": 0.023164537478836386,
+      "distance_km": 1504.1117291875457,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.203",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.648,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Piggs Peak",
+          "rtt": 2.28,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (330 Mbps, AS14593 \u2192 mpm02)",
+      "id": "ndt-cph5c_1777680611_0000000000421671",
+      "date": "2026-06-30",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "mpm02",
+      "dst_city": "Maputo",
+      "dst_country": "MZ",
+      "dst_asn": 37223,
+      "reached_dst": false,
+      "ndt_rtt_ms": 34.507,
+      "ndt_throughput_mbps": 329.95873458596446,
+      "ndt_loss_rate": 0.002663852613805578,
+      "distance_km": 1504.1117291875457,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "197.235.0.203",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "197.235.0.193",
+          "asn": 37223,
+          "org": "Vodacom Mozambique",
+          "ixp": "",
+          "country": "MZ",
+          "city": "Maputo",
+          "rtt": 2.495,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "41.21.234.145",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Piggs Peak",
+          "rtt": 1.844,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        37223,
+        36994
+      ],
+      "country_path": [
+        "MZ",
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Lowest RTT (23.1 ms, AS14593 \u2192 jnb01)",
+      "id": "ndt-jdtst_1777709969_00000000001F718D",
+      "date": "2026-06-02",
+      "src_asn": 14593,
+      "src_asn_name": "Space Exploration Technologies Corporation",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 23.126,
+      "ndt_throughput_mbps": 260.00251796348954,
+      "ndt_loss_rate": 2.235444895793358e-05,
+      "distance_km": 1507.3299143343809,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.973,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.694,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.682,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.97.98",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "JINX",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.937,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "206.224.73.55",
+          "asn": 14593,
+          "org": "SpaceX Starlink",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.772,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        14593
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "JINX"
+      ]
+    }
+  ]
+}

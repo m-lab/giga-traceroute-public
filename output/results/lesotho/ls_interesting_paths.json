@@ -1,0 +1,2759 @@
+{
+  "february_2026": [
+    {
+      "reason": "Longest geographic path (403 km, AS33567 \u2192 jnb02)",
+      "id": "ndt-virtual-s5hgp_1768241652_00000000001E239A",
+      "date": "2026-02-03",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb02",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 396982,
+      "reached_dst": true,
+      "ndt_rtt_ms": 9.832,
+      "ndt_throughput_mbps": 66.65608703377993,
+      "ndt_loss_rate": 0.09348679529351293,
+      "distance_km": 403.06680647543953,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.40.0.82",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "64.233.174.119",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 12.879,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "196.250.238.89",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 12.438,
+          "change": "as"
+        },
+        {
+          "ttl": 5,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 18.904,
+          "change": "as"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 14.113,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "129.232.35.159",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Roma",
+          "rtt": 14.113,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        15169,
+        37662,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (27.2%, AS33567 \u2192 jnb01)",
+      "id": "ndt-jjdg8_1769738261_000000000008736F",
+      "date": "2026-02-10",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 9.068,
+      "ndt_throughput_mbps": 6.6476103174418215,
+      "ndt_loss_rate": 0.2719177381985237,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.154,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.681,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 3.348,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.937,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.97",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.578,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 29.401,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 72.84,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.34.189",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 72.84,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        37662,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (83 ms, AS33567 \u2192 jnb01)",
+      "id": "ndt-jjdg8_1769738261_0000000000048689",
+      "date": "2026-02-02",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 82.877,
+      "ndt_throughput_mbps": 6.947704031048889,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 350.33058389917255,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.808,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.623,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.786,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.602,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.89",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.608,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37662
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest throughput (68 Mbps, AS33567 \u2192 jnb01)",
+      "id": "ndt-jjdg8_1770360208_00000000000C326F",
+      "date": "2026-02-22",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 9.232,
+      "ndt_throughput_mbps": 68.15947176445378,
+      "ndt_loss_rate": 0.09480519034080312,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.726,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.734,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.815,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.77,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.97",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.556,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 13.331,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 304.931,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.36.174",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 304.931,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37662,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (8.7 ms, AS33567 \u2192 jnb01)",
+      "id": "ndt-krr75_1769738261_000000000007654E",
+      "date": "2026-02-05",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 8.699,
+      "ndt_throughput_mbps": 66.60022993514836,
+      "ndt_loss_rate": 0.09853401916697106,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.899,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 6.472,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 6.54,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 38.481,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.89",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.696,
+          "change": ""
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 18.119,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 81.401,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.34.189",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 81.401,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37662,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "march_2026": [
+    {
+      "reason": "Longest geographic path (2,259 km, AS37057 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_0000000000312EE0",
+      "date": "2026-03-27",
+      "src_asn": 37057,
+      "src_asn_name": "Vodacom Lesotho (Pty) Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 63.634,
+      "ndt_throughput_mbps": 1.6412168536535618,
+      "ndt_loss_rate": 0.35643466121156897,
+      "distance_km": 2259.4637537391186,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 3.578,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 16.58,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.328,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.85",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 49.123,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (35.9%, AS37057 \u2192 jnb01)",
+      "id": "ndt-7f9vl_1772271970_00000000001F0EA2",
+      "date": "2026-03-27",
+      "src_asn": 37057,
+      "src_asn_name": "Vodacom Lesotho (Pty) Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 66.471,
+      "ndt_throughput_mbps": 0.3175549446115559,
+      "ndt_loss_rate": 0.35896101510721995,
+      "distance_km": 2259.4637537391186,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.881,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 16.568,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.345,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.49",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 49.008,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (68 Mbps, AS33567 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_00000000002A6755",
+      "date": "2026-03-18",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 8.588,
+      "ndt_throughput_mbps": 68.1312250411117,
+      "ndt_loss_rate": 0.08644234059189465,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 1.002,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 5.456,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.747,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.126,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.89",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.235,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 28.546,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 137.538,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.36.106",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 137.538,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        37662,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (8.4 ms, AS33567 \u2192 jnb01)",
+      "id": "ndt-7sk94_1772349563_000000000005B4B9",
+      "date": "2026-03-10",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 8.407,
+      "ndt_throughput_mbps": 66.79098405981296,
+      "ndt_loss_rate": 0.09510190955003435,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 4.995,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.65,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.841,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 13.985,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.89",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 13.96,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 13.559,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 438.049,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.38.191",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 438.049,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        37662,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Typical path for AS33567 (Econet Telecom Lesotho (PTY) LTD)",
+      "id": "ndt-7f9vl_1772271970_0000000000159FD3",
+      "date": "2026-03-20",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 8.616,
+      "ndt_throughput_mbps": 67.4362275444611,
+      "ndt_loss_rate": 0.10331479947465325,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.837,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.853,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.852,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 19.777,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.97",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.087,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 15.16,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 415.159,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.36.171",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 415.159,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        37662,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "april_2026": [
+    {
+      "reason": "Longest geographic path (2,259 km, AS37057 \u2192 jnb01)",
+      "id": "ndt-7f9vl_1772271970_000000000046B94A",
+      "date": "2026-04-28",
+      "src_asn": 37057,
+      "src_asn_name": "Vodacom Lesotho (Pty) Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 45.842,
+      "ndt_throughput_mbps": 1.5014345180572781,
+      "ndt_loss_rate": 0.23406575204201213,
+      "distance_km": 2259.4637537391186,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 5.035,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.46,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 17.269,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.91",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 31.162,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (31.6%, AS37057 \u2192 jnb01)",
+      "id": "ndt-jdtst_1772337709_000000000059C1C7",
+      "date": "2026-04-29",
+      "src_asn": 37057,
+      "src_asn_name": "Vodacom Lesotho (Pty) Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 49.221,
+      "ndt_throughput_mbps": 1.5165205171640155,
+      "ndt_loss_rate": 0.3160565464486605,
+      "distance_km": 2259.4637537391186,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.948,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 17.354,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 23.689,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.85",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 31.089,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (51 ms, AS33567 \u2192 jnb01)",
+      "id": "ndt-jdtst_1772337709_000000000058DCBB",
+      "date": "2026-04-27",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 50.817,
+      "ndt_throughput_mbps": 2.2674090805044664,
+      "ndt_loss_rate": 0.0025010436340164002,
+      "distance_km": 372.1209364396266,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 1.918,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.891,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.94,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 18.186,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.89",
+          "asn": 23058,
+          "org": "Discovery Health",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.478,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        23058
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest throughput (68 Mbps, AS33567 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_00000000004DF355",
+      "date": "2026-04-18",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 9.208,
+      "ndt_throughput_mbps": 68.00313997802016,
+      "ndt_loss_rate": 0.07443021579128169,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 1.023,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.249,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.803,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.901,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.97",
+          "asn": 23058,
+          "org": "Discovery Health",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.442,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 22.38,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 231.126,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.35.2",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 231.126,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        23058,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (8.6 ms, AS33567 \u2192 jnb01)",
+      "id": "ndt-5hpf8_1772337709_00000000003C146C",
+      "date": "2026-04-04",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 8.59,
+      "ndt_throughput_mbps": 62.646432428005646,
+      "ndt_loss_rate": 0.11002950823796265,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Benoni",
+          "rtt": 0.799,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.87,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 35.519,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.238,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.89",
+          "asn": 23058,
+          "org": "Discovery Health",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.318,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 14.35,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 141.095,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.32.68",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 141.095,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        23058,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "may_2026": [
+    {
+      "reason": "Longest geographic path (2,259 km, AS37057 \u2192 jnb01)",
+      "id": "ndt-jdtst_1777709969_000000000004AE20",
+      "date": "2026-05-14",
+      "src_asn": 37057,
+      "src_asn_name": "Vodacom Lesotho (Pty) Ltd",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 47.084,
+      "ndt_throughput_mbps": 0.7933232895391645,
+      "ndt_loss_rate": 0.19475296724271954,
+      "distance_km": 2259.4637537391186,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.798,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 16.448,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.1.148",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 16.461,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "155.232.64.85",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Cape Town",
+          "rtt": 30.311,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest packet loss (39.3%, AS37057 \u2192 jnb02)",
+      "id": "ndt-virtual-2l2bs_1777770962_000000000006B844",
+      "date": "2026-05-13",
+      "src_asn": 37057,
+      "src_asn_name": "Vodacom Lesotho (Pty) Ltd",
+      "dst_site": "jnb02",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 52.963,
+      "ndt_throughput_mbps": 1.7934815852222326,
+      "ndt_loss_rate": 0.3934364005313946,
+      "distance_km": 350.74224660241947,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.40.0.85",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "64.233.174.119",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 2.961,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "105.255.5.50",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 26.642,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        15169,
+        36994
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest RTT (55 ms, AS37057 \u2192 jnb02)",
+      "id": "ndt-virtual-2l2bs_1777770962_000000000006B847",
+      "date": "2026-05-12",
+      "src_asn": 37057,
+      "src_asn_name": "Vodacom Lesotho (Pty) Ltd",
+      "dst_site": "jnb02",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 396982,
+      "reached_dst": false,
+      "ndt_rtt_ms": 55.266,
+      "ndt_throughput_mbps": 0.3294096142533406,
+      "ndt_loss_rate": 0.3453940311498219,
+      "distance_km": 350.74224660241947,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "10.40.0.85",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "64.233.174.119",
+          "asn": 15169,
+          "org": "Google LLC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 2.961,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "*",
+          "asn": null,
+          "org": "",
+          "ixp": "",
+          "country": "",
+          "city": "",
+          "rtt": null,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "105.255.5.50",
+          "asn": 36994,
+          "org": "Vodacom",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 26.642,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        15169,
+        36994
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": []
+    },
+    {
+      "reason": "Highest throughput (67 Mbps, AS33567 \u2192 jnb01)",
+      "id": "ndt-zg6np_1777647476_00000000002606F1",
+      "date": "2026-05-30",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 21.166,
+      "ndt_throughput_mbps": 67.48932808400541,
+      "ndt_loss_rate": 0.08971837666059312,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 5.717,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.677,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 21.785,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 20.64,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.97",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.139,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 14.514,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 218.642,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.35.26",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 218.642,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        37662,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (8.6 ms, AS33567 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1777747939_000000000004D3A8",
+      "date": "2026-05-09",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 8.57,
+      "ndt_throughput_mbps": 67.45598301571798,
+      "ndt_loss_rate": 0.09624096399885804,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.818,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.686,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.869,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.738,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.97",
+          "asn": 23058,
+          "org": "Discovery Health",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.323,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 23.842,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 20.856,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.34.47",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 20.856,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        23058,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ],
+  "june_2026": [
+    {
+      "reason": "Longest geographic path (372 km, AS33567 \u2192 jnb01)",
+      "id": "ndt-g6zth_1777747939_0000000000401602",
+      "date": "2026-06-25",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 24.937,
+      "ndt_throughput_mbps": 54.855393258505615,
+      "ndt_loss_rate": 0.12110614769473393,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 5.859,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.618,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.754,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.715,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.97",
+          "asn": 23058,
+          "org": "Discovery Health",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.145,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 26.062,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 210.273,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.33.123",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 210.273,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        23058,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest packet loss (12.6%, AS33567 \u2192 jnb01)",
+      "id": "ndt-jdtst_1777709969_00000000002AF5CA",
+      "date": "2026-06-10",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 21.108,
+      "ndt_throughput_mbps": 61.38661685910996,
+      "ndt_loss_rate": 0.12563659339523855,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 1.466,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.667,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.791,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.785,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.97",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.389,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 27.839,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 226.009,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.32.218",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 226.009,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        37662,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest RTT (44 ms, AS33567 \u2192 jnb01)",
+      "id": "ndt-nlkgn_1777747939_000000000020A26C",
+      "date": "2026-06-02",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": false,
+      "ndt_rtt_ms": 43.745,
+      "ndt_throughput_mbps": 20.598728113596746,
+      "ndt_loss_rate": 0.0,
+      "distance_km": 372.1209364396266,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.165",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 5.312,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.697,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.76",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.818,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 24.591,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.97",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 29.907,
+          "change": "as"
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        37662
+      ],
+      "country_path": [
+        "ZA"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Highest throughput (67 Mbps, AS33567 \u2192 jnb01)",
+      "id": "ndt-zg6np_1777647476_00000000002606F1",
+      "date": "2026-06-05",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 21.166,
+      "ndt_throughput_mbps": 67.48932808400541,
+      "ndt_loss_rate": 0.08971837666059312,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.139",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 5.717,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.677,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 21.785,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 20.64,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.97",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.139,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 14.514,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 218.642,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.35.26",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 218.642,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        37662,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    },
+    {
+      "reason": "Lowest RTT (9.2 ms, AS33567 \u2192 jnb01)",
+      "id": "ndt-jdtst_1777709969_00000000001F72A7",
+      "date": "2026-06-02",
+      "src_asn": 33567,
+      "src_asn_name": "Econet Telecom Lesotho (PTY) LTD",
+      "dst_site": "jnb01",
+      "dst_city": "Johannesburg",
+      "dst_country": "ZA",
+      "dst_asn": 2018,
+      "reached_dst": true,
+      "ndt_rtt_ms": 9.25,
+      "ndt_throughput_mbps": 64.99492720196324,
+      "ndt_loss_rate": 0.10189807882261831,
+      "distance_km": 372.2369774840687,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "196.24.45.152",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.0,
+          "change": ""
+        },
+        {
+          "ttl": 2,
+          "ip": "196.24.45.129",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.809,
+          "change": ""
+        },
+        {
+          "ttl": 3,
+          "ip": "155.232.129.149",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.89,
+          "change": ""
+        },
+        {
+          "ttl": 4,
+          "ip": "155.232.128.70",
+          "asn": 2018,
+          "org": "Tertiary Education and Research Network of South Africa",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 0.774,
+          "change": ""
+        },
+        {
+          "ttl": 5,
+          "ip": "196.60.8.232",
+          "asn": 37187,
+          "org": "Skyband",
+          "ixp": "NAPAfrica_IX_Johannesburg",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 11.842,
+          "change": "ixp"
+        },
+        {
+          "ttl": 6,
+          "ip": "196.250.238.97",
+          "asn": 37662,
+          "org": "WIOCC",
+          "ixp": "",
+          "country": "ZA",
+          "city": "Johannesburg",
+          "rtt": 8.433,
+          "change": "as"
+        },
+        {
+          "ttl": 7,
+          "ip": "196.202.245.118",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 25.38,
+          "change": "as"
+        },
+        {
+          "ttl": 8,
+          "ip": "196.202.240.226",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 428.51,
+          "change": ""
+        },
+        {
+          "ttl": 9,
+          "ip": "129.232.35.73",
+          "asn": 33567,
+          "org": "Econet Telecom Lesotho (PTY) LTD",
+          "ixp": "",
+          "country": "LS",
+          "city": "Maseru",
+          "rtt": 428.51,
+          "change": ""
+        }
+      ],
+      "as_path": [
+        2018,
+        37187,
+        37662,
+        33567
+      ],
+      "country_path": [
+        "ZA",
+        "LS"
+      ],
+      "ixps": [
+        "NAPAfrica_IX_Johannesburg"
+      ]
+    }
+  ]
+}

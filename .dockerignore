@@ -1,0 +1,22 @@
+# Keep the build context (and image) to just the viewer + its small content.
+.git
+.claude
+.playwright-mcp
+dist
+tests
+notebooks
+docs
+slides
+sql
+scripts
+giga_traceroute
+**/__pycache__
+**/*.pyc
+*.egg-info
+
+# Heavy or private data — never in the image:
+output/plots            # 19 GB of plots; served from the bucket instead
+!output/plots/manifest.json   # …except the small filename manifest
+output/cache            # raw parquets (client IPs)
+output/results/security # sensitive security reports
+case_studies/**/school_ips    # school IP lists
