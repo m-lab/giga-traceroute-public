@@ -5,6 +5,25 @@
 > history of its own and does not take pull requests. To report a problem
 > or suggest a change, contact M-Lab at support@measurementlab.net.
 
+## Where to find the results
+
+- **Website:** [giga-traceroutes.measurementlab.net](https://giga-traceroutes.measurementlab.net)
+  has the interactive plots and report for every country and month.
+- **Data:** the monthly parquets behind the site are in the public Cloud
+  Storage bucket `gs://mlab-giga-traceroutes`, under `parquet/`. No account
+  is needed:
+
+  ```bash
+  # list the files
+  gsutil ls gs://mlab-giga-traceroutes/parquet/
+  curl -s "https://storage.googleapis.com/storage/v1/b/mlab-giga-traceroutes/o?prefix=parquet/&fields=items(name)"
+  # download one month for one country
+  curl -O https://storage.googleapis.com/mlab-giga-traceroutes/parquet/giga_AL_april2026.parquet
+  ```
+
+  Files are named `giga_<CC>_<month><year>.parquet`.
+  `output/plots/parquet_manifest.json` lists them per country and month.
+
 
 How do schools connected by [GIGA](https://giga.global/) reach the Internet,
 and how well? This repo answers that for about 28 countries, month by month,
